@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>溺声 · RASP</title>
+<style>
+:root{color-scheme:dark;--fg:#e6eeeb;--muted:#a1b3b3;--dark:#101718;--edge:#cadfd925;--cool:#9bd6cb;--paper:#161e20;--rust:#ffaf84;--mono:ui-monospace,Consolas,"Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:86px}body{margin:0;background:#0b1113;color:var(--fg);font:16px/1.85 Inter,system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+p,h1,h2,h3{margin:0 0 13px}h1,h2{font-weight:600;line-height:1.4}a{color:var(--cool);text-underline-offset:4px;text-decoration-color:#93d1c971}
+button,a{ -webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer;color:var(--fg);background:transparent;border:0}a:hover,button:hover{color:white}a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--rust);outline-offset:3px}
+header{position:sticky;top:0;z-index:8;background:#0b1113f2;backdrop-filter:blur(20px);border-bottom:1px solid var(--edge)}
+nav,.page{width:min(1240px,92vw);margin:auto}nav{display:flex;align-items:center;gap:25px;height:66px;overflow:auto;scrollbar-width:none}
+nav a{color:var(--muted);white-space:nowrap;font-size:14px;text-decoration:none;display:block}
+nav a:first-child{font:700 15px var(--mono);letter-spacing:.24em;color:#d9e5e1;margin-right:auto}
+nav a:first-child:before{content:'';display:inline-block;width:9px;height:9px;transform:rotate(45deg);background:var(--rust);margin-right:15px}
+#main{background:var(--dark);border-bottom:1px solid var(--edge)}.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:34px;min-height:630px}
+.copy{padding:68px 0;max-width:530px}
+.hero h1{font-size:clamp(62px,8vw,107px);font-weight:550;line-height:1.2;letter-spacing:.02em;margin-bottom:24px}
+.hero h1 small{display:block;font:500 21px var(--mono);color:#abc3bf;letter-spacing:.35em;margin:14px 0 40px 5px}
+.kicker{font:12px var(--mono);color:var(--rust);letter-spacing:.14em;text-transform:uppercase;margin-bottom:21px}
+.copy p{color:#c0d0cd;font-size:16px}
+.cta{display:flex;gap:11px;align-items:center;flex-wrap:wrap;margin:26px 0 30px}.cta a{background:#deeeea;color:#101718;padding:11px 21px;border:1px solid #deeeea;text-decoration:none;border-radius:6px;font-size:15px;font-weight:550}
+.cta a+a{background:transparent;border-color:#caded449;color:#e5f1ef}
+.cta a:hover{background:#b9d6d0;color:#0e1618}
+.meta{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--edge);padding-top:26px;gap:10px}
+.meta div{display:flex;flex-direction:column;color:var(--muted);font-size:13px;gap:4px}
+.meta b{font:500 27px var(--mono);color:#e5f2ee;letter-spacing:-.03em}
+.gallery{margin:0;position:relative;min-width:0}
+.image{display:block;height:clamp(530px,78vh,810px);width:100%;background:#171f20;padding:0;cursor:zoom-in;border:none;border-radius:0;overflow:hidden}
+.image img{width:100%;height:100%;display:block;object-fit:contain}
+#switcher{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:14px 0}
+#switcher button{font-size:13px;padding:5px 13px;border-radius:4px;color:var(--muted)}
+#switcher button[aria-pressed=true]{background:#344446;color:#eef4f3}
+main{padding-bottom:70px}
+section{padding:53px 0 5px}h2{font-size:25px}h3{font-weight:550;font-size:18px}
+.showcase{display:grid;gap:28px;grid-template-columns:minmax(0,1.7fr) minmax(250px,.84fr);align-items:center}
+video{width:100%;background:#0d1416;display:block;aspect-ratio:16/9;border:1px solid var(--edge);border-radius:8px}
+.keys,.tip,.source{color:var(--muted);line-height:1.8}
+kbd,code{font:13px var(--mono);color:#d1eae4;background:#83b0ad16;border-radius:4px;padding:3px 5px;overflow-wrap:anywhere}
+kbd{display:inline-flex;align-items:center;justify-content:center;min-width:23px;border:1px solid var(--edge);color:#fbbe9d}
+.tip{font-size:13px}.keys p{font-size:14px}.keys h2,.keys h3{color:var(--fg)}
+.tabs{display:flex;align-items:center;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--edge);margin-bottom:10px;padding:7px 0 12px}
+.tabs button{font-size:14px;padding:6px 12px;border-radius:5px;color:var(--muted)}
+.tabs button[aria-selected=true]{color:var(--rust);background:#ffaf8415}
+.tabs input{margin-left:auto;width:min(285px,100%);border:1px solid var(--edge);border-radius:5px;background:#101819;padding:9px 13px;color:var(--fg);font:14px system-ui}
+.tablewrap{overflow:auto;max-height:535px;scrollbar-color:#48605e transparent}
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;text-align:left}
+th{position:sticky;top:0;background:#172426;font-weight:500;color:#a8bcb9;z-index:2}
+td,th{border-bottom:1px solid var(--edge);padding:12px 14px;vertical-align:top}tr:hover{background:#bde9d903}
+#actors td,#actors th{white-space:nowrap}
+#actors td:nth-child(n+3){font:13px/1.9 var(--mono);color:#b5c8c4}
+#actors td:nth-child(2){font:13px/1.9 var(--mono)}.teal{color:var(--cool)}
+.small{font-size:13px;color:var(--muted);padding-top:11px}
+details{background:var(--dark);border:1px solid var(--edge);border-radius:8px;margin-top:12px;overflow:hidden}
+details[open]{background:var(--paper)}summary{list-style:none;padding:20px 26px;cursor:pointer;font-size:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:'+';font:20px var(--mono);float:right;color:#a4b9b6}
+details[open]>summary::after{content:'−'}
+summary small{font:13px var(--mono);margin-right:15px;color:var(--rust)}
+article{padding:0 30px 27px;max-width:1060px;font-size:15px;overflow-wrap:anywhere}
+article h1{font-size:24px;margin:6px 0 12px}article h2{font-size:20px;margin:24px 0 13px}
+article h3{font-size:17px;margin-top:18px}article table{background:#0d14161f}
+article table th{background:#203031}article blockquote{margin:20px 0;border-left:2px solid var(--rust);padding:2px 16px;color:#b4c7c4}
+article p{margin:10px 0}article li+li{margin-top:7px}article pre{padding:12px 14px;background:#0c1215;overflow:auto}article pre code{background:transparent}article ul,article ol{padding-left:23px}
+.source{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:24px;border-top:1px solid var(--edge);padding:19px 0}
+.source a{margin-right:16px;font-size:14px}footer{border-top:1px solid var(--edge);font-size:13px;color:var(--muted);padding:23px 0 36px}
+@media(max-width:870px){.hero{gap:23px}.copy{padding:44px 0}.meta b{font-size:21px}.showcase{grid-template-columns:1fr}.tabs input{margin:6px 0 0;width:100%}.gallery .image{height:520px}#switcher button{padding:3px 7px}nav{gap:17px}.meta{grid-template-columns:1fr 1fr;gap:17px}}
+@media(max-width:650px){.hero{grid-template-columns:1fr;gap:5px}.gallery .image{height:60vh}.copy{padding:32px 0 15px}.hero h1{font-size:55px;margin-bottom:15px}.hero h1 small{display:inline;font-size:15px;margin:0 0 0 12px}.copy p{font-size:15px}.cta{margin:21px 0}.cta a{padding:9px 13px;font-size:14px}.meta{grid-template-columns:repeat(4,1fr);padding-top:16px;gap:8px}.meta b{font-size:20px}.meta div{font-size:12px}.kicker{margin:0 0 15px}.tabs button{padding:5px 9px}article{padding:0 18px 20px}summary{padding:16px 18px}section{padding:34px 0 0}#switcher button{padding:4px 10px}}
+.cue{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:6px;margin:12px 0 0}.cue button{border:1px solid var(--edge);border-radius:5px;color:var(--muted);padding:6px 10px;font-size:14px}.cue button:hover,.cue button[aria-current=true]{color:var(--rust);background:#ffaf8415}
+</style>
+</head>
+<body>
+<header><nav aria-label="主导航"><a href="#main">RASP</a><a href="#reel">动作演示</a><a href="#clips">动作索引</a><a href="#guides">UE5 导入</a><a href="#source">源文件</a></nav></header>
+<div id="main"><div class="page hero">
+<div class="copy">
+<div class="kicker">UE5　 /　 SKELETAL MESH</div>
+<h1>溺声<small>RASP</small></h1>
+<p>它听见动静，先偏过头，接着颈背的气囊鼓起。站着时，长臂能封住半条走廊。双手落地后，它能钻进一米多高的低通道。</p>
+<div class="cta"><a href="Preview/Rasp_Viewer.html">打开 3D 动作库　↗</a><a href="#guide1">查看导入步骤</a></div>
+<div class="meta"><div><b>213 cm</b>绑定高度</div><div><b>55</b>骨骼</div><div><b>3</b>网格层级</div><div><b>4K</b>材质贴图</div></div>
+</div>
+<figure class="gallery">
+<a id="zoom" class="image" href="Preview/Rasp_Hero.png"><img id="shot" src="Preview/Rasp_Hero.png" alt="溺声全身渲染"></a>
+<figcaption id="switcher">
+<button data-file="Hero" aria-pressed="true">全身</button><button data-file="Bind" aria-pressed="false">绑定</button><button data-file="Face" aria-pressed="false">头部</button><button data-file="Back" aria-pressed="false">背面</button><button data-file="LOD" aria-pressed="false">双臂 LOD</button>
+</figcaption>
+</figure>
+</div></div>
+<main class="page">
+<section id="reel" class="showcase">
+<div><video src="Preview/Rasp_Motion.mp4" poster="Preview/Rasp_Face.png" preload="metadata" controls playsinline></video><div class="cue" id="cues" aria-label="视频章节"><button data-frame="0">呼吸</button><button data-frame="372">移动</button><button data-frame="1028">近战</button><button data-frame="1394">受击</button><button data-frame="1662">倒地与复起</button><button data-frame="1979">伏行</button></div></div>
+<div class="keys">
+<div class="kicker">39 MOTIONS　 /　 01:13</div>
+<h2>从循声到伏击</h2>
+<p>视频依次演示 39 个独立动作。进入 <a href="Preview/Rasp_Viewer.html">3D 动作库</a> 可切换全部 54 个文件，包括 15 个根运动版。时间轴的橙线表示有效命中窗口。视频录制后微调了腿根权重，3D 动作库使用最终网格。</p>
+<p><kbd>A</kbd> 对照双臂　 <kbd>B</kbd> 骨架　 <kbd>C</kbd> 灰模<br><kbd>H</kbd> 跟随头部　 <kbd>G</kbd> 地面网格　 <kbd>R</kbd> 重置<br><kbd>K</kbd> 攻击轨迹　 <kbd>J</kbd> 下一命中窗口</p>
+<p>按空格暂停，用方向键左右逐帧检查。右手轨迹为橙色，左手为青色。想测试攻击是否越过蹲伏目标，可进入<a href="Rasp_UE5/Docs/AttackPreview.html">胶囊靶场</a>。</p>
+</div>
+</section>
+<section id="clips">
+<h2>动作索引</h2>
+<div class="tabs" id="groups"><button aria-selected="true" data-key="">全部</button><button data-key="Idle">待机</button><button data-key="Locomotion">移动</button><button data-key="Attack">攻击</button><button data-key="Reaction">受击</button><button data-key="Special">特殊</button><button data-key="Death">死亡</button><button data-key="RM">根运动</button><input id="q" placeholder="搜索动作名称或文件名" aria-label="搜索动作名称或文件名"></div>
+<div class="tablewrap"><table id="actors">
+<thead><tr><th>动作</th><th>FBX 文件</th><th>时长</th><th>末帧</th><th>根位移 / 朝向</th><th>循环</th><th>命中帧</th></tr></thead>
+<tbody><tr data-group="Idle" data-rm="0"><td>喘息与痉挛</td><td><a href="Rasp_UE5/Animations/Idle/AS_Rasp_Idle.fbx">AS_Rasp_Idle</a></td><td>4.80 s</td><td>144</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Idle" data-rm="0"><td>戒备喘息</td><td><a href="Rasp_UE5/Animations/Idle/AS_Rasp_IdleAlert.fbx">AS_Rasp_IdleAlert</a></td><td>2.47 s</td><td>74</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Idle" data-rm="0"><td>循声偏头</td><td><a href="Rasp_UE5/Animations/Idle/AS_Rasp_Listen.fbx">AS_Rasp_Listen</a></td><td>2.30 s</td><td>69</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Special" data-rm="0"><td>提气嘶吼</td><td><a href="Rasp_UE5/Animations/Special/AS_Rasp_Roar.fbx">AS_Rasp_Roar</a></td><td>2.70 s</td><td>81</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>蹒跚前行</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Walk.fbx">AS_Rasp_Walk</a></td><td>1.47 s</td><td>44</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>蹒跚前行</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Walk_RM.fbx">AS_Rasp_Walk_RM</a></td><td>1.47 s</td><td>44</td><td>X +131.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>右腿拖行</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Limp.fbx">AS_Rasp_Limp</a></td><td>1.87 s</td><td>56</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>右腿拖行</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Limp_RM.fbx">AS_Rasp_Limp_RM</a></td><td>1.87 s</td><td>56</td><td>X +87.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>倒退</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Backpedal.fbx">AS_Rasp_Backpedal</a></td><td>1.33 s</td><td>40</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>倒退</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Backpedal_RM.fbx">AS_Rasp_Backpedal_RM</a></td><td>1.33 s</td><td>40</td><td>X -94.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>向左侧移</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_StrafeLeft.fbx">AS_Rasp_StrafeLeft</a></td><td>1.00 s</td><td>30</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>向左侧移</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_StrafeLeft_RM.fbx">AS_Rasp_StrafeLeft_RM</a></td><td>1.00 s</td><td>30</td><td>Y -64.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>向右侧移</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_StrafeRight.fbx">AS_Rasp_StrafeRight</a></td><td>1.00 s</td><td>30</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>向右侧移</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_StrafeRight_RM.fbx">AS_Rasp_StrafeRight_RM</a></td><td>1.00 s</td><td>30</td><td>Y +64.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>急奔</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Run.fbx">AS_Rasp_Run</a></td><td>0.80 s</td><td>24</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>急奔</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Run_RM.fbx">AS_Rasp_Run_RM</a></td><td>0.80 s</td><td>24</td><td>X +284.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>低伏追逐</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_RushLow.fbx">AS_Rasp_RushLow</a></td><td>0.73 s</td><td>22</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>低伏追逐</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_RushLow_RM.fbx">AS_Rasp_RushLow_RM</a></td><td>0.73 s</td><td>22</td><td>X +244.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>左转九十度</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_TurnLeft90.fbx">AS_Rasp_TurnLeft90</a></td><td>1.17 s</td><td>35</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>左转九十度</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_TurnLeft90_RM.fbx">AS_Rasp_TurnLeft90_RM</a></td><td>1.17 s</td><td>35</td><td>-90°</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>右转九十度</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_TurnRight90.fbx">AS_Rasp_TurnRight90</a></td><td>1.17 s</td><td>35</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>右转九十度</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_TurnRight90_RM.fbx">AS_Rasp_TurnRight90_RM</a></td><td>1.17 s</td><td>35</td><td>+90°</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>起步</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_WalkStart.fbx">AS_Rasp_WalkStart</a></td><td>0.60 s</td><td>18</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>起步</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_WalkStart_RM.fbx">AS_Rasp_WalkStart_RM</a></td><td>0.60 s</td><td>18</td><td>X +15.58</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>停步</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_WalkStop.fbx">AS_Rasp_WalkStop</a></td><td>0.70 s</td><td>21</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>停步</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_WalkStop_RM.fbx">AS_Rasp_WalkStop_RM</a></td><td>0.70 s</td><td>21</td><td>X +32.92</td><td>—</td><td>—</td></tr>
+<tr data-group="Attack" data-rm="0"><td>右臂高扫</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_SwipeRight.fbx">AS_Rasp_SwipeRight</a></td><td>1.73 s</td><td>52</td><td>原地</td><td>—</td><td>20–25</td></tr>
+<tr data-group="Attack" data-rm="0"><td>左臂低掠</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_RakeLow.fbx">AS_Rasp_RakeLow</a></td><td>1.57 s</td><td>47</td><td>原地</td><td>—</td><td>19–24</td></tr>
+<tr data-group="Attack" data-rm="0"><td>高低连撕</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_DoubleRend.fbx">AS_Rasp_DoubleRend</a></td><td>2.13 s</td><td>64</td><td>原地</td><td>—</td><td>14–18、31–35</td></tr>
+<tr data-group="Attack" data-rm="0"><td>蓄力砸击</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_OverheadCrush.fbx">AS_Rasp_OverheadCrush</a></td><td>2.37 s</td><td>71</td><td>原地</td><td>—</td><td>33–39</td></tr>
+<tr data-group="Attack" data-rm="0"><td>突进噬咬</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_LungeBite.fbx">AS_Rasp_LungeBite</a></td><td>1.87 s</td><td>56</td><td>原地</td><td>—</td><td>19–23</td></tr>
+<tr data-group="Attack" data-rm="1"><td>突进噬咬</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_LungeBite_RM.fbx">AS_Rasp_LungeBite_RM</a></td><td>1.87 s</td><td>56</td><td>X +106.00</td><td>—</td><td>19–23</td></tr>
+<tr data-group="Attack" data-rm="0"><td>低身跃扑</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_Pounce.fbx">AS_Rasp_Pounce</a></td><td>2.33 s</td><td>70</td><td>原地</td><td>—</td><td>26–32</td></tr>
+<tr data-group="Attack" data-rm="1"><td>低身跃扑</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_Pounce_RM.fbx">AS_Rasp_Pounce_RM</a></td><td>2.33 s</td><td>70</td><td>X +252.00</td><td>—</td><td>26–32</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>正面受击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitFront.fbx">AS_Rasp_HitFront</a></td><td>0.83 s</td><td>25</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>背后受击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitBack.fbx">AS_Rasp_HitBack</a></td><td>0.90 s</td><td>27</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>左侧受击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitLeft.fbx">AS_Rasp_HitLeft</a></td><td>0.87 s</td><td>26</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>右侧受击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitRight.fbx">AS_Rasp_HitRight</a></td><td>0.87 s</td><td>26</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>头部受击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitHead.fbx">AS_Rasp_HitHead</a></td><td>1.00 s</td><td>30</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>左腿中击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitLegLeft.fbx">AS_Rasp_HitLegLeft</a></td><td>1.33 s</td><td>40</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>右腿中击</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_HitLegRight.fbx">AS_Rasp_HitLegRight</a></td><td>1.33 s</td><td>40</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="0"><td>失衡踉跄后退</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_StaggerBack.fbx">AS_Rasp_StaggerBack</a></td><td>1.63 s</td><td>49</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Reaction" data-rm="1"><td>失衡踉跄后退</td><td><a href="Rasp_UE5/Animations/Reaction/AS_Rasp_StaggerBack_RM.fbx">AS_Rasp_StaggerBack_RM</a></td><td>1.63 s</td><td>49</td><td>X -84.00</td><td>—</td><td>—</td></tr>
+<tr data-group="Death" data-rm="0"><td>后仰倒地</td><td><a href="Rasp_UE5/Animations/Death/AS_Rasp_DeathBack.fbx">AS_Rasp_DeathBack</a></td><td>2.80 s</td><td>84</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Death" data-rm="0"><td>跪落后前扑</td><td><a href="Rasp_UE5/Animations/Death/AS_Rasp_DeathFront.fbx">AS_Rasp_DeathFront</a></td><td>3.00 s</td><td>90</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Special" data-rm="0"><td>仰卧撑地复起</td><td><a href="Rasp_UE5/Animations/Special/AS_Rasp_GetUpBack.fbx">AS_Rasp_GetUpBack</a></td><td>2.37 s</td><td>71</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Idle" data-rm="0"><td>四足伏视</td><td><a href="Rasp_UE5/Animations/Idle/AS_Rasp_CrawlIdle.fbx">AS_Rasp_CrawlIdle</a></td><td>3.33 s</td><td>100</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="0"><td>四足追行</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Crawl.fbx">AS_Rasp_Crawl</a></td><td>1.20 s</td><td>36</td><td>原地</td><td>是</td><td>—</td></tr>
+<tr data-group="Locomotion" data-rm="1"><td>四足追行</td><td><a href="Rasp_UE5/Animations/Locomotion/AS_Rasp_Crawl_RM.fbx">AS_Rasp_Crawl_RM</a></td><td>1.20 s</td><td>36</td><td>X +94.00</td><td>是</td><td>—</td></tr>
+<tr data-group="Special" data-rm="0"><td>俯身伏地</td><td><a href="Rasp_UE5/Animations/Special/AS_Rasp_DropToCrawl.fbx">AS_Rasp_DropToCrawl</a></td><td>1.13 s</td><td>34</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Special" data-rm="0"><td>撑地起立</td><td><a href="Rasp_UE5/Animations/Special/AS_Rasp_RiseFromCrawl.fbx">AS_Rasp_RiseFromCrawl</a></td><td>1.43 s</td><td>43</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Attack" data-rm="0"><td>伏地左爪横掠</td><td><a href="Rasp_UE5/Animations/Attack/AS_Rasp_CrawlRake.fbx">AS_Rasp_CrawlRake</a></td><td>1.43 s</td><td>43</td><td>原地</td><td>—</td><td>17–22</td></tr>
+<tr data-group="Death" data-rm="0"><td>伏行失力倒地</td><td><a href="Rasp_UE5/Animations/Death/AS_Rasp_DeathCrawl.fbx">AS_Rasp_DeathCrawl</a></td><td>2.00 s</td><td>60</td><td>原地</td><td>—</td><td>—</td></tr>
+<tr data-group="Special" data-rm="0"><td>俯卧撑起转伏姿</td><td><a href="Rasp_UE5/Animations/Special/AS_Rasp_GetUpFront.fbx">AS_Rasp_GetUpFront</a></td><td>2.27 s</td><td>68</td><td>原地</td><td>—</td><td>—</td></tr></tbody></table></div>
+<div class="small"><span id="count">54 个文件</span>　·　30 fps，帧号从 0 起计。X 向前，Y 向右，距离单位为 cm。<a href="Rasp_UE5/Docs/Clips_30.csv">动作表</a>　<a href="Rasp_UE5/Docs/Events_30.csv">事件表</a></div>
+</section>
+<section id="guides">
+<h2>导入与使用</h2>
+<p class="tip">先导入 Rasp_UE5/Mesh/SK_Rasp.fbx 并创建新骨架。动画按需导入。FBX 已做独立解析和 Blender 回读，当前未在 Unreal Editor 中实测。</p>
+<details id="guide1"><summary><small>01</small>UE5 导入与验证</summary><article><h1 id="g1-溺声-rasp">溺声　RASP</h1>
+<p>一个为狭窄通道设计的写实变异追猎者。站立时它能用长臂封路，双手撑地后能钻入低通道。主要动作线索来自颈背呼吸囊、下颌和肩带。两臂等长，掌和五指镜像。躯干直接由连续的生物皮膜覆盖，全身无服装、护甲或骨质外壳。</p>
+<p><strong>首次导入请从 <a href="Rasp_UE5/Mesh/SK_Rasp.fbx">SK_Rasp.fbx</a> 开始。</strong> 这是厘米制 FBX 源资产包。导入后由 UE5 生成本项目的骨骼网格、骨架与动画资源。只做预览可以先导入主网格、三张基础贴图和一个 <a href="Rasp_UE5/Animations/Idle/AS_Rasp_Idle.fbx">待机动作</a>。使用 UE 5.5 且要全量导入时，可以按<a href="#guide2">脚本说明</a>运行 <a href="Rasp_UE5/Tools/Import_Rasp.py">Import_Rasp.py</a>。两条路径任选其一。</p>
+<h2 id="g1-01-网格与骨架">01　网格与骨架</h2>
+<ol type="1">
+<li>先完整解压。打开 Content Browser，在空文件夹导入单个 <code>Mesh/SK_Rasp.fbx</code>。选择 <strong>Skeletal Mesh</strong>，开启 <strong>Import Mesh</strong>，<strong>Skeleton</strong> 留空以创建新骨架。关闭 <strong>Import Animations</strong>、<strong>Import Materials</strong> 和 <strong>Import Textures</strong>。物理资产按项目需要创建。</li>
+<li>传统 FBX 导入器中，设 <strong>Import Uniform Scale = 1</strong>，位移和旋转均为零。关闭 <strong>Convert Scene</strong>、<strong>Convert Scene Unit</strong>、<strong>Force Front XAxis</strong>，所有网格及动画保持相同设置。文件已按 +X 前、+Z 上、厘米制摆放。法线选 <strong>Import Normals and Tangents</strong>。关闭 <strong>Use T0 As Ref Pose</strong> 和 <strong>Update Skeleton Reference Pose</strong>。</li>
+<li>打开骨骼网格体，查看绑定姿势和骨骼树。预期身高约 <strong>213 cm</strong>，唯一顶层骨骼是 <code>root</code>，其下为 <code>pelvis</code>。网格只有一个材质槽。若模型旋转 90° 或相差百倍大小，先核对导入选项，再导动画。</li>
+<li>要使用远近切换，从 Skeletal Mesh Editor 的 LOD 导入功能依次载入 <a href="Rasp_UE5/Mesh/LODs/SK_Rasp_LOD1.fbx">LOD1</a> 和 <a href="Rasp_UE5/Mesh/LODs/SK_Rasp_LOD2.fbx">LOD2</a>，将其附加到已有网格。手动切换三个层级，检查轮廓和材质槽。若特写时细小 UV 岛出现接缝，可比较 Build Settings 中 <strong>Use Full Precision UVs</strong> 开关的结果。</li>
+</ol>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>层级</th>
+<th style="text-align: right;">三角面</th>
+<th style="text-align: right;">FBX 控制点</th>
+<th style="text-align: right;">每侧外臂镜像点</th>
+<th>推荐观看距离</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>LOD0</td>
+<td style="text-align: right;">115,308</td>
+<td style="text-align: right;">57,678</td>
+<td style="text-align: right;">7,658</td>
+<td>近景、过场、首领战</td>
+</tr>
+<tr class="even">
+<td>LOD1</td>
+<td style="text-align: right;">52,000</td>
+<td style="text-align: right;">26,024</td>
+<td style="text-align: right;">3,775</td>
+<td>普通交战</td>
+</tr>
+<tr class="odd">
+<td>LOD2</td>
+<td style="text-align: right;">23,600</td>
+<td style="text-align: right;">11,824</td>
+<td style="text-align: right;">1,780</td>
+<td>远景、群体</td>
+</tr>
+</tbody>
+</table></div>
+<p>三档都使用同一套 UV 图集、材质和自定义的 55 骨骨架，每顶点最多四个骨骼影响。UE 可因接缝和切线拆点，渲染顶点数可能增加。双臂从肩经肘到腕均为 86.67 cm。表中镜像点按离身体中线超过 29 cm 的范围计数。动作中左右手会分别承重、抓握和出击。</p>
+<p>这副骨架有独立的 <code>jaw</code>、背囊骨 <code>bellows</code> 和每指三节的手骨。导入同包动画直接选本次创建的 Skeleton。若要使用 Manny 的其他动画，需另建 IK Rig 与 IK Retargeter 并校准肢长和伏姿。</p>
+<blockquote>
+<p>UE 小版本会影响 FBX 面板。若 Interchange 隐藏了传统选项，先在 Output Log 的 Cmd 查询 <code>Interchange.FeatureFlags.Import.FBX</code>。在保留传统导入器且支持该开关的版本中，原值为 1 时可临时输入 <code>Interchange.FeatureFlags.Import.FBX 0</code>，完成本批资源后再恢复为 1。也可继续使用 Interchange，确保动画只选本包骨架，统一比例和朝向，并先做下方的短距离测试。</p>
+</blockquote>
+<h2 id="g1-02-4k-材质">02　4K 材质</h2>
+<p>在 Content Browser 导入 <code>Textures</code> 下的四张 4096 × 4096 PNG。新建 <strong>Opaque / Default Lit</strong> 材质 <code>M_Rasp</code>。以下连接完成后，将材质赋给网格的第一个材质槽。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>纹理</th>
+<th>sRGB</th>
+<th>压缩与连接</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="Rasp_UE5/Textures/T_Rasp_BaseColor.png">BaseColor</a></td>
+<td>开</td>
+<td>Default，RGB → Base Color</td>
+</tr>
+<tr class="even">
+<td><a href="Rasp_UE5/Textures/T_Rasp_Normal_DX.png">Normal_DX</a></td>
+<td>关</td>
+<td>Normalmap，RGB → Normal。已按 DirectX 切线空间输出，<strong>Flip Green Channel 关闭</strong></td>
+</tr>
+<tr class="odd">
+<td><a href="Rasp_UE5/Textures/T_Rasp_ORM.png">ORM</a></td>
+<td>关</td>
+<td>Masks，R → Ambient Occlusion，G → Roughness，B → Metallic</td>
+</tr>
+<tr class="even">
+<td><a href="Rasp_UE5/Textures/T_Rasp_Tissue.png">Tissue</a></td>
+<td>关</td>
+<td>Masks，可选。R 为相对散射强度，G 为湿润度，B 为外露组织区域</td>
+</tr>
+</tbody>
+</table></div>
+<p>基础效果用前三张贴图即可。需要调节手电近景时，先观察牙龈、口缘和鳃膜。湿润差异已经进入粗糙度贴图。用 Tissue.G 做局部调整时，可从 <code>saturate(ORM.G - 0.05 × Tissue.G)</code> 试起。若采用皮肤着色模型，再按项目的散射配置使用 Tissue.R。Tissue.B 可作为受击变色遮罩。避免将整张 Tissue 接入 Emissive 或 Opacity。</p>
+<h2 id="g1-03-动画">03　动画</h2>
+<p>打开 <code>Animations</code> 下对应文件夹，选择需要的 FBX。关闭 <strong>Import Mesh</strong>，开启 <strong>Import Animations</strong>，把 <strong>Skeleton</strong> 设为第 1 步生成的骨架。使用 <strong>Exported Time</strong>，导入骨骼轨道，以 <strong>30 fps</strong> 采样。一个 FBX 对应一条动作。首帧为 F0，片段时长按末帧号除以 30 计算。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>目录</th>
+<th style="text-align: right;">独立动作</th>
+<th style="text-align: right;">另含根运动版</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Idle</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">0</td>
+<td>喘息、警觉、循声、四足待机</td>
+</tr>
+<tr class="even">
+<td>Locomotion</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">12</td>
+<td>起停、慢行、跛行、倒退、侧移、急奔、低伏冲刺、转身、四足追行</td>
+</tr>
+<tr class="odd">
+<td>Attack</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">2</td>
+<td>高扫、低掠、连击、重砸、噬咬、跃扑、伏地抓袭</td>
+</tr>
+<tr class="even">
+<td>Reaction</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td>前后左右、头部、左右腿受击和踉跄</td>
+</tr>
+<tr class="odd">
+<td>Special</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">0</td>
+<td>嘶吼、伏地、起立、两种假死复起</td>
+</tr>
+<tr class="even">
+<td>Death</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">0</td>
+<td>后仰、跪落前扑、伏行失力</td>
+</tr>
+<tr class="odd">
+<td><strong>合计</strong></td>
+<td style="text-align: right;"><strong>39</strong></td>
+<td style="text-align: right;"><strong>15</strong></td>
+<td><strong>54 个文件，2,595 个离散采样帧</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>移动组件驱动</strong>　选择无 <code>_RM</code> 后缀的版本。普通慢行按 89.32 cm/s，急奔按 355 cm/s，四足追行按 78.33 cm/s 起调。90 度转身的偏航曲线和同步帧见<a href="#guide3">动画衔接</a>。</li>
+<li><strong>动画驱动</strong>　选择 <code>_RM</code> 后缀的序列，开启 <strong>Enable Root Motion</strong>。根据状态机或蒙太奇设置 Anim Blueprint 的 <strong>Root Motion Mode</strong>。避免同一方向再叠加移动输入。跃扑根骨沿地面移动，身体的腾空弧线由骨盆表现。</li>
+<li><strong>死亡与复起</strong>　死亡动作关闭循环并保持末帧。假死时可将 <code>DeathBack</code> 接 <code>GetUpBack</code> 返回站姿，或将 <code>DeathFront</code> 接 <code>GetUpFront</code> 转为四足伏姿。伏行失力有独立终姿。</li>
+<li><strong>可选高采样版</strong>　另发的 <code>Rasp_UE5_120Hz.zip</code> 复用主包骨架，保留原时长和命中时机，调整快速落脚的帧间插值。仅在需要近景或慢放时，按扩展包说明另外手工导入。两包合计仍为同一组 39 个基础动作。</li>
+</ul>
+<h3 id="g1-四个快速检查">四个快速检查</h3>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>操作</th>
+<th>预期</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>播放 <code>AS_Rasp_Idle</code></td>
+<td>4.8 秒，145 个采样，下颌、呼吸囊与手指都有变化，循环衔接</td>
+</tr>
+<tr class="even">
+<td>对比 <code>Walk</code> 与 <code>Walk_RM</code></td>
+<td>前者原地，后者一周期前进 131 cm。左右以角色自身为准</td>
+</tr>
+<tr class="odd">
+<td>连播 <code>WalkStart_RM → Walk_RM → WalkStop_RM</code></td>
+<td>按原始速度、无混合损失，累计约 179.5 cm，用时约 2.77 秒</td>
+</tr>
+<tr class="even">
+<td>播放 <code>Pounce_RM</code> 与 <code>DeathFront</code></td>
+<td>跃扑根骨前移 252 cm，命中窗口 F26–32。前扑倒地于 F74 停稳，保持至 F90</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="g1-04-战斗和技术资料">04　战斗和技术资料</h2>
+<ul>
+<li><a href="Rasp_UE5/Docs/Clips_30.csv">动作索引</a> 可按动作名、循环、位移或片段时长筛选。表中的 XYZ 和偏航均使用 UE 角色局部方向，X 向前，Y 向右，Z 向上。</li>
+<li><a href="Rasp_UE5/Docs/Events_30.csv">事件表</a> 含 200 个落脚、动作提示与命中标记。命中表中的末帧包含在有效期内，按秒设置 Notify State 时使用下一个采样时刻作为结束。也提供<a href="Rasp_UE5/Docs/Animations_30.json">结构化 JSON</a>。</li>
+<li>可在内容浏览器选择本包的移动和攻击动画，使用<a href="#guide5">可选同步标记与命中曲线脚本</a>添加 36 个 Sync Marker 和 10 条攻击曲线。核对后手动保存。</li>
+<li>用浏览器打开<a href="Rasp_UE5/Docs/AttackPreview.html">命中轨迹调试页</a>，可拖动站立或蹲伏胶囊靶，检查 7 种攻击。详见<a href="#guide4">战斗接入说明</a>。该页内嵌数据，可断网使用。配套两张 CSV 和 C++ 行结构用于项目自行建立 DataTable。</li>
+<li><a href="#guide3">动画衔接</a> 整理起停、失衡、四足移动、复起和通道净高。<a href="#guide7">设定与设计研究</a> 说明动作预兆和参考资料。<a href="Rasp_UE5/Docs/Bones.csv">骨架表</a> 给出每根骨的父级和参考位置。</li>
+<li>主包提供可导入的网格、纹理、动画和接入数据。伤害逻辑、AI、Anim Blueprint、AnimNotify、布娃娃与场景碰撞由项目配置。批量导入与标记脚本分别执行。</li>
+<li><a href="Rasp_UE5/Docs/FBX_QA.json">FBX 核验</a>、<a href="Rasp_UE5/Docs/Mesh_QA.json">网格与对称性</a>、<a href="Rasp_UE5/Docs/Floor_30.json">逐帧离地高度</a> 和 <a href="Rasp_UE5/Docs/Blender_QA.json">Blender 回读</a> 记录技术检查。解压后可用 <code>SHA256SUMS.txt</code> 核对文件。</li>
+</ul>
+<h2 id="g1-05-验证范围">05　验证范围</h2>
+<p>FBX 由 Blender 4.3.2 输出，二进制版本 7.4。用独立 ufbx 解析器检查 3 个网格与全部 54 个动画的骨架、时间与关键帧。另在 Blender 新场景导入主网格，将每个独立动画挂到同一骨架，每段抽查 5 帧的所有顶点。贴地检查覆盖三个 LOD 的全部原始采样。UE 的压缩、混合与斜坡会影响脚底接触，必要时使用足部 IK。</p>
+<p><strong>未在 Unreal Editor 内实测。</strong> Epic 文档以 FBX SDK 2020.2 为导入基准。建议先在目标版本跑完上述四项检查，再接入游戏。两份可选脚本按 UE 5.5 的 Python API 编写，分别通过 8 组和 6 组模拟测试。</p>
+<p><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-import-options-reference-in-unreal-engine">FBX 导入选项</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/fbx-animation-pipeline-in-unreal-engine">动画导入流程</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/root-motion-in-unreal-engine">根运动</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/interchange-import-reference-in-unreal-engine">Interchange 导入参考</a></p>
+</article></details>
+<details id="guide2"><summary><small>02</small>批量导入骨架、网格与动画</summary><article><h1 id="g2-溺声--ue-55-编辑器批量导入">溺声 · UE 5.5 编辑器批量导入</h1>
+<p><code>Tools/Import_Rasp.py</code> 会新建一套骨骼网格体、骨架、动画、纹理和基础材质。只需导入一部分资源时，更适合按主说明手动操作。</p>
+<p><strong>验证范围</strong>　已按 UE 5.5 的 Python API 文档核对接口，用本包文件和模拟编辑器测试导入步骤与故障处理。尚未在 Unreal Editor 中实机运行。推荐先用空白项目试导，检查朝向、材质与根运动。Epic 将这一版 Python API 标为实验性功能。</p>
+<h2 id="g2-运行">运行</h2>
+<ol type="1">
+<li><p>完整解压 <code>Rasp_UE5</code>。让 <code>Tools</code>、<code>Mesh</code>、<code>Textures</code> 和 <code>Animations</code> 保持同级。脚本从自身所在位置查找资源，不用改代码或安装系统 Python。</p></li>
+<li><p>在 UE 5.5 的 <strong>Edit → Plugins</strong> 中启用 <strong>Python Editor Script Plugin</strong>。建议同时启用 <strong>Editor Scripting Utilities</strong>。重启编辑器，等内容浏览器完成资源扫描，退出播放或模拟模式。</p></li>
+<li><p>从 <strong>File → Execute Python Script</strong> 选择解压后的 <code>Tools/Import_Rasp.py</code>。也可以在 <strong>Output Log</strong> 底部的 <strong>Cmd</strong> 输入以下命令，将引号内的路径换成实际文件路径。两种方式选一种。</p>
+<pre class="text"><code>py &quot;D:/Assets/Rasp_UE5/Tools/Import_Rasp.py&quot;</code></pre></li>
+<li><p>在 <strong>Output Log</strong> 搜索 <code>[Rasp]</code>。完整通过时，末行应显示 <code>动画通过 54/54 | 可选项警告 0</code>。“新建目录”一行给出本次目录，默认 <code>/Game/Rasp</code> 对应内容浏览器的 <code>Content/Rasp</code>。</p></li>
+</ol>
+<p>每次运行分配独立目录。遇到同名文件夹、同名资产或已注册内容会顺延至 <code>Rasp_02</code>、<code>Rasp_03</code> 等。脚本只保存本次生成的资源，不删除旧文件，也不执行 Save All。取消会在当前任务结束后生效。中断后已保存的内容保留，未通过核验的对象可能仍在编辑器内处于未保存状态。重跑会另外创建一套资源。</p>
+<h2 id="g2-导入结果与检查方法">导入结果与检查方法</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>位置</th>
+<th>预期结果</th>
+<th>实机检查</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Mesh</code></td>
+<td><code>SK_Rasp</code> 和一个新骨架。主网格读入法线与切线，LOD1、LOD2 依次附加在同一网格上。</td>
+<td>切换 LOD0、1、2，比较肩颈、指爪和嘴部。应朝 +X、+Z 向上。</td>
+</tr>
+<tr class="even">
+<td><code>Animations</code></td>
+<td>六类共 54 条 Anim Sequence，30 fps，复用同一骨架。15 条 <code>_RM</code> 启用根运动，19 条循环片段勾选 Loop。</td>
+<td><code>AS_Rasp_Idle</code> 应为 4.8 秒，含首尾 145 个采样。对照 <code>AS_Rasp_Walk</code> 和 <code>AS_Rasp_Walk_RM</code>，在动画预览中观察根轨迹并切换根运动处理。死亡动作关闭循环。</td>
+</tr>
+<tr class="odd">
+<td><code>Textures</code></td>
+<td>导入四张 PNG，仅 BaseColor 开 sRGB。Normal_DX 使用 Normalmap 压缩，Flip Green Channel 关闭。ORM 和 Tissue 使用 Masks。</td>
+<td>用侧光看肌理起伏。若凹凸方向反了，先检查法线纹理和绿色通道。</td>
+</tr>
+<tr class="even">
+<td><code>Materials</code></td>
+<td>骨骼网格体材质 <code>M_Rasp</code> 绑定至唯一材质槽。BaseColor 接 Base Color，Normal_DX 接 Normal。ORM 的 R、G、B 依次接 Ambient Occlusion、Roughness、Metallic。Tissue 只导入，保留作后续调整。</td>
+<td>等待着色器编译完成。若出现默认棋盘格，检查材质编译日志、材质槽和纹理采样类型。</td>
+</tr>
+</tbody>
+</table></div>
+<p>脚本核对动画骨架、采样数、时长、根运动开关及循环标志。动画蓝图或状态机可以覆盖播放行为。在游戏中驱动角色位移，还要为动画蓝图选择适合项目的 Root Motion Mode。脚本不创建物理资产、碰撞体、动画通知、动画蓝图或战斗逻辑。</p>
+<h2 id="g2-有警告或错误时">有警告或错误时</h2>
+<ul>
+<li><strong>传统 FBX 选项未生效。</strong> 脚本为主网格和动画显式指定 <code>FbxFactory</code> 与 <code>FbxImportUI</code>，并检查返回的导入类型和参数。只出现“检测到 Interchange”时可继续。若实际返回的类型、方向或比例异常，脚本会停止。先在 <strong>Output Log → Cmd</strong> 输入 <code>Interchange.FeatureFlags.Import.FBX</code> 查看原值。若为 1，可在此会话中输入 <code>Interchange.FeatureFlags.Import.FBX 0</code>，再运行脚本。完成后输入 <code>Interchange.FeatureFlags.Import.FBX 1</code> 恢复原值。脚本自身不写控制台变量或配置文件。</li>
+<li><strong>手动补入 FBX。</strong> 主网格、LOD 与动画统一关闭 <strong>Convert Scene</strong>、<strong>Convert Scene Unit</strong>、<strong>Force Front XAxis</strong>，保持 <strong>Import Uniform Scale = 1</strong>，导入位移和旋转均为零。网格选择 <strong>Import Normals and Tangents</strong>。动画选择刚生成的骨架，关闭 <strong>Import Mesh</strong>，开启 <strong>Import Animations</strong>，使用 <strong>Exported Time</strong> 与 30 fps。</li>
+<li><strong>某级 LOD 警告。</strong> 先在骨骼网格体编辑器检查实际层数。UE 的 <code>import_lod</code> 只接收主网格、层级与文件路径，无法逐级传入整套 FBX 参数。脚本检查返回值、层数和重算法线及切线的开关。若缺失，从 <code>Mesh/LODs</code> 按顺序导入缺少的层级。若已经有该级，先检查 Build Settings 中的 Recompute Normals 和 Recompute Tangents 是否关闭。</li>
+<li><strong>纹理或材质警告。</strong> 先按上表检查纹理压缩和 sRGB，再手工补连缺失的输入并指定材质槽。脚本会继续导入动画。</li>
+<li><strong>动画数量不足。</strong> 查找日志列出的具体文件。核对解压目录、骨架和 30 fps 设置。脚本在创建目录前检查主网格和全部动画的文件头。导入期间单条动画校验失败会记录文件名并继续其他动画。若出现目标重名、资源越界或保存失败，先查本次目录和内容目录写入权限。</li>
+</ul>
+<h2 id="g2-epic-官方资料">Epic 官方资料</h2>
+<p><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/scripting-the-unreal-editor-using-python?application_version=5.5">UE 5.5 编辑器 Python 脚本</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/importing-assets-using-interchange-in-unreal-engine?application_version=5.5">Interchange 与 FBX 开关</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AssetImportTask?application_version=5.5">AssetImportTask</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/FbxImportUI?application_version=5.5">FbxImportUI</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/SkeletalMeshEditorSubsystem?application_version=5.5">SkeletalMeshEditorSubsystem</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/MaterialEditingLibrary?application_version=5.5">MaterialEditingLibrary</a></p>
+</article></details>
+<details id="guide3"><summary><small>03</small>移动、扑击与倒地的衔接</summary><article><h1 id="g3-溺声--ue5-动画衔接">溺声 · UE5 动画衔接</h1>
+<p>下面省略文件名前缀 <code>AS_Rasp_</code>。帧号从 F0 开始，每秒 30 帧。<strong>相等衔接</strong>表示前一段的指定帧和后一段 F0 的全身姿势相同。根运动版先扣除累计根变换再比较，角色在关卡中保留已经走过的距离和朝向。</p>
+<h2 id="g3-可直接衔接的动作">可直接衔接的动作</h2>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>入口</th>
+<th>中间动作</th>
+<th>出口</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Idle</code> F0</td>
+<td><code>WalkStart</code> 播至 F18</td>
+<td><code>Walk</code> F0</td>
+</tr>
+<tr class="even">
+<td><code>Walk</code> F0 或 F44</td>
+<td><code>WalkStop</code> 播至 F21</td>
+<td><code>Idle</code> F0</td>
+</tr>
+<tr class="odd">
+<td><code>Idle</code> F0</td>
+<td><code>IdleAlert</code>、<code>Listen</code>、<code>Roar</code>、左右转身、站姿攻击或任一受击动作，各自播到末帧</td>
+<td><code>Idle</code> F0</td>
+</tr>
+<tr class="even">
+<td><code>Idle</code> F0</td>
+<td><code>DropToCrawl</code> F34</td>
+<td><code>CrawlIdle</code> F0</td>
+</tr>
+<tr class="odd">
+<td><code>CrawlIdle</code> F0</td>
+<td><code>CrawlRake</code> F43</td>
+<td><code>CrawlIdle</code> F0</td>
+</tr>
+<tr class="even">
+<td><code>CrawlIdle</code> F0</td>
+<td><code>RiseFromCrawl</code> F43</td>
+<td><code>Idle</code> F0</td>
+</tr>
+<tr class="odd">
+<td><code>Idle</code> F0</td>
+<td><code>DeathBack</code> F68–84 停稳 → <code>GetUpBack</code> F71</td>
+<td><code>Idle</code> F0</td>
+</tr>
+<tr class="even">
+<td><code>Idle</code> F0</td>
+<td><code>DeathFront</code> F74–90 停稳 → <code>GetUpFront</code> F68</td>
+<td><code>CrawlIdle</code> F0</td>
+</tr>
+<tr class="odd">
+<td><code>CrawlIdle</code> F0</td>
+<td><code>DeathCrawl</code> F48–60 停稳</td>
+<td>保持倒地</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>假死</strong>可在 <code>Settled</code> 起冻结倒地姿势，保留角色根位置，收到唤醒指令后从对应起身段的 F0 播放。前扑复起后可以直接接 <code>CrawlRake</code>，也能通过 <code>RiseFromCrawl</code> 站立。四足失力倒地有独立终姿，未配同姿起身段。若已启用布娃娃物理，先从当前物理姿态混合回对应倒地姿势。真正死亡时关闭循环，保持末帧。</p>
+<h2 id="g3-需要混合的情况">需要混合的情况</h2>
+<ul>
+<li>若从任意呼吸相位触发攻击，或中途切入受击、死亡，建议先试 0.06–0.12 秒混合。命中窗口和受击事件以新动画的播放位置计时。打断时关闭上一段的伤害判定。详见<a href="#guide4">近战命中调试</a>。</li>
+<li>步态间转换先试 0.12–0.20 秒混合。在 Anim Sequence 添加同名 <code>FootL</code>、<code>FootR</code> 同步标记，加入同一 Sync Group。右移从右脚先落地，跛行左右节奏不均，按脚侧对齐。四足追行使用单独分组，和 <code>CrawlIdle</code> 之间短混合。低伏追逐 <code>RushLow</code> 仍是双足步态。</li>
+<li>表中相等的是姿势，接缝速度可能变化。拼接烘焙时共用边界帧。离开循环的任意帧都要考虑支撑脚位置，避免把双脚同时拖向新位置。</li>
+</ul>
+<h2 id="g3-步频与移动速度">步频与移动速度</h2>
+<p>1 倍速时，周期为末帧号除以 30。以角色朝向为基准，X 向前，Y 向右，单位为厘米。原地版可用实际平面速度除以表中基准速度作为 Play Rate 初值。速度相差很大时切换步态。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>动作</th>
+<th style="text-align: right;">末帧</th>
+<th style="text-align: right;">左脚 / 右脚落地帧</th>
+<th style="text-align: right;">每周期位移</th>
+<th style="text-align: right;">基准速度 cm/s</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>Limp</code></td>
+<td style="text-align: right;">56</td>
+<td style="text-align: right;">0 / 30</td>
+<td style="text-align: right;">X +87</td>
+<td style="text-align: right;">46.61</td>
+</tr>
+<tr class="even">
+<td><code>Walk</code></td>
+<td style="text-align: right;">44</td>
+<td style="text-align: right;">0 / 22</td>
+<td style="text-align: right;">X +131</td>
+<td style="text-align: right;">89.32</td>
+</tr>
+<tr class="odd">
+<td><code>Run</code></td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">0 / 12</td>
+<td style="text-align: right;">X +284</td>
+<td style="text-align: right;">355.00</td>
+</tr>
+<tr class="even">
+<td><code>RushLow</code></td>
+<td style="text-align: right;">22</td>
+<td style="text-align: right;">0 / 11</td>
+<td style="text-align: right;">X +244</td>
+<td style="text-align: right;">332.73</td>
+</tr>
+<tr class="odd">
+<td><code>Backpedal</code></td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">0 / 20</td>
+<td style="text-align: right;">X −94</td>
+<td style="text-align: right;">70.50</td>
+</tr>
+<tr class="even">
+<td><code>StrafeLeft</code></td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0 / 15</td>
+<td style="text-align: right;">Y −64</td>
+<td style="text-align: right;">64.00</td>
+</tr>
+<tr class="odd">
+<td><code>StrafeRight</code></td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">15 / 0</td>
+<td style="text-align: right;">Y +64</td>
+<td style="text-align: right;">64.00</td>
+</tr>
+<tr class="even">
+<td><code>Crawl</code></td>
+<td style="text-align: right;">36</td>
+<td style="text-align: right;">21 / 3</td>
+<td style="text-align: right;">X +94</td>
+<td style="text-align: right;">78.33</td>
+</tr>
+</tbody>
+</table></div>
+<p><code>Crawl</code> 左手 F0、右手 F18 着地。落地标记每周期触发一次，首尾相同的落地只记一次。上述同步标记及动画通知需在 UE5 中设置。</p>
+<h2 id="g3-原地与根运动">原地与根运动</h2>
+<p><strong>原地版</strong>由移动组件控制位移和朝向。<code>TurnLeft90</code> 和 <code>TurnRight90</code> 在 F4–31 之间同步改变角色偏航，分别左转 90°、右转 90°。可用 <code>u = Clamp((帧号 - 4) / 27, 0, 1)</code>，累计偏航取 <code>±90° × u² × (3 - 2u)</code>，UE 左转为负。</p>
+<p><strong><code>_RM</code> 版</strong>在 Anim Sequence 开启 Enable Root Motion。若只用蒙太奇驱动突进，Anim Blueprint 可选 Root Motion from Montages Only。若由状态机中的移动循环驱动角色，需让 Root Motion Mode 允许提取这些序列的根运动。切换驱动方式时保持脚步相位，停止同方向额外位移或转向输入，离开后从当前胶囊位置继续。</p>
+<ul>
+<li>平地测试可串联 <code>WalkStart_RM</code>、一轮 <code>Walk_RM</code>、<code>WalkStop_RM</code>。无碰撞、无混合损失时用时 83/30 秒，前进 15.58 + 131 + 32.92 = <strong>179.50 cm</strong>。</li>
+<li><code>LungeBite_RM</code> 前进 106 cm，<code>Pounce_RM</code> 前进 252 cm，<code>StaggerBack_RM</code> 后退 84 cm。跃扑离地弧线在骨盆上，根骨沿地面移动。若玩法需要胶囊也跃过障碍，应另行处理碰撞和垂直位移，避免叠加两次腾空高度。</li>
+</ul>
+<h2 id="g3-通道净高">通道净高</h2>
+<p>按 1 倍尺寸的主网格测量并向上取整，四足追行最高 <strong>111 cm</strong>，伏地横掠最高 <strong>119 cm</strong>，撑地起立会短暂达到 <strong>208 cm</strong>。离开低通道前检查起身空间。<code>RushLow</code> 最高仍有 181 cm。举臂重砸在 F23 达到 <strong>278 cm</strong> 的净高需求，低天花板下可改用横扫或噬咬。实际场景还应留出坡度和动画混合余量。</p>
+<h2 id="g3-平地复验">平地复验</h2>
+<p>导出前以三个细节级别的实际蒙皮网格检查全部 2,595 个采样帧，最低顶点都在地面或以上。额外按每秒 120 次模拟父骨骼空间的位移和四元数插值时，跃扑落地 F31.5 的左脚最低约低于地面 5.8 毫米。UE5 压缩、重定向、混合和斜坡会改变接触位置。需要近距离拍脚时，在落脚阶段用足部 IK 贴合场景，起跳和摆腿阶段释放约束。</p>
+</article></details>
+<details id="guide4"><summary><small>04</small>近战命中区间与连续检测</summary><article><h1 id="g4-溺声--近战命中调试">溺声 · 近战命中调试</h1>
+<p>用浏览器打开 <a href="Rasp_UE5/Docs/AttackPreview.html">攻击轨迹</a>。切换攻击，在俯视图中点选或拖动胶囊靶，观察侧视图的高度。点时间轴下方的判定条可跳到该击前伸最远的一帧。首页停在该帧，首次播放从第 0 帧开始。所有数据已嵌入页面，可离线使用。</p>
+<p><strong>试一下高低连撕。</strong> 选择 <code>DoubleRend</code>，把靶放在 X = 130、Y = 0。站立时两击都能打中。换成蹲姿，高扫会从上方掠过，第二击仍会命中。</p>
+<p><strong>再试伏地左爪横掠。</strong> 选择 <code>CrawlRake</code>，把靶放在 X = 180、Y = 0。左爪从角色左侧向前扫过，站立和蹲伏都能打中。切换到站姿低掠 <code>RakeLow</code>，重新设定相同靶位，这一击会落空。</p>
+<h2 id="g4-有效时段与距离">有效时段与距离</h2>
+<p>共 9 个攻击动画文件，包含 10 个命中时段与 272 个逐帧球心。长度单位为 <strong>cm</strong>，时间为 <strong>秒</strong>，播放速度为 1 倍。帧从 0 开始，30 fps，含首尾。表中秒数为显示近似值，起始时刻包含在内，结束时刻不包含。用帧号做精确判断。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>动作与部位</th>
+<th>窗口行名</th>
+<th style="text-align: right;">帧</th>
+<th style="text-align: right;">秒</th>
+<th style="text-align: right;">前伸最远 / 帧</th>
+<th style="text-align: right;">站立靶 X</th>
+<th style="text-align: right;">蹲伏靶 X</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>右臂高扫 · 右手</td>
+<td><code>SwipeRight_H1</code></td>
+<td style="text-align: right;">20–25</td>
+<td style="text-align: right;">0.667–0.867</td>
+<td style="text-align: right;">157.8 / F22</td>
+<td style="text-align: right;">90–181</td>
+<td style="text-align: right;">未命中</td>
+</tr>
+<tr class="even">
+<td>左臂低掠 · 左手</td>
+<td><code>RakeLow_H1</code></td>
+<td style="text-align: right;">19–24</td>
+<td style="text-align: right;">0.633–0.833</td>
+<td style="text-align: right;">134.0 / F21</td>
+<td style="text-align: right;">73–161</td>
+<td style="text-align: right;">73–161</td>
+</tr>
+<tr class="odd">
+<td>高低连撕 · 右手</td>
+<td><code>DoubleRend_H1</code></td>
+<td style="text-align: right;">14–18</td>
+<td style="text-align: right;">0.467–0.633</td>
+<td style="text-align: right;">155.9 / F16</td>
+<td style="text-align: right;">89–182</td>
+<td style="text-align: right;">未命中</td>
+</tr>
+<tr class="even">
+<td>高低连撕 · 左手</td>
+<td><code>DoubleRend_H2</code></td>
+<td style="text-align: right;">31–35</td>
+<td style="text-align: right;">1.033–1.200</td>
+<td style="text-align: right;">149.0 / F32</td>
+<td style="text-align: right;">86–176</td>
+<td style="text-align: right;">86–176</td>
+</tr>
+<tr class="odd">
+<td>蓄力砸击 · 右手</td>
+<td><code>OverheadCrush_H1</code></td>
+<td style="text-align: right;">33–39</td>
+<td style="text-align: right;">1.100–1.333</td>
+<td style="text-align: right;">158.2 / F34</td>
+<td style="text-align: right;">63–185</td>
+<td style="text-align: right;">63–176</td>
+</tr>
+<tr class="even">
+<td>突进噬咬 · 口部</td>
+<td><code>LungeBite_H1</code></td>
+<td style="text-align: right;">19–23</td>
+<td style="text-align: right;">0.633–0.800</td>
+<td style="text-align: right;">88.0 / F22</td>
+<td style="text-align: right;">39–113</td>
+<td style="text-align: right;">未命中</td>
+</tr>
+<tr class="odd">
+<td>突进噬咬（根运动） · 口部</td>
+<td><code>LungeBite_RM_H1</code></td>
+<td style="text-align: right;">19–23</td>
+<td style="text-align: right;">0.633–0.800</td>
+<td style="text-align: right;">172.2 / F23</td>
+<td style="text-align: right;">88–196</td>
+<td style="text-align: right;">未命中</td>
+</tr>
+<tr class="even">
+<td>低身跃扑 · 双手</td>
+<td><code>Pounce_H1</code></td>
+<td style="text-align: right;">26–32</td>
+<td style="text-align: right;">0.867–1.100</td>
+<td style="text-align: right;">159.8 / F26</td>
+<td style="text-align: right;">65–184</td>
+<td style="text-align: right;">65–169</td>
+</tr>
+<tr class="odd">
+<td>低身跃扑（根运动） · 双手</td>
+<td><code>Pounce_RM_H1</code></td>
+<td style="text-align: right;">26–32</td>
+<td style="text-align: right;">0.867–1.100</td>
+<td style="text-align: right;">351.3 / F32</td>
+<td style="text-align: right;">253–377</td>
+<td style="text-align: right;">285–377</td>
+</tr>
+<tr class="even">
+<td>伏地左爪横掠 · 左手</td>
+<td><code>CrawlRake_H1</code></td>
+<td style="text-align: right;">17–22</td>
+<td style="text-align: right;">0.567–0.767</td>
+<td style="text-align: right;">195.3 / F19</td>
+<td style="text-align: right;">129–222</td>
+<td style="text-align: right;">129–222</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>前伸最远</strong> 以起始根骨为原点，取所有检测球向前的最远边缘。它可以偏离正中线。<code>_RM</code> 版本已计入该帧以前的根运动。</li>
+<li><strong>靶位 X</strong> 是目标胶囊中心轴沿正前方的地面距离。测试条件为 Y = 0，脚底 Z = 0，半径 28，站高 176、蹲高 104。按 1 cm 步长移动静止靶，逐段检测球形扫掠。目标也有宽度，所以可命中的中心距离能大于手指的实际前伸。表内数值只适用于这个测试模型。</li>
+<li><strong>坐标</strong> 按角色朝向取 X 向前、Y 向右、Z 向上。导入后先让角色正对 +X，静止在平地上比较。若项目给网格做过预旋转或离地偏移，要用实际的脚底根骨基准换算。</li>
+</ul>
+<h2 id="g4-导入-ue5-数据表">导入 UE5 数据表</h2>
+<p>两个 CSV 采用英文列名，首列 <code>Name</code> 为行键。已附匹配的 <a href="Rasp_UE5/Docs/RaspCombatRows.h">RaspCombatRows.h</a>。使用现有 C++ 游戏模块时，将头文件加入模块的 Public 或 Private 源文件目录，编译 Editor 目标并重新打开编辑器。只有蓝图的项目可以在编辑器内建立两个 Structure，按下表设置相同名字和类型，不需要给结构体加 <code>Name</code> 字段。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>CSV</th>
+<th>C++ 行类型</th>
+<th>字段与蓝图类型</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="Rasp_UE5/Docs/DT_RaspWindows.csv">DT_RaspWindows.csv</a></td>
+<td><code>FRaspWindowRow</code></td>
+<td>Name 型 <code>Animation, Effector</code>。Integer 型 <code>HitIndex, FirstFrame, LastFrame, ProbeCount, PeakFrame</code>。Float 型 <code>StartSec, EndSec, MaxDeltaCm</code>。Vector 型 <code>StartMinCm, StartMaxCm, RootMinCm, RootMaxCm</code>。</td>
+</tr>
+<tr class="even">
+<td><a href="Rasp_UE5/Docs/DT_RaspSamples.csv">DT_RaspSamples.csv</a></td>
+<td><code>FRaspSampleRow</code></td>
+<td>Name 型 <code>WindowId, Probe</code>。Integer 型 <code>Frame, ProbeIndex</code>。Float 型 <code>RadiusCm</code>。Vector 型 <code>StartCenterCm, RootCenterCm</code>。</td>
+</tr>
+</tbody>
+</table></div>
+<p>在内容浏览器导入两个 CSV，类型均选 <strong>DataTable</strong>，分别选择对应的行结构。行名使用首列，保留默认导入键。检查 <code>SwipeRight_H1</code> 的 <code>Animation</code> 为 <code>AS_Rasp_SwipeRight</code>，再查球心表 <code>SwipeRight_H1_F20_P0</code>，应返回 <code>PalmR</code>，半径 7.5 cm。<code>Animation</code> 存的是文件基本名，需按项目目录关联实际 Anim Sequence。</p>
+<h2 id="g4-在动画通知中使用">在动画通知中使用</h2>
+<ol type="1">
+<li><strong>决定坐标空间。</strong> 若角色随动画或移动组件前进，将 <code>RootCenterCm</code> 通过当前根骨的落地位置和角色朝向变换到世界空间。若要固定站在原点回放完整轨迹，则将 <code>StartCenterCm</code> 通过动作开始时的基准变换一次。两种位置任选一种。给 <code>_RM</code> 的起始空间数据再叠加角色位移，会把突进算两遍。</li>
+<li><strong>挂载窗口。</strong> 建议给每个时段添加一个 Anim Notify State。起点为 <code>FirstFrame / 30</code>，终点为 <code>(LastFrame + 1) / 30</code>，按动画实际播放进度取样。首帧先做一次重叠检测。窗口内的行键由 <code>窗口行名_F帧号_P球编号</code> 拼出，所有数字无前导零。<code>HitIndex</code> 从 1 起，<code>ProbeIndex</code> 从 0 至 <code>ProbeCount − 1</code>。</li>
+<li><strong>扫过连续轨迹。</strong> 以同编号球的前后位置做 Sphere Trace，半径取 <code>RadiusCm</code>。运行帧率低时依次补齐跨过的采样段。高帧率下可在相邻球心之间做线性插值。最后一个采样点保持到时段结束。窗口 <code>DoubleRend_H1</code> 的单球最大相邻位移达 66.3 cm，单帧只查重叠容易漏判。</li>
+<li><strong>处理伤害。</strong> 忽略自己，按目标和本次命中窗口去重。双手跃扑共用一次命中记录，双连击的第二段可以再次伤害同一目标。打断、死亡、取消或退出窗口时清空历史位置。多人游戏由服务端做最终校验。</li>
+</ol>
+<h3 id="g4-采样部位">采样部位</h3>
+<p>每只手用 4 个相连球。<code>PalmR/L</code> 位于腕和中指掌指关节中点，<code>KnuckleR/L</code>、<code>MiddleR/L</code>、<code>DistalR/L</code> 分别位于 <code>middle_01</code>、<code>middle_02</code>、<code>middle_03</code> 的关节原点，后缀表示左右。一般半径依次为 7.5、6.5、6.5、7。重砸时依据距地高度依次取 7.5、6.5、4.5、3.75，末两球触地时只把球心上提到与半径等高，修正量小于 2 cm。咬击取每排靠近中线的四颗门牙尖端均值，向口内退 4 cm 作为球心。<code>Upper</code> 跟随 <code>head</code>，<code>Lower</code> 跟随 <code>jaw</code>，半径均为 5.5。</p>
+<p><code>StartMinCm / StartMaxCm</code> 与 <code>RootMinCm / RootMaxCm</code> 是该段所有判定球的轴对齐包围盒，包含球半径。它们可做粗筛。精确判定使用逐帧球体。判定球不会贴合每一个指尖和皮肤凸起。动作重定向、运行时混合、IK 或运动扭曲都会改变真实接触点，适合在这些场景中改用实时骨骼位置，保留相同的判定时段。</p>
+<h3 id="g4-校验范围">校验范围</h3>
+<p>生成时回读两张 CSV，检查行键唯一性、时段完整性、每帧球数、左右手对应关系、球体间隙、根骨往返变换和两种空间的包围盒。对每个原地与根运动配对，还会逐球比对其当前根骨坐标。数据来自导出前骨骼姿势，不包含引擎端动画压缩、碰撞通道、墙体、伤害脚本或已经添加通知的 <code>.uasset</code>。</p>
+<p>Epic 参考文档　<a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/data-driven-gameplay-elements-in-unreal-engine">Data Driven Gameplay Elements</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/root-motion-in-unreal-engine">Root Motion</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/BlueprintAPI/Collision/SphereTraceByChannel">Sphere Trace By Channel</a></p>
+</article></details>
+<details id="guide5"><summary><small>05</small>同步标记与攻击曲线</summary><article><h1 id="g5-溺声--在-ue-55-中添加同步标记与攻击曲线">溺声 · 在 UE 5.5 中添加同步标记与攻击曲线</h1>
+<p>这是导入后的可选步骤，供需要混合步态或在动画蓝图中预览攻击时机的项目使用。脚本按 Epic 的 UE 5.5 Python API 编写，已在模拟接口上核对时间、重复运行和同名冲突。尚未在 Unreal Editor 内运行，请先选一条移动和一条攻击验证。</p>
+<h2 id="g5-使用">使用</h2>
+<ol type="1">
+<li>按<a href="#guide1">主说明</a>导入动作，保留文件名。启用 <strong>Python Editor Script Plugin</strong> 和 <strong>Editor Scripting Utilities</strong>。脚本依赖主包的 <code>Docs/Animations_30.json</code>，解压时保留 <code>Tools</code> 和 <code>Docs</code> 的相对位置。</li>
+<li>在 Content Browser 中选择已导入的 <strong>Anim Sequence</strong> 资产。可先试 <code>AS_Rasp_Walk</code> 和 <code>AS_Rasp_DoubleRend</code>。选择直接导入的动画序列，不要选文件夹、蒙太奇或动画蓝图。</li>
+<li>通过 <strong>File → Execute Python Script</strong> 运行 <a href="Rasp_UE5/Tools/Mark_Rasp.py">Mark_Rasp.py</a>。脚本在所选资产上添加缺少的标记或曲线，检查骨骼轨道、片段时长和采样数。原有同名曲线保持不变，同名同步标记时间冲突时跳过该片段。已改名、已重定向或降采样的片段可能被跳过。</li>
+<li>在 Output Log 搜索 <code>[Rasp]</code>，打开动画检查结果，确认后手动保存。<strong>脚本不会保存或删除资产。</strong> 每段动画使用单独的编辑器事务。若有报错，检查这段动画是否留下部分新增内容，再选择撤销或保留。若在操作前已有未保存的修改，请先分清哪些改动来自脚本。</li>
+</ol>
+<h2 id="g5-步态同步">步态同步</h2>
+<p>在 16 段移动循环上，新建或使用 <code>RaspContacts</code> 轨道。双足步态记录 <code>FootL</code> 和 <code>FootR</code>。四足追行额外记录 <code>HandL</code> 和 <code>HandR</code>。主包整套首次运行共写入 36 个 Sync Marker。原地与根运动动作使用相同的周期时刻。</p>
+<p>在动画蓝图中把双足循环播放器放入同一个 Sync Group，四足追行另分一组，避免跨姿态对齐支撑脚。以慢行为例，左脚 F0 着地、右脚 F22 着地，周期结束于 F44。移动起停、受击和死亡事件仍可查阅<a href="Rasp_UE5/Docs/Events_30.csv">事件表</a>。Sync Marker 用于相位对齐，脚步声可另配 AnimNotify。</p>
+<h2 id="g5-近战判定可视化">近战判定可视化</h2>
+<p>9 段攻击动画共有 10 个时间窗口。脚本为每个窗口写一条阶梯形 Float Curve。第一击使用 <code>RaspHit1</code>，高低连撕的第二击另用 <code>RaspHit2</code>。有效期内值为 1，其他时间为 0。两条曲线在动画蓝图中都可通过 <strong>Get Curve Value</strong> 读取。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>连撕窗口</th>
+<th>打开</th>
+<th>关闭</th>
+<th>动画预览</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>RaspHit1</td>
+<td>F14</td>
+<td>F19</td>
+<td>F14–18 右臂高扫</td>
+</tr>
+<tr class="even">
+<td>RaspHit2</td>
+<td>F31</td>
+<td>F36</td>
+<td>F31–35 左臂低掠</td>
+</tr>
+</tbody>
+</table></div>
+<p>在动画预览里显示曲线，并比对手指和口部轨迹。状态机混合与压缩可能改变运行时曲线值。调试时可用大于 0.5 显示判定体。实际伤害应按<a href="#guide4">命中窗口与连续扫掠说明</a>检查跨帧区间与目标去重。曲线本身不会生成碰撞、扣血或执行 AI。</p>
+<p>可选 120 Hz 扩展沿用相同事件秒数，脚本识别其 <code>_120</code> 文件名。不要再把时间乘以四。仅采样帧号需要换算，例如主包的 F14 到 F19 前对应扩展的 F56 到 F76 前。</p>
+<p><a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AnimationLibrary?application_version=5.5">AnimationLibrary</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AnimationDataController?application_version=5.5">AnimationDataController</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/AnimationCurveIdentifier?application_version=5.5">AnimationCurveIdentifier</a> · <a href="https://dev.epicgames.com/documentation/en-us/unreal-engine/python-api/class/RichCurveKey?application_version=5.5">RichCurveKey</a></p>
+</article></details>
+<details id="guide6"><summary><small>06</small>120 Hz 动画扩展</summary><article><h1 id="g6-溺声-ue5-动画扩展--120-hz">溺声　UE5 动画扩展 · 120 Hz</h1>
+<p><strong>先导入主包的 <code>SK_Rasp</code>，保留它生成的 Skeleton。</strong> 本包只含动画与参考表，复用主包的 55 骨骨架、网格与材质。单独解压，按下文手动导入。主包的 <code>Tools/Import_Rasp.py</code> 使用 30 Hz 设置和主包文件名，请勿用它加载本扩展。</p>
+<h2 id="g6-适用场景">适用场景</h2>
+<p>54 个 FBX 对应主包的 39 个独立动作和 15 个根运动版本，动作时长、循环端点和攻击时机一致。每两个原采样点之间增加三个采样点。42 个文件在帧间调整了腿部，保持支撑脚的位置，其余 12 个文件只做了重采样。播放速率保持 1.0。</p>
+<p>建议先试跃扑、奔跑、低伏追逐与突进噬咬。近距离或慢速回放时，较密的关键帧可减小快速屈膝造成的脚底下陷。以跃扑为例，左脚在主包 F31 与 F32 之间的中点模拟值约为地面以下 5.76 毫米。扩展版 F126 的对应位置约在地面以上 1.34 毫米。数值来自导出前的平地网格测试。引擎动画压缩、斜坡或重定向都可能改变结果。</p>
+<h2 id="g6-手动导入">手动导入</h2>
+<p>先在内容浏览器创建独立目录，例如 <code>/Game/Rasp_120/Animations</code>。所有文件名以 <code>_120</code> 结尾，便于与主包并存。不要覆盖主包已有的 Anim Sequence。建议先导入 <a href="Rasp_UE5_120Hz/Animations/Attack/AS_Rasp_Pounce_RM_120.fbx">AS_Rasp_Pounce_RM_120.fbx</a> 核对设置，再批量导入所需动作。</p>
+<p>以下为 UE5 传统 FBX 导入器的选项。不同版本的 Interchange 面板名称可能不同。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>项目</th>
+<th>设置</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Import Mesh / Import Animations</td>
+<td>关闭 / 开启，只导入动画</td>
+</tr>
+<tr class="even">
+<td>Skeleton</td>
+<td>选择主包 <code>SK_Rasp</code> 已使用的 Skeleton</td>
+</tr>
+<tr class="odd">
+<td>Animation Length / Import Bone Tracks</td>
+<td>Exported Time / 开启</td>
+</tr>
+<tr class="even">
+<td>Use Default Sample Rate / Custom Sample Rate</td>
+<td>关闭 / <strong>120</strong>。如有固定 30 Hz 烘焙选项，也要关闭</td>
+</tr>
+<tr class="odd">
+<td>Remove Redundant Keys</td>
+<td>首次核验时关闭，避免导入阶段删减关键帧</td>
+</tr>
+<tr class="even">
+<td>Convert Scene / Convert Scene Unit / Force Front XAxis</td>
+<td>与主包一致，三项均关闭</td>
+</tr>
+<tr class="odd">
+<td>Import Uniform Scale / 位移 / 旋转</td>
+<td>1 / 全零 / 全零</td>
+</tr>
+<tr class="even">
+<td>Update Skeleton Reference Pose / Use T0 As Ref Pose</td>
+<td>如可见，均关闭。直接使用网格的参考姿势</td>
+</tr>
+</tbody>
+</table></div>
+<p>导入后核对采样数和时间。查看序列的实际采样频率和关键帧数，时间轴显示帧率可以单独设置。若采样数退回主包值，重新检查动画导入设置中的采样率及压缩策略。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>验证动作</th>
+<th style="text-align: right;">含首尾的采样数</th>
+<th style="text-align: right;">末帧</th>
+<th style="text-align: right;">时长</th>
+<th>预期</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>AS_Rasp_Idle_120</code></td>
+<td style="text-align: right;">577</td>
+<td style="text-align: right;">F576</td>
+<td style="text-align: right;">4.800 秒</td>
+<td>循环呼吸</td>
+</tr>
+<tr class="even">
+<td><code>AS_Rasp_Run_RM_120</code></td>
+<td style="text-align: right;">97</td>
+<td style="text-align: right;">F96</td>
+<td style="text-align: right;">0.800 秒</td>
+<td>每轮前进 284 cm</td>
+</tr>
+<tr class="odd">
+<td><code>AS_Rasp_Pounce_RM_120</code></td>
+<td style="text-align: right;">281</td>
+<td style="text-align: right;">F280</td>
+<td style="text-align: right;">2.333 秒</td>
+<td>前进 252 cm，F124 左脚着地</td>
+</tr>
+<tr class="even">
+<td><code>AS_Rasp_DeathFront_120</code></td>
+<td style="text-align: right;">361</td>
+<td style="text-align: right;">F360</td>
+<td style="text-align: right;">3.000 秒</td>
+<td>F296 起停稳，保持末帧</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="g6-在项目中切换">在项目中切换</h2>
+<ul>
+<li><strong>原地动作</strong>由移动组件控制位移。以 <code>_RM_120</code> 结尾的 15 段有根运动，使用时在序列上开启 Enable Root Motion，并按状态机或蒙太奇选择支持相应提取方式的 Root Motion Mode。避免再由移动组件叠加相同位移。跃扑的腾空弧线在骨盆上，根骨沿地面前进。</li>
+<li><strong>循环与过渡</strong>按<a href="Rasp_UE5_120Hz/Data/Clips_120.csv">动作索引</a>中的 Loop 设置，1 表示循环。根运动走路可依次接 <code>WalkStart_RM_120</code>、一轮 <code>Walk_RM_120</code> 和 <code>WalkStop_RM_120</code>。无碰撞、无混合损失时前移 179.50 cm，耗时约 2.77 秒。前扑假死可在停稳后接 <code>GetUpFront_120</code>，随后转入 <code>CrawlIdle_120</code>。</li>
+<li><strong>逐步替换</strong>时保留原来的状态机和蒙太奇副本，在对应节点选取扩展动画。可以只换少数片段。120 Hz 会增加源文件与曲线数据量，打包前根据性能预算检查压缩后大小、足部接触和手指动作。运行时无需把游戏锁在 120 帧。</li>
+</ul>
+<h2 id="g6-时间表与命中判定">时间表与命中判定</h2>
+<p><a href="Rasp_UE5_120Hz/Data/Clips_120.csv">动作索引</a>列出两个版本的完整文件名、分类、路径、循环和根运动设置。RootEnd 为角色局部坐标，X 向前、Y 向右、Z 向上，单位为厘米。RootYawDeg 为累计偏航角。FootCorrection 表示是否做过帧间腿部修正。</p>
+<p><a href="Rasp_UE5_120Hz/Data/Events_120.csv">事件表</a>含 200 条建议标记。<a href="Rasp_UE5_120Hz/Data/AttackLinks_120.csv">攻击对应表</a>把 10 个命中窗口映射到主包的 <code>DT_RaspWindows.csv</code> 行名。三张 CSV 供查阅，均不自动创建动画通知、同步标记或伤害逻辑。</p>
+<ul>
+<li>帧从 F0 开始。主包的单个事件帧乘 4 即为扩展帧。主包包含两端的区间 FA 至 FB 对应扩展 F(4×A) 至 F(4×B+3)。单点事件的结束列留空。</li>
+<li>最方便的做法是直接按表中的 <strong>秒数</strong>添加 Anim Notify 或 Anim Notify State。起点包含在内，结束时刻排除在外。跃扑命中从 F104 到 F131，结束时刻为 F132，即 1.10 秒。</li>
+<li>复用主包 <code>DT_RaspSamples.csv</code> 时，仍按动画进度秒数乘 30 查原表，或将当前 120 Hz 帧号除以 4。在相邻球心间插值，最后一帧的位置保持到窗口结束。按主包行名查找轨迹，避免用带 <code>_120</code> 后缀的文件名直接查原表。发生运动扭曲或复杂混合时，建议按实际骨骼位置做连续扫掠。</li>
+</ul>
+<h2 id="g6-检查范围">检查范围</h2>
+<p><a href="Rasp_UE5_120Hz/Data/Verification_120.json">验证记录</a>包含独立 FBX 回读、三种细节级别的平地测试，以及在 Blender 中分别导入动画与主网格后的骨架和姿势检查。所有数值均来自离线测试，尚未在 Unreal Editor 中实机验证。游戏中仍应检查胶囊碰撞、根运动提取、足部 IK 和压缩后动画。</p>
+</article></details>
+<details id="guide7"><summary><small>07</small>设定与设计研究</summary><article><h1 id="g7-溺声--rasp">溺声 / RASP</h1>
+<p><strong>走廊里的近战追猎者。</strong> 它伏在拐角，颈根两侧的湿膜随每一次抽气起伏。压低的脸跟着声音转过来。站起时，细长的指爪垂过膝盖，隔着一步也能把路封住。贴得太近时，玩家要盯的是下颌。</p>
+<h2 id="g7-原创设定">原创设定</h2>
+<p>废弃泵站里，这种异物会反复试着把一口水咳出来。胸背的膜已经连成一体，吸气时，背部中央的囊组织撑起颈根，两侧锁骨下的窄鳃也跟着牵动。它吃力地偏头、耸肩、卸力，下一秒却能突然跨出很大一步。巡逻和攻击共用这股呼吸节奏。即使关掉声音，玩家也应当能分辨它是在换气、蓄力，还是已经倒下。</p>
+<p>两肩、上臂、前臂、掌与指爪左右镜像，呼吸囊沿背脊中线隆起。腰腹一侧留有深裂痕，另一侧的肉褶斜向下腹。腹侧皮膜连续覆盖胯部与腿根，全身没有衣物、甲片或骨板。侧面能看清前伸的头颈和高耸的背囊。</p>
+<p>靠近时能看到，右眼被收缩的皮褶遮住，左眼仍从低垂的眉骨下露出。颊边绷紧的细筋牵着嘴角，露出上下两排参差的牙。口缘潮湿，远离开口的外膜较干。</p>
+<h2 id="g7-研究依据">研究依据</h2>
+<p>下表左列是原作资料，右列是本资产的设计选择。链接直接指向开发者访谈、官方说明、攻略，或标明出处的游戏内文件转录。这里讨论的是玩家看到和听到的线索。</p>
+<div class="tablewrap"><table>
+<thead>
+<tr class="header">
+<th>原作中的情境</th>
+<th>溺声的设计选择</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><a href="https://blog.playstation.com/2018/07/20/resident-evil-2-collectors-edition-first-look-new-dev-details-from-comic-con/">《生化危机 2》重制版开发分享，Capcom，2018</a> 将潮湿感与黑暗用于街景和丧尸，近身恐惧集中在被咬的一瞬。</td>
+<td>把最集中的湿亮留给嘴和颈根。小屏幕上先读到两个危险部位，细小皮纹留给近景。</td>
+</tr>
+<tr class="even">
+<td><a href="https://blog.playstation.com/2019/01/25/from-raccoon-city-with-love-14-tips-to-survive-resident-evil-2/">SIE 首发攻略，2019</a> 指出普通丧尸失去站立能力后仍能咬人。<a href="https://blog.playstation.com/2020/01/24/resident-evil-2-turns-1-capcom-celebrates-the-remakes-first-anniversary/">总监 Kazunori Kadoi 回顾，2020</a> 也把命中部位和可见反应同时生效视为关键。</td>
+<td>受击时区分局部甩头、躯干失衡和彻底倒地。仍能反击时保留头颈张力。最终倒地才让手指与下颌一同卸力。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://www.evilresource.com/resident-evil-remake/files/v-act">《生化危机》重制版文件 V-ACT，Evil Resource 转录</a> 记载休眠后的红头丧尸力量和速度都变了。<a href="https://blog.playstation.com/2020/04/03/prevail-in-resident-evil-3-and-resident-evil-resistance-with-these-tips/">《生化危机 3》重制版，Capcom 攻略，2020</a> 提醒玩家追踪者的倒地只维持一段时间。</td>
+<td>玩家会记住倒地后身体是否仍在动。这里用一次失衡后的重新承重和死亡后的静止区分结果。若玩法需要复起，应另行设计提示。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.evilresource.com/resident-evil-2-remake/files/to-any-survivors">《生化危机 2》重制版文件 To any survivors，Evil Resource 转录</a> 写到舔食者靠听觉定位。<a href="https://blog.playstation.com/2019/01/25/resident-evil-2-out-today-capcom-offers-insight-into-the-terrifying-tyrant/">总监 Yasuhiro Anpo 访谈，2019</a> 说明暴君能循声追踪，沉重脚步又向玩家暴露其存在。</td>
+<td>让头、肩和脚先后改变方向。若接入环境声音，隔墙能先听见短促的喘息，近距离才出现落脚声。同一个方向线索也能让玩家选择绕行。</td>
+</tr>
+<tr class="odd">
+<td>《生化危机 7》的<a href="https://www.evilresource.com/resident-evil-7/enemies/molded">普通菌兽</a>步履沉重，<a href="https://www.evilresource.com/resident-evil-7/enemies/molded-crawler">爬行型</a>能快速跳扑，<a href="https://www.evilresource.com/resident-evil-7/enemies/molded-fat">肥大型</a>移动慢却能远攻。三条均为 Evil Resource 的敌人攻略。</td>
+<td>一副躯体也能通过站姿变化改变攻击距离。站立时双臂在不同高度交替扫过。伏地后肩带靠前，左爪能贴近地面抓到更远的目标。</td>
+</tr>
+<tr class="even">
+<td><a href="https://www.evilresource.com/resident-evil-4-remake/files/subject-analysis-regenerador">《生化危机 4》重制版文件 Subject Analysis: Regenerador，Evil Resource 转录</a> 解释再生者真正的要害分散在体内，玩家可以借助观察装置找出它们。</td>
+<td>将观察目标移到体表。若关卡需要奖励精准射击，可在背部呼吸囊鼓起时开放短暂的打断机会。完整的伤害与打断逻辑由游戏实现。</td>
+</tr>
+<tr class="odd">
+<td><a href="https://blog.playstation.com/2026/01/29/resident-evil-requiem-interview-chainsaws-reinvented-zombies-fear-balancing-and-more/">《生化危机：安魂曲》总监 Koshi Nakanishi 访谈，2026</a> 谈到部分丧尸保留旧习惯，反复做特定动作，也提到玩家可以下蹲躲过高扫。</td>
+<td>让反复呛咳成为个体习惯。高扫、正扑、下砸应有不同的预备姿势和伤害高度，留给玩家不同的应对方式。</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="g7-身体怎样传递危险">身体怎样传递危险</h2>
+<p>左右以生物自身为准。面对它时，右手高扫从画面左侧起势。双臂骨架镜像，发力时序随动作变化。</p>
+<ul>
+<li><strong>近身距离</strong>　沿绑定骨架从肩经肘量到腕，两侧均约 86.7 cm，腕到掌骨末端均约 14.0 cm。弯肘、转身、手指屈伸都会改变实际触及范围，不能把这些长度直接当成伤害半径。</li>
+<li><strong>头颈</strong>　绑定姿势里，头骨枢轴已经比颈根向前约 11 cm。咬击时分别跟踪 <code>head</code> 与 <code>jaw</code> 所带的上下门牙。只检测胸口前的固定球体，会在下颌尚未抵达时提前命中。</li>
+<li><strong>背囊</strong>　<code>bellows</code> 从上胸 <code>spine_03</code> 分出，与双臂分开驱动。若设置打断区，检测体跟随囊体，挥臂时仍留在背部中线附近。</li>
+<li><strong>手指</strong>　手腕绕过目标时，指尖还能划过身侧。<a href="#guide4">攻击判定表</a>沿相邻帧连续扫掠四个相连的手部判定球，每次挥击对每个目标至多生效一次。连续攻击则在下一记有效挥击开始时重置记录。</li>
+<li><strong>伏地追击</strong>　<code>DropToCrawl</code> 让前肢分担体重，接 <code>CrawlIdle</code> 伏视或 <code>Crawl</code> 追行。<code>CrawlRake</code> 用右手支撑，左爪从身侧向前下方扫过，收招后回到伏地姿势。用 <code>RiseFromCrawl</code> 恢复站立。</li>
+</ul>
+<h2 id="g7-ue5-场景试放建议">UE5 场景试放建议</h2>
+<ol type="1">
+<li><strong>先看剪影。</strong> 在一个门框后让它侧身经过，观察逆光里的头、肩和长手能否分开。再打开低角度手电，看高光是否沿着口缘移动。若整身发亮，先检查粗糙度贴图的色彩空间。</li>
+<li><strong>再看空招。</strong> 在正前与两侧各放一个靶。以四分之一速对照手、口与调试碰撞形状。准备阶段让玩家有机会离开，收招阶段关闭伤害。快动作需要连续扫掠，以免漏掉两帧之间的接触。</li>
+<li><strong>最后看失衡。</strong> 把能恢复的受击与 <code>DeathBack</code> 后仰、<code>DeathFront</code> 跪落前扑和 <code>DeathCrawl</code> 伏行失力并排播放。停在最后一帧，检查足、膝、肩和地面的关系。死亡状态关闭循环并保持末帧，避免自动混回待机。</li>
+</ol>
+<p>本页的听觉追踪、音效、弱点倍率、攻击判定与关卡布置属于游戏接入建议。上述原作只作为研究资料使用。溺声有独立的造型、骨架和动作。</p>
+</article></details>
+<details id="guide8"><summary><small>08</small>Blender 编辑与再次导出</summary><article><h1 id="g8-溺声--blender-工程">溺声 · Blender 工程</h1>
+<p><strong>打开 Rasp.blend 后按空格即可播放待机。</strong> 文件内含 LOD0 网格、55 骨骨架、54 个 Action、200 个动作标记和四张打包的 4K 纹理。工程由 Blender 4.3.2 制作，已在 4.3.2 和 5.3.1 中验证读取与单项导出。使用 Blender 的 Material Preview 模式查看完整着色，初始 Solid 模式只显示简化的材质效果。摄影棚、灯光、地面与视频字幕只用于展示。</p>
+<h2 id="g8-用动作面板">用动作面板</h2>
+<ol type="1">
+<li>打开 Scripting 工作区，在 Text Editor 选择工程内的 <code>RASP_Tools.py</code>，查看代码后按 <strong>Run Script</strong>。该文本不会在打开工程时自动执行。也可从同一目录加载配套的同名文件。</li>
+<li>回到 Layout，在 3D 视图按 <strong>N</strong>，打开右侧 <strong>RASP</strong> 页签。选择待机、移动、攻击、受击、特殊、死亡或自定义分类。勾选“根运动”时，存在配对版本的动作切换至 <code>_RM</code>。点动作会更新 Armature 和场景帧范围。</li>
+<li>通过“上一标记”和“下一标记”可在蓄力、着地、接触等帧之间跳转。攻击标记为窗口的起点。窗口终点见主包的 Events_30.csv。使用“绑定姿势”查看双臂基准，切换动作会自动恢复动画。</li>
+<li>进入 Pose Mode 编辑。默认隐藏骨骼叠加显示，编辑前在 Viewport Overlays 中启用 Bones。若要保留原动作，先在 Action Editor 复制一份，改成新的 <code>AS_Rasp_英文或数字</code> 名称。结束编辑后切回 Object Mode。</li>
+</ol>
+<p>面板只在当前 Blender 会话内注册。它不会安装扩展、修改启动文件或联网。没有运行面板时，可直接在 Dope Sheet 的 Action Editor 中选择 <code>AS_Rasp_…</code>。若手工换动作，注意动画曲线未覆盖的通道可能沿用上一个动作的值。面板会在切换时还原未使用的姿势通道，尤其适合在根运动和原地版本之间切换。</p>
+<h2 id="g8-重新导出">重新导出</h2>
+<ul>
+<li>先把工程放在有写入权限的目录。面板里的“当前动作”“全部动作”“主网格与骨架”会在工程旁的 <code>Rasp_Exports/Export_001</code> 等独立目录写出 FBX。已有目录会自动顺延。动画文件每段一个，按分类存放。自建的 <code>AS_Rasp_</code> 动作归入 Other。</li>
+<li>保持对象名称 <code>Armature</code> 和 <code>SK_Rasp</code>，骨架对象变换为单位矩阵，场景单位倍率 0.01，时间基准 30 fps。停止播放后导出，如需叠加 NLA 动画轨道，请先烘焙为单独的动作，再把 NLA 轨道静音。程序按 Action 范围逐帧采样，使用同一套单根 FBX 写出逻辑。</li>
+<li>重新导出的网格使用基础三角面和骨架，不应用增改拓扑的几何修改器。若对模型做了实质改动，需让远景 LOD 与贴图一起更新。面板不生成新的 LOD，也不更新 UE 表格、碰撞时段、120 Hz 版本或离线预览。改动动作时长后，请重新核对所有帧号。</li>
+<li>工程里的法线图为 OpenGL 方向，适配 Blender 和 GLB。UE5 使用主包中的 <code>T_Rasp_Normal_DX.png</code>，关闭 Flip Green Channel。</li>
+<li>预览用的 <strong>Rasp.glb</strong> 内嵌同一主网格、55 骨和 54 段动画，使用米制和 2K 贴图。GLB 可交给支持 glTF 2.0 的检视工具。UE5 的标准交付路径见主资产包内的中文说明。</li>
+</ul>
+<p>面板在 Blender 4.3.2 后台环境中验证了重复注册、动作切换、标记跳转、导出后的场景恢复，以及单动作、全部动作和网格 FBX 写出。在 Blender 5.3.1 的 Python 模块中另外验证了 54 个动作的逐帧姿势、四张打包纹理、标记跳转、单个动画与网格再导出。网格 FBX 保留材质槽，导入 UE 时请绑定主包的贴图。</p>
+</article></details>
+</section>
+<section id="source">
+<h2>编辑源文件</h2>
+<div class="source"><span>Blender 4.3.2　·　4K 打包贴图与 54 个 Action</span><div><a href="Source/Rasp.blend">Rasp.blend</a><a href="Source/RASP_Tools.py">动作面板</a><a href="Source/QA_Blender_5_3_1.json">5.3.1 核验</a></div></div>
+<div class="source"><span>glTF 2.0　·　2K 贴图与 54 段动画</span><div><a href="Source/Rasp.glb">Rasp.glb</a><a href="#guide8">编辑说明</a></div></div>
+<p class="tip">首次使用请完整解压后打开本页，保持各目录同级。动画检视器需要 WebGL 2。预览视频、图像和交互页面均可离线查看。设计研究及引擎文档中的外部引用需要联网。</p>
+</section>
+</main>
+<footer><div class="page">溺声　/　RASP　　　原创角色、骨架与动作　·　<a href="SHA256SUMS.txt">文件校验值</a></div></footer>
+<script>
+const byId=id=>document.getElementById(id);
+for(const b of document.querySelectorAll('#switcher button')) b.onclick=()=>{
+  for(const item of document.querySelectorAll('#switcher button'))item.setAttribute('aria-pressed',item===b);
+  const path='Preview/Rasp_'+b.dataset.file+'.png';
+  byId('shot').src=path;byId('zoom').href=path;byId('shot').alt='溺声 · '+b.textContent;
+};
+const video=document.querySelector('#reel video');
+const cues=[...document.querySelectorAll('#cues button')];
+for(const item of cues)item.onclick=()=>{video.currentTime=(Number(item.dataset.frame)+.01)/30;video.play().catch(()=>{})};
+function updateCue(){
+ let active=cues[0];
+ for(const item of cues)if(Number(item.dataset.frame)<=video.currentTime*30+.001) active=item;
+ for(const item of cues)item.setAttribute('aria-current',item===active);
+}
+video.addEventListener('timeupdate',updateCue);updateCue();
+let filter='';
+function apply(){
+ const s=byId('q').value.trim().toLowerCase();let n=0;
+ for(const row of byId('actors').tBodies[0].rows){
+    const show=(!filter||row.dataset.group===filter||filter==='RM'&&row.dataset.rm==='1')&&row.textContent.toLowerCase().includes(s);
+    row.hidden=!show;if(show)n++;
+ }
+ byId('count').textContent=n?n+' 个文件':'没有匹配的动作';
+ document.querySelector('#clips .tablewrap').scrollTop=0;
+}
+for(const b of document.querySelectorAll('#groups button')) b.onclick=()=>{
+ for(const item of document.querySelectorAll('#groups button'))item.setAttribute('aria-selected',item===b);
+ filter=b.dataset.key;apply();
+};
+byId('q').oninput=apply;
+function link(){const el=byId(location.hash.slice(1));if(el?.tagName==='DETAILS'){el.open=true;el.scrollIntoView({block:'start'})}}
+window.addEventListener('hashchange',link);link();
+for(const a of document.querySelectorAll('a[href^="#guide"]'))a.addEventListener('click',()=>{const t=byId(a.hash.slice(1));if(t?.tagName==='DETAILS')t.open=true});
+</script>
+</body>
+</html>

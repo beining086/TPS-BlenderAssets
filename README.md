@@ -4,7 +4,21 @@
 
 ![中文检索页](Preview.png)
 
-## 第一次使用
+## 角色 · 溺声 RASP
+
+[角色目录与预览](Characters/Rasp/README.md) 收录一个独立的变异敌人、三个网格层级、4K 贴图、39 个动作和 15 个根运动变体。下载本分支后，打开 `Characters/Rasp/Start_zh.html` 即可离线查看。上述静态素材统计单独计算。
+
+- **Blender**　直接打开 [Rasp.blend](Characters/Rasp/Source/Rasp.blend)。角色使用独立的厘米制工程，动作面板和再导出方式见[编辑说明](Characters/Rasp/Source/Source_zh.md)。
+- **UE5**　请走[骨骼网格导入流程](Characters/Rasp/Rasp_UE5/README_zh.md)。下文的静态模型工具和布局回传仅适用于场景库。
+- **仅取角色**　在新目录中运行以下命令，可跳过场景库的大部分文件。
+
+```sh
+git clone --depth 1 --filter=blob:none --sparse --branch feat/rasp-ue5-enemy https://github.com/beining086/TPS-BlenderAssets.git
+cd TPS-BlenderAssets
+git sparse-checkout set Characters/Rasp
+```
+
+## 第一次使用场景库
 
 [直接下载 ZIP](https://github.com/beining086/TPS-BlenderAssets/archive/refs/heads/main.zip) 后完整解压，或在独立目录运行下面的命令。
 
@@ -61,7 +75,7 @@ runpy.run_path(r"D:/Art/TPS-BlenderAssets/Tools/UnrealLayout.py")["place"](r"D:/
 - Base Color 用 sRGB，法线、ORM、单通道粗糙度、金属度和高度图用 Non-Color。ORM 红通道为 AO、绿为粗糙度、蓝为金属度。AO 和高度可按需要单独接入，未默认叠加到颜色或位移。
 - 平铺材质使用 DirectX 法线，Blender 节点已翻转绿色通道，UE 直接使用原文件。源道具的 `nor_gl` 法线使用 OpenGL，直接导入 UE 时开启 Flip Green Channel。不要重复翻转。
 - UE 导出的物件保留几何、UV、材质槽和顶点色，Blender 材质仅近似显示。程序磨损、世界坐标混合、透明效果和灯光以 UE 为准。FBX 工具不内嵌贴图。可从清单按原路径找回 UE 材质。
-- [sources.json](sources.json) 记录每张贴图的来源、许可、尺寸及 SHA-256。扫描道具与纹理来自 [Poly Haven](https://polyhaven.com/license) 或 [ambientCG](https://docs.ambientcg.com/license/)，适用 CC0。CC0 仅适用于相应的扫描源素材和贴图。其他原创模型、脚本及文件未附开放许可，公开可见不代表授予额外使用或再分发权利。未包含植被、角色、动画、整张地图或未核实再分发权限的第三方资源包。
+- [sources.json](sources.json) 记录每张贴图的来源、许可、尺寸及 SHA-256。扫描道具与纹理来自 [Poly Haven](https://polyhaven.com/license) 或 [ambientCG](https://docs.ambientcg.com/license/)，适用 CC0。CC0 仅适用于相应的扫描源素材和贴图。其他原创模型、脚本及文件未附开放许可，公开可见不代表授予额外使用或再分发权利。场景库不含植被、整张地图或未核实再分发权限的第三方资源包。角色资产的说明和验证范围见[角色目录](Characters/Rasp/README.md)。
 
 ## 验证范围
 
