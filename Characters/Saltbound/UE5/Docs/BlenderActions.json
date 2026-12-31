@@ -1,0 +1,350 @@
+{
+  "Idle": {
+    "frames": 165,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 26895,
+    "actual_markers": [],
+    "max_joint_error_cm": 2.7e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Search": {
+    "frames": 129,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 21027,
+    "actual_markers": [
+      [
+        "Contact R",
+        42
+      ],
+      [
+        "Contact R",
+        97
+      ]
+    ],
+    "max_joint_error_cm": 2.8e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Haul": {
+    "frames": 119,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 19397,
+    "actual_markers": [],
+    "max_joint_error_cm": 2.8e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Alert": {
+    "frames": 83,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 13529,
+    "actual_markers": [],
+    "max_joint_error_cm": 3e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Walk": {
+    "frames": 83,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 13529,
+    "actual_markers": [
+      [
+        "Contact R",
+        1
+      ],
+      [
+        "Contact L",
+        19
+      ],
+      [
+        "Contact R",
+        44
+      ],
+      [
+        "Contact L",
+        59
+      ]
+    ],
+    "max_joint_error_cm": 3e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Limp": {
+    "frames": 109,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 17767,
+    "actual_markers": [
+      [
+        "Contact R",
+        1
+      ],
+      [
+        "Contact L",
+        18
+      ],
+      [
+        "Contact R",
+        52
+      ],
+      [
+        "Contact L",
+        66
+      ]
+    ],
+    "max_joint_error_cm": 2.6e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Run": {
+    "frames": 42,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 6846,
+    "actual_markers": [
+      [
+        "Contact R",
+        1
+      ],
+      [
+        "Contact L",
+        11
+      ],
+      [
+        "Contact R",
+        22
+      ],
+      [
+        "Contact L",
+        31
+      ]
+    ],
+    "max_joint_error_cm": 2.6e-05,
+    "max_rotation_entry_error": 1.7e-07
+  },
+  "Backpedal": {
+    "frames": 79,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 12877,
+    "actual_markers": [
+      [
+        "Contact R",
+        1
+      ],
+      [
+        "Contact L",
+        22
+      ],
+      [
+        "Contact R",
+        40
+      ],
+      [
+        "Contact L",
+        62
+      ]
+    ],
+    "max_joint_error_cm": 2.8e-05,
+    "max_rotation_entry_error": 1.7e-07
+  },
+  "StrafeL": {
+    "frames": 73,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 11899,
+    "actual_markers": [
+      [
+        "Contact L",
+        1
+      ],
+      [
+        "Contact R",
+        16
+      ],
+      [
+        "Contact L",
+        37
+      ],
+      [
+        "Contact R",
+        52
+      ]
+    ],
+    "max_joint_error_cm": 3e-05,
+    "max_rotation_entry_error": 1.7e-07
+  },
+  "StrafeR": {
+    "frames": 74,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 12062,
+    "actual_markers": [
+      [
+        "Contact R",
+        1
+      ],
+      [
+        "Contact L",
+        18
+      ],
+      [
+        "Contact R",
+        40
+      ],
+      [
+        "Contact L",
+        55
+      ]
+    ],
+    "max_joint_error_cm": 2.5e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "TurnL": {
+    "frames": 41,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 6683,
+    "actual_markers": [
+      [
+        "Contact R",
+        1
+      ],
+      [
+        "Contact L",
+        18
+      ]
+    ],
+    "max_joint_error_cm": 2.6e-05,
+    "max_rotation_entry_error": 1.7e-07
+  },
+  "TurnR": {
+    "frames": 37,
+    "custom_range": true,
+    "cyclic": true,
+    "keys": 6031,
+    "actual_markers": [
+      [
+        "Contact L",
+        1
+      ],
+      [
+        "Contact R",
+        18
+      ]
+    ],
+    "max_joint_error_cm": 2.4e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Swipe": {
+    "frames": 74,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 12062,
+    "actual_markers": [
+      [
+        "Strike in",
+        23
+      ],
+      [
+        "Strike out",
+        29
+      ],
+      [
+        "Contact R",
+        22
+      ],
+      [
+        "Contact L",
+        33
+      ],
+      [
+        "Contact L",
+        46
+      ],
+      [
+        "Contact R",
+        63
+      ]
+    ],
+    "max_joint_error_cm": 2.8e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Slam": {
+    "frames": 95,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 15485,
+    "actual_markers": [
+      [
+        "Strike in",
+        38
+      ],
+      [
+        "Strike out",
+        42
+      ],
+      [
+        "Contact R",
+        35
+      ],
+      [
+        "Contact L",
+        47
+      ],
+      [
+        "Contact L",
+        69
+      ],
+      [
+        "Contact R",
+        82
+      ]
+    ],
+    "max_joint_error_cm": 2.9e-05,
+    "max_rotation_entry_error": 1.8e-07
+  },
+  "Bite": {
+    "frames": 78,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 12714,
+    "actual_markers": [
+      [
+        "Strike in",
+        26
+      ],
+      [
+        "Strike out",
+        29
+      ],
+      [
+        "Contact L",
+        23
+      ],
+      [
+        "Contact R",
+        32
+      ],
+      [
+        "Contact R",
+        51
+      ],
+      [
+        "Contact L",
+        65
+      ]
+    ],
+    "max_joint_error_cm": 2.7e-05,
+    "max_rotation_entry_error": 1.9e-07
+  },
+  "DeathFront": {
+    "frames": 78,
+    "custom_range": true,
+    "cyclic": false,
+    "keys": 12714,
+    "actual_markers": [],
+    "max_joint_error_cm": 2.7e-05,
+    "max_rotation_entry_error": 1.8e-07
+  }
+}

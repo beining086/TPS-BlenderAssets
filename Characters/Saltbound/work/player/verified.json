@@ -1,0 +1,123 @@
+{
+  "browser": "156.0.8078.79",
+  "sha256": "60ff40f0e8d8998ce60389e1d5cafc9fcbe4b1d05dfccad4b4e16139129776b9",
+  "requests": [],
+  "errors": [],
+  "samples": 4749,
+  "clips": {
+    "Swipe": {
+      "frames": 74,
+      "samples": 147,
+      "joint_error_cm": 0.00012312,
+      "rotation_max_abs": 2.468e-06
+    },
+    "Slam": {
+      "frames": 95,
+      "samples": 189,
+      "joint_error_cm": 0.00019312,
+      "rotation_max_abs": 3.141e-06
+    },
+    "Bite": {
+      "frames": 78,
+      "samples": 155,
+      "joint_error_cm": 0.00014614,
+      "rotation_max_abs": 2.999e-06
+    },
+    "Walk": {
+      "frames": 83,
+      "samples": 165,
+      "joint_error_cm": 0.00017924,
+      "rotation_max_abs": 2.395e-06
+    },
+    "Limp": {
+      "frames": 109,
+      "samples": 217,
+      "joint_error_cm": 0.0002063,
+      "rotation_max_abs": 2.354e-06
+    },
+    "Run": {
+      "frames": 42,
+      "samples": 83,
+      "joint_error_cm": 0.00016661,
+      "rotation_max_abs": 2.22e-06
+    },
+    "Backpedal": {
+      "frames": 79,
+      "samples": 157,
+      "joint_error_cm": 0.00016659,
+      "rotation_max_abs": 2.161e-06
+    },
+    "StrafeL": {
+      "frames": 73,
+      "samples": 145,
+      "joint_error_cm": 0.00025515,
+      "rotation_max_abs": 2.563e-06
+    },
+    "StrafeR": {
+      "frames": 74,
+      "samples": 147,
+      "joint_error_cm": 0.00018437,
+      "rotation_max_abs": 2.293e-06
+    },
+    "TurnL": {
+      "frames": 41,
+      "samples": 81,
+      "joint_error_cm": 0.00013652,
+      "rotation_max_abs": 2.801e-06
+    },
+    "TurnR": {
+      "frames": 37,
+      "samples": 73,
+      "joint_error_cm": 0.00013916,
+      "rotation_max_abs": 2.623e-06
+    },
+    "Idle": {
+      "frames": 165,
+      "samples": 329,
+      "joint_error_cm": 8.683e-05,
+      "rotation_max_abs": 1.915e-06
+    },
+    "Search": {
+      "frames": 129,
+      "samples": 257,
+      "joint_error_cm": 9.357e-05,
+      "rotation_max_abs": 2.123e-06
+    },
+    "Haul": {
+      "frames": 119,
+      "samples": 237,
+      "joint_error_cm": 9.833e-05,
+      "rotation_max_abs": 1.99e-06
+    },
+    "Alert": {
+      "frames": 83,
+      "samples": 165,
+      "joint_error_cm": 0.00013133,
+      "rotation_max_abs": 2.66e-06
+    },
+    "DeathFront": {
+      "frames": 78,
+      "samples": 155,
+      "joint_error_cm": 0.0001488,
+      "rotation_max_abs": 3.815e-06
+    },
+    "Encounter": {
+      "frames": 654,
+      "samples": 1307,
+      "joint_error_cm": 6.044e-05,
+      "rotation_max_abs": 1.64e-07
+    },
+    "RouteWalk": {
+      "frames": 195,
+      "samples": 389,
+      "joint_error_cm": 0.00017924,
+      "rotation_max_abs": 2.395e-06
+    },
+    "RouteRun": {
+      "frames": 176,
+      "samples": 351,
+      "joint_error_cm": 0.00016661,
+      "rotation_max_abs": 2.22e-06
+    }
+  }
+}

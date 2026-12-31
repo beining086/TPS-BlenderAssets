@@ -1,0 +1,12 @@
+{
+  "Animations/AS_Saltbound_RM_IdleToRun.fbx": "f039459af3214631d8bac1fe7b07f537448a3780e11351bde6fd5a3818510233",
+  "Animations/AS_Saltbound_RM_IdleToWalk.fbx": "10f4e35445e049212ed5196788b6150a2e390ea15506be4eda547de333bf14a7",
+  "Animations/AS_Saltbound_RM_RunToIdle.fbx": "7192b3035127cb2e69895ded5a398a13a5e8fc5ebf9103f63f0392c9b5f6f6db",
+  "Animations/AS_Saltbound_RM_WalkToIdle.fbx": "9a07ff9deedb0953dfa1c10107b4fb9f9266f3872ed6c2ceb3a7ac01bc3e1727",
+  "Docs/MotionCheck.json": "6587b29559833c706d4e3ca094d6b6f39eabe293b4c743b3ef61d9729e15711a",
+  "Docs/Movement.csv": "4df05abaa46642db5563918995cca39982e4f8826c1c4aad9ce20175a57c8a21",
+  "Docs/Playback.json": "1274db3a06f670368b83b21b93772ada0fb3f3fe7a7b0ec1a28aadcf114e2137",
+  "Docs/Readback.json": "52ea90fe774a03141c53916a914201301a1affb99c365ef77a2d3830477272ec",
+  "README_zh.md": "4244ce76b15ad589708773ba0173fc65f5524d5ee2e8b11ca8b644f4dca9658f",
+  "StartsStops_Actions.blend": "037d4e7c036baf0598c035f86076a476bfe40ddaf957ff5f20bb2c50dca8dfad"
+}

@@ -1,0 +1,1982 @@
+{
+  "summary": {
+    "transition_count": 4,
+    "bridge_samples": 115,
+    "midpoint_samples": 111,
+    "shared_seams": 8,
+    "max_head_or_tip_gap_cm": 0.0,
+    "max_pose_gap_deg": 0.0,
+    "max_velocity_residual_cm_per_frame": 0.227,
+    "max_local_velocity_residual_deg_per_frame": 0.4112,
+    "lowest_30hz_mm": -0.0005,
+    "lowest_midpoint_mm": -0.0173,
+    "peak_flat_drift_mm": 0.4881,
+    "peak_contact_slip_30hz_mm": 0.2704,
+    "peak_contact_slip_60hz_mm": 1.7852,
+    "peak_tight_slip_60hz_mm": 0.8919
+  },
+  "fps": 30,
+  "frame_origin": 1,
+  "forward_axis": "-Y",
+  "source": "Baked pose caches and mesh weights",
+  "scope": "Offline simulation of in-place poses plus actor displacement or the same root displacement.",
+  "shared_frame": "Keep the seam frame once. Entry and exit include the adjoining loop sample.",
+  "velocity": "One-frame differences ending at the stated frame. Changes use the central frame.",
+  "residual": "Difference from the original loop velocity on the bridge side of the shared frame.",
+  "markers": "Bone heads in world space, except the middle talon tip. Swing values exclude root translation.",
+  "sole": "Heights in mm. Each midpoint uses shortest-arc local quaternion interpolation at 60 Hz.",
+  "slip": "Median XY movement of identical tread points below 4.5 mm at both ends, then maximum over intervals.",
+  "tight": "The same measure in a narrower 1 mm band to distinguish sliding from approach or lift-off.",
+  "flat": "Largest displacement of the lower-boot centroid during continuous heel-and-toe contact at 30 Hz.",
+  "reference_loops": {
+    "Walk": {
+      "frames": 83,
+      "duration_s": 2.7333,
+      "distance_cm": 251.4667,
+      "source": "Walk",
+      "source_frame": 1,
+      "target": "Walk",
+      "target_frame": 83,
+      "entry": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "pelvis",
+          "value": 0.0
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "root",
+          "value": 0.0
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "calf_r",
+          "value": 1.6965,
+          "same_phase_reference": 1.6965
+        },
+        "pelvis_forward_cm_s": [
+          99.569,
+          89.358
+        ],
+        "claw_speed_cm_s": [
+          270.55,
+          236.239
+        ]
+      },
+      "exit": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "spine_03",
+          "value": 0.0
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "root",
+          "value": 0.0
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "calf_r",
+          "value": 1.6965,
+          "same_phase_reference": 1.6965
+        },
+        "pelvis_forward_cm_s": [
+          99.569,
+          89.358
+        ],
+        "claw_speed_cm_s": [
+          270.55,
+          236.239
+        ]
+      },
+      "boots": {
+        "r": {
+          "contact_frames": [
+            [
+              1,
+              23
+            ],
+            [
+              44,
+              63
+            ],
+            [
+              83,
+              83
+            ]
+          ],
+          "flat_frames": [
+            [
+              5,
+              16
+            ],
+            [
+              47,
+              57
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0006,
+            "frame": 49.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.1986,
+            "frame": 55.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 1.6486,
+            "frame": 20.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 4.1745,
+            "frame": 44.0
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.9543,
+            "frame": 19.5
+          },
+          "peak_flat_drift_mm": 0.7754
+        },
+        "l": {
+          "contact_frames": [
+            [
+              1,
+              4
+            ],
+            [
+              19,
+              46
+            ],
+            [
+              59,
+              83
+            ]
+          ],
+          "flat_frames": [
+            [
+              24,
+              37
+            ],
+            [
+              64,
+              77
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0006,
+            "frame": 31.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.2136,
+            "frame": 37.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 2.5685,
+            "frame": 43.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 4.5909,
+            "frame": 46.5
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 1.3195,
+            "frame": 43.0
+          },
+          "peak_flat_drift_mm": 0.7506
+        }
+      },
+      "flight_frames": [],
+      "largest_local_velocity_change": {
+        "bone": "pinky_02_l",
+        "frame": 57,
+        "deg_per_frame": 4.687
+      },
+      "peak_local_deg_per_frame": {
+        "pelvis": {
+          "value": 2.1666,
+          "frame": 57.0
+        },
+        "spine_03": {
+          "value": 1.5318,
+          "frame": 79.0
+        },
+        "neck_01": {
+          "value": 5.5256,
+          "frame": 40.0
+        },
+        "head": {
+          "value": 6.4875,
+          "frame": 39.0
+        },
+        "jaw": {
+          "value": 2.1308,
+          "frame": 40.0
+        },
+        "calf_r": {
+          "value": 5.3861,
+          "frame": 45.0
+        },
+        "calf_l": {
+          "value": 5.9472,
+          "frame": 16.0
+        },
+        "foot_r": {
+          "value": 4.6079,
+          "frame": 45.0
+        },
+        "foot_l": {
+          "value": 4.8256,
+          "frame": 17.0
+        },
+        "clavicle_r": {
+          "value": 1.9955,
+          "frame": 58.0
+        },
+        "upperarm_r": {
+          "value": 3.7515,
+          "frame": 81.0
+        },
+        "lowerarm_r": {
+          "value": 5.2238,
+          "frame": 74.0
+        },
+        "hand_r": {
+          "value": 4.0818,
+          "frame": 72.0
+        },
+        "talon_2_r": {
+          "value": 0.8481,
+          "frame": 58.0
+        },
+        "hand_l": {
+          "value": 4.3964,
+          "frame": 11.0
+        },
+        "middle_02_l": {
+          "value": 9.4608,
+          "frame": 57.0
+        }
+      },
+      "peak_velocity_change_cm_per_frame": {
+        "pelvis": {
+          "value": 0.8769,
+          "frame": 5.0
+        },
+        "spine_03": {
+          "value": 1.0055,
+          "frame": 5.0
+        },
+        "head": {
+          "value": 1.081,
+          "frame": 5.0
+        },
+        "lowerarm_r": {
+          "value": 1.1589,
+          "frame": 42.0
+        },
+        "hand_r": {
+          "value": 2.2223,
+          "frame": 12.0
+        },
+        "talon_2_r": {
+          "value": 5.0423,
+          "frame": 12.0
+        },
+        "hand_l": {
+          "value": 3.2118,
+          "frame": 1.0
+        },
+        "calf_r": {
+          "value": 1.8648,
+          "frame": 77.0
+        },
+        "calf_l": {
+          "value": 2.5074,
+          "frame": 47.0
+        },
+        "foot_r": {
+          "value": 3.1982,
+          "frame": 77.0
+        },
+        "foot_l": {
+          "value": 3.2285,
+          "frame": 58.0
+        }
+      },
+      "knee_bend_range_deg": {
+        "r": [
+          42.62,
+          66.7
+        ],
+        "l": [
+          26.35,
+          81.75
+        ]
+      },
+      "forward": {
+        "root_speed_start_end_cm_s": [
+          92.0,
+          92.0
+        ],
+        "root_peak_cm_s": {
+          "value": 92.0,
+          "frame": 48.0
+        },
+        "minimum_hip_cm_s": {
+          "value": 64.0045,
+          "frame": 32.0
+        },
+        "maximum_hip_cm_s": {
+          "value": 127.7812,
+          "frame": 44.0
+        },
+        "maximum_hip_speed_drop_cm_s": {
+          "value": 11.867,
+          "frame": 30.0
+        },
+        "pelvis_low_cm": {
+          "value": 87.2702,
+          "frame": 48.0
+        }
+      },
+      "swing_peak_forward_cm_s": {
+        "spine_03": {
+          "value": 49.1911,
+          "frame": 47.0
+        },
+        "lowerarm_r": {
+          "value": 134.2242,
+          "frame": 58.0
+        },
+        "hand_r": {
+          "value": 206.9946,
+          "frame": 58.0
+        },
+        "talon_2_r": {
+          "value": 331.6981,
+          "frame": 59.0
+        }
+      }
+    },
+    "Run": {
+      "frames": 42,
+      "duration_s": 1.3667,
+      "distance_cm": 388.1333,
+      "source": "Run",
+      "source_frame": 1,
+      "target": "Run",
+      "target_frame": 42,
+      "entry": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "pelvis",
+          "value": 0.0
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "root",
+          "value": 0.0
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "calf_r",
+          "value": 8.5842,
+          "same_phase_reference": 8.5842
+        },
+        "pelvis_forward_cm_s": [
+          302.0,
+          297.349
+        ],
+        "claw_speed_cm_s": [
+          549.654,
+          412.072
+        ]
+      },
+      "exit": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "pelvis",
+          "value": 0.0
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "root",
+          "value": 0.0
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "calf_r",
+          "value": 8.5842,
+          "same_phase_reference": 8.5842
+        },
+        "pelvis_forward_cm_s": [
+          302.0,
+          297.349
+        ],
+        "claw_speed_cm_s": [
+          549.654,
+          412.072
+        ]
+      },
+      "boots": {
+        "r": {
+          "contact_frames": [
+            [
+              1,
+              8
+            ],
+            [
+              22,
+              29
+            ],
+            [
+              42,
+              42
+            ]
+          ],
+          "flat_frames": [
+            [
+              2,
+              4
+            ],
+            [
+              23,
+              25
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0006,
+            "frame": 25.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -2.1636,
+            "frame": 23.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 7.7471,
+            "frame": 28.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 5.1767,
+            "frame": 27.5
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 5.1129,
+            "frame": 27.5
+          },
+          "peak_flat_drift_mm": 0.551
+        },
+        "l": {
+          "contact_frames": [
+            [
+              11,
+              19
+            ],
+            [
+              31,
+              39
+            ]
+          ],
+          "flat_frames": [
+            [
+              13,
+              15
+            ],
+            [
+              33,
+              35
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0006,
+            "frame": 14.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -1.4097,
+            "frame": 16.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 7.5361,
+            "frame": 18.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 4.4964,
+            "frame": 17.5
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 4.4358,
+            "frame": 17.5
+          },
+          "peak_flat_drift_mm": 0.3628
+        }
+      },
+      "flight_frames": [
+        [
+          9,
+          10
+        ],
+        [
+          20,
+          21
+        ],
+        [
+          30,
+          30
+        ],
+        [
+          40,
+          41
+        ]
+      ],
+      "largest_local_velocity_change": {
+        "bone": "foot_r",
+        "frame": 26,
+        "deg_per_frame": 11.0451
+      },
+      "peak_local_deg_per_frame": {
+        "pelvis": {
+          "value": 4.621,
+          "frame": 19.0
+        },
+        "spine_03": {
+          "value": 3.0309,
+          "frame": 28.0
+        },
+        "neck_01": {
+          "value": 5.2138,
+          "frame": 41.0
+        },
+        "head": {
+          "value": 4.3126,
+          "frame": 41.0
+        },
+        "jaw": {
+          "value": 3.1184,
+          "frame": 5.0
+        },
+        "calf_r": {
+          "value": 12.3586,
+          "frame": 39.0
+        },
+        "calf_l": {
+          "value": 13.439,
+          "frame": 8.0
+        },
+        "foot_r": {
+          "value": 13.832,
+          "frame": 28.0
+        },
+        "foot_l": {
+          "value": 11.9353,
+          "frame": 38.0
+        },
+        "clavicle_r": {
+          "value": 4.7682,
+          "frame": 29.0
+        },
+        "upperarm_r": {
+          "value": 8.4854,
+          "frame": 38.0
+        },
+        "lowerarm_r": {
+          "value": 13.8292,
+          "frame": 36.0
+        },
+        "hand_r": {
+          "value": 7.3632,
+          "frame": 36.0
+        },
+        "talon_2_r": {
+          "value": 1.3065,
+          "frame": 36.0
+        },
+        "hand_l": {
+          "value": 7.1056,
+          "frame": 16.0
+        },
+        "middle_02_l": {
+          "value": 6.6896,
+          "frame": 11.0
+        }
+      },
+      "peak_velocity_change_cm_per_frame": {
+        "pelvis": {
+          "value": 2.9914,
+          "frame": 25.0
+        },
+        "spine_03": {
+          "value": 3.4278,
+          "frame": 25.0
+        },
+        "head": {
+          "value": 4.0285,
+          "frame": 25.0
+        },
+        "lowerarm_r": {
+          "value": 4.4727,
+          "frame": 35.0
+        },
+        "hand_r": {
+          "value": 6.547,
+          "frame": 35.0
+        },
+        "talon_2_r": {
+          "value": 12.0667,
+          "frame": 36.0
+        },
+        "hand_l": {
+          "value": 8.5409,
+          "frame": 1.0
+        },
+        "calf_r": {
+          "value": 4.171,
+          "frame": 28.0
+        },
+        "calf_l": {
+          "value": 4.381,
+          "frame": 38.0
+        },
+        "foot_r": {
+          "value": 5.1509,
+          "frame": 41.0
+        },
+        "foot_l": {
+          "value": 5.3994,
+          "frame": 30.0
+        }
+      },
+      "knee_bend_range_deg": {
+        "r": [
+          45.01,
+          103.31
+        ],
+        "l": [
+          41.23,
+          102.17
+        ]
+      },
+      "forward": {
+        "root_speed_start_end_cm_s": [
+          284.0,
+          284.0
+        ],
+        "root_peak_cm_s": {
+          "value": 284.0,
+          "frame": 30.0
+        },
+        "minimum_hip_cm_s": {
+          "value": 252.75,
+          "frame": 9.0
+        },
+        "maximum_hip_cm_s": {
+          "value": 332.0,
+          "frame": 24.0
+        },
+        "maximum_hip_speed_drop_cm_s": {
+          "value": 23.8888,
+          "frame": 25.0
+        },
+        "pelvis_low_cm": {
+          "value": 87.6025,
+          "frame": 25.0
+        }
+      },
+      "swing_peak_forward_cm_s": {
+        "spine_03": {
+          "value": 76.5553,
+          "frame": 24.0
+        },
+        "lowerarm_r": {
+          "value": 290.1013,
+          "frame": 29.0
+        },
+        "hand_r": {
+          "value": 445.5824,
+          "frame": 30.0
+        },
+        "talon_2_r": {
+          "value": 731.864,
+          "frame": 31.0
+        }
+      }
+    }
+  },
+  "transitions": {
+    "IdleToWalk": {
+      "frames": 29,
+      "duration_s": 0.9333,
+      "distance_cm": 55.2,
+      "source": "Idle",
+      "source_frame": 34,
+      "target": "Walk",
+      "target_frame": 30,
+      "entry": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "head",
+          "value": 0.0001
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "head",
+          "value": 0.0229
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "middle_02_l",
+          "value": 3.1766,
+          "same_phase_reference": 3.1766
+        },
+        "pelvis_forward_cm_s": [
+          -4.919,
+          -5.045
+        ],
+        "claw_speed_cm_s": [
+          40.571,
+          42.689
+        ]
+      },
+      "exit": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "calf_l",
+          "value": 0.0549
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "calf_l",
+          "value": 0.136
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "lowerarm_l",
+          "value": 0.8709,
+          "same_phase_reference": 0.8709
+        },
+        "pelvis_forward_cm_s": [
+          81.769,
+          69.902
+        ],
+        "claw_speed_cm_s": [
+          206.589,
+          171.65
+        ]
+      },
+      "boots": {
+        "r": {
+          "contact_frames": [
+            [
+              1,
+              22
+            ]
+          ],
+          "flat_frames": [
+            [
+              1,
+              17
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": 0.0,
+            "frame": 1.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.005,
+            "frame": 1.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.1464,
+            "frame": 18.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 0.1689,
+            "frame": 18.5
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.2075,
+            "frame": 17.5
+          },
+          "peak_flat_drift_mm": 0.3385
+        },
+        "l": {
+          "contact_frames": [
+            [
+              1,
+              7
+            ],
+            [
+              18,
+              29
+            ]
+          ],
+          "flat_frames": [
+            [
+              1,
+              5
+            ],
+            [
+              23,
+              29
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0005,
+            "frame": 1.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.0031,
+            "frame": 1.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.2672,
+            "frame": 7.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 0.158,
+            "frame": 19.0
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.1396,
+            "frame": 18.5
+          },
+          "peak_flat_drift_mm": 0.2168
+        }
+      },
+      "flight_frames": [],
+      "largest_local_velocity_change": {
+        "bone": "middle_02_l",
+        "frame": 4,
+        "deg_per_frame": 5.8181
+      },
+      "peak_local_deg_per_frame": {
+        "pelvis": {
+          "value": 1.1674,
+          "frame": 29.0
+        },
+        "spine_03": {
+          "value": 0.8211,
+          "frame": 18.0
+        },
+        "neck_01": {
+          "value": 2.1995,
+          "frame": 18.0
+        },
+        "head": {
+          "value": 3.1118,
+          "frame": 5.0
+        },
+        "jaw": {
+          "value": 0.7982,
+          "frame": 21.0
+        },
+        "calf_r": {
+          "value": 3.1026,
+          "frame": 13.0
+        },
+        "calf_l": {
+          "value": 4.9901,
+          "frame": 12.0
+        },
+        "foot_r": {
+          "value": 4.1006,
+          "frame": 24.0
+        },
+        "foot_l": {
+          "value": 3.4307,
+          "frame": 13.0
+        },
+        "clavicle_r": {
+          "value": 1.8115,
+          "frame": 18.0
+        },
+        "upperarm_r": {
+          "value": 1.9536,
+          "frame": 23.0
+        },
+        "lowerarm_r": {
+          "value": 4.4122,
+          "frame": 29.0
+        },
+        "hand_r": {
+          "value": 3.2859,
+          "frame": 29.0
+        },
+        "talon_2_r": {
+          "value": 0.602,
+          "frame": 23.0
+        },
+        "hand_l": {
+          "value": 3.7687,
+          "frame": 12.0
+        },
+        "middle_02_l": {
+          "value": 6.2046,
+          "frame": 3.0
+        }
+      },
+      "peak_velocity_change_cm_per_frame": {
+        "pelvis": {
+          "value": 0.7261,
+          "frame": 8.0
+        },
+        "spine_03": {
+          "value": 0.7983,
+          "frame": 8.0
+        },
+        "head": {
+          "value": 1.0043,
+          "frame": 9.0
+        },
+        "lowerarm_r": {
+          "value": 1.0177,
+          "frame": 16.0
+        },
+        "hand_r": {
+          "value": 1.4416,
+          "frame": 16.0
+        },
+        "talon_2_r": {
+          "value": 2.2605,
+          "frame": 29.0
+        },
+        "hand_l": {
+          "value": 1.3804,
+          "frame": 25.0
+        },
+        "calf_r": {
+          "value": 1.7088,
+          "frame": 22.0
+        },
+        "calf_l": {
+          "value": 1.6059,
+          "frame": 15.0
+        },
+        "foot_r": {
+          "value": 1.7319,
+          "frame": 23.0
+        },
+        "foot_l": {
+          "value": 2.011,
+          "frame": 17.0
+        }
+      },
+      "knee_bend_range_deg": {
+        "r": [
+          46.59,
+          69.35
+        ],
+        "l": [
+          36.54,
+          72.72
+        ]
+      },
+      "forward": {
+        "root_speed_start_end_cm_s": [
+          0.0,
+          92.0
+        ],
+        "root_peak_cm_s": {
+          "value": 92.0001,
+          "frame": 25.0
+        },
+        "minimum_hip_cm_s": {
+          "value": -17.5286,
+          "frame": 4.0
+        },
+        "maximum_hip_cm_s": {
+          "value": 105.146,
+          "frame": 19.0
+        },
+        "maximum_hip_speed_drop_cm_s": {
+          "value": 8.3826,
+          "frame": 28.0
+        },
+        "pelvis_low_cm": {
+          "value": 87.2931,
+          "frame": 8.0
+        }
+      },
+      "swing_peak_forward_cm_s": {
+        "spine_03": {
+          "value": 29.1487,
+          "frame": 9.0
+        },
+        "lowerarm_r": {
+          "value": 95.1061,
+          "frame": 19.0
+        },
+        "hand_r": {
+          "value": 139.4216,
+          "frame": 19.0
+        },
+        "talon_2_r": {
+          "value": 221.5248,
+          "frame": 19.0
+        }
+      }
+    },
+    "WalkToIdle": {
+      "frames": 31,
+      "duration_s": 1.0,
+      "distance_cm": 49.0667,
+      "source": "Walk",
+      "source_frame": 43,
+      "target": "Idle",
+      "target_frame": 48,
+      "entry": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "foot_l",
+          "value": 0.227
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "calf_r",
+          "value": 0.4112
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "foot_r",
+          "value": 1.9839,
+          "same_phase_reference": 1.8157
+        },
+        "pelvis_forward_cm_s": [
+          124.281,
+          127.781
+        ],
+        "claw_speed_cm_s": [
+          173.197,
+          100.776
+        ]
+      },
+      "exit": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "foot_l",
+          "value": 0.0001
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "talon_3_r",
+          "value": 0.0042
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "neck_01",
+          "value": 1.8102,
+          "same_phase_reference": 1.8102
+        },
+        "pelvis_forward_cm_s": [
+          -2.194,
+          -1.915
+        ],
+        "claw_speed_cm_s": [
+          65.983,
+          41.861
+        ]
+      },
+      "boots": {
+        "r": {
+          "contact_frames": [
+            [
+              2,
+              19
+            ],
+            [
+              26,
+              31
+            ]
+          ],
+          "flat_frames": [
+            [
+              5,
+              15
+            ],
+            [
+              26,
+              31
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0002,
+            "frame": 31.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.0036,
+            "frame": 27.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.2678,
+            "frame": 18.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 0.2906,
+            "frame": 9.0
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.2906,
+            "frame": 9.0
+          },
+          "peak_flat_drift_mm": 0.3222
+        },
+        "l": {
+          "contact_frames": [
+            [
+              1,
+              4
+            ],
+            [
+              18,
+              31
+            ]
+          ],
+          "flat_frames": [
+            [
+              19,
+              31
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0005,
+            "frame": 31.0
+          },
+          "lowest_midpoint_mm": {
+            "value": 0.0001,
+            "frame": 30.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.0751,
+            "frame": 2.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 0.1098,
+            "frame": 1.5
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.141,
+            "frame": 1.5
+          },
+          "peak_flat_drift_mm": 0.4045
+        }
+      },
+      "flight_frames": [],
+      "largest_local_velocity_change": {
+        "bone": "middle_02_l",
+        "frame": 20,
+        "deg_per_frame": 4.5261
+      },
+      "peak_local_deg_per_frame": {
+        "pelvis": {
+          "value": 2.2842,
+          "frame": 10.0
+        },
+        "spine_03": {
+          "value": 1.3658,
+          "frame": 10.0
+        },
+        "neck_01": {
+          "value": 2.559,
+          "frame": 12.0
+        },
+        "head": {
+          "value": 1.945,
+          "frame": 11.0
+        },
+        "jaw": {
+          "value": 2.2098,
+          "frame": 23.0
+        },
+        "calf_r": {
+          "value": 5.1653,
+          "frame": 3.0
+        },
+        "calf_l": {
+          "value": 3.3264,
+          "frame": 17.0
+        },
+        "foot_r": {
+          "value": 4.5173,
+          "frame": 3.0
+        },
+        "foot_l": {
+          "value": 5.7083,
+          "frame": 9.0
+        },
+        "clavicle_r": {
+          "value": 1.9708,
+          "frame": 11.0
+        },
+        "upperarm_r": {
+          "value": 2.3733,
+          "frame": 31.0
+        },
+        "lowerarm_r": {
+          "value": 3.8402,
+          "frame": 9.0
+        },
+        "hand_r": {
+          "value": 3.3215,
+          "frame": 17.0
+        },
+        "talon_2_r": {
+          "value": 0.6971,
+          "frame": 5.0
+        },
+        "hand_l": {
+          "value": 3.3865,
+          "frame": 8.0
+        },
+        "middle_02_l": {
+          "value": 5.7082,
+          "frame": 22.0
+        }
+      },
+      "peak_velocity_change_cm_per_frame": {
+        "pelvis": {
+          "value": 0.8569,
+          "frame": 6.0
+        },
+        "spine_03": {
+          "value": 1.0772,
+          "frame": 7.0
+        },
+        "head": {
+          "value": 1.3214,
+          "frame": 7.0
+        },
+        "lowerarm_r": {
+          "value": 1.0707,
+          "frame": 12.0
+        },
+        "hand_r": {
+          "value": 1.3599,
+          "frame": 1.0
+        },
+        "talon_2_r": {
+          "value": 2.8404,
+          "frame": 1.0
+        },
+        "hand_l": {
+          "value": 2.2328,
+          "frame": 8.0
+        },
+        "calf_r": {
+          "value": 1.357,
+          "frame": 19.0
+        },
+        "calf_l": {
+          "value": 1.9053,
+          "frame": 4.0
+        },
+        "foot_r": {
+          "value": 1.554,
+          "frame": 1.0
+        },
+        "foot_l": {
+          "value": 2.2533,
+          "frame": 17.0
+        }
+      },
+      "knee_bend_range_deg": {
+        "r": [
+          46.78,
+          75.92
+        ],
+        "l": [
+          60.99,
+          78.99
+        ]
+      },
+      "forward": {
+        "root_speed_start_end_cm_s": [
+          92.0,
+          0.0
+        ],
+        "root_peak_cm_s": {
+          "value": 92.0,
+          "frame": 8.0
+        },
+        "minimum_hip_cm_s": {
+          "value": -19.1521,
+          "frame": 22.0
+        },
+        "maximum_hip_cm_s": {
+          "value": 127.7812,
+          "frame": 2.0
+        },
+        "maximum_hip_speed_drop_cm_s": {
+          "value": 15.8571,
+          "frame": 16.0
+        },
+        "pelvis_low_cm": {
+          "value": 87.2702,
+          "frame": 6.0
+        }
+      },
+      "swing_peak_forward_cm_s": {
+        "spine_03": {
+          "value": 49.1912,
+          "frame": 5.0
+        },
+        "lowerarm_r": {
+          "value": 93.8758,
+          "frame": 11.0
+        },
+        "hand_r": {
+          "value": 114.681,
+          "frame": 11.0
+        },
+        "talon_2_r": {
+          "value": 209.8714,
+          "frame": 16.0
+        }
+      },
+      "after_root_stop": {
+        "stop_frame": 26,
+        "claw_forward_excursion_cm": {
+          "value": 11.9361,
+          "frame": 31.0
+        },
+        "claw_travel_cm": 12.6434,
+        "hip_travel_cm": 1.2354
+      }
+    },
+    "IdleToRun": {
+      "frames": 25,
+      "duration_s": 0.8,
+      "distance_cm": 118.3333,
+      "source": "Idle",
+      "source_frame": 33,
+      "target": "Run",
+      "target_frame": 21,
+      "entry": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "foot_r",
+          "value": 0.0064
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "head",
+          "value": 0.0562
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "index_02_l",
+          "value": 3.3847,
+          "same_phase_reference": 3.3847
+        },
+        "pelvis_forward_cm_s": [
+          -4.705,
+          -4.919
+        ],
+        "claw_speed_cm_s": [
+          37.87,
+          40.57
+        ]
+      },
+      "exit": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "calf_l",
+          "value": 0.0001
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "spine_02",
+          "value": 0.0
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "calf_r",
+          "value": 7.3787,
+          "same_phase_reference": 7.3787
+        },
+        "pelvis_forward_cm_s": [
+          312.667,
+          312.667
+        ],
+        "claw_speed_cm_s": [
+          523.959,
+          457.004
+        ]
+      },
+      "boots": {
+        "r": {
+          "contact_frames": [
+            [
+              1,
+              12
+            ]
+          ],
+          "flat_frames": [
+            [
+              1,
+              7
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": 0.0,
+            "frame": 1.0
+          },
+          "lowest_midpoint_mm": {
+            "value": 0.02,
+            "frame": 11.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.2704,
+            "frame": 9.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 0.525,
+            "frame": 12.0
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.6845,
+            "frame": 12.0
+          },
+          "peak_flat_drift_mm": 0.4881
+        },
+        "l": {
+          "contact_frames": [
+            [
+              1,
+              5
+            ],
+            [
+              15,
+              23
+            ]
+          ],
+          "flat_frames": [
+            [
+              1,
+              4
+            ],
+            [
+              17,
+              18
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0002,
+            "frame": 1.0
+          },
+          "lowest_midpoint_mm": {
+            "value": 0.019,
+            "frame": 18.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.2442,
+            "frame": 22.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 1.7852,
+            "frame": 23.0
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.3396,
+            "frame": 17.5
+          },
+          "peak_flat_drift_mm": 0.0269
+        }
+      },
+      "flight_frames": [
+        [
+          13,
+          14
+        ],
+        [
+          24,
+          25
+        ]
+      ],
+      "largest_local_velocity_change": {
+        "bone": "calf_l",
+        "frame": 23,
+        "deg_per_frame": 10.4319
+      },
+      "peak_local_deg_per_frame": {
+        "pelvis": {
+          "value": 4.621,
+          "frame": 23.0
+        },
+        "spine_03": {
+          "value": 2.4949,
+          "frame": 21.0
+        },
+        "neck_01": {
+          "value": 4.3274,
+          "frame": 25.0
+        },
+        "head": {
+          "value": 4.9085,
+          "frame": 5.0
+        },
+        "jaw": {
+          "value": 2.5193,
+          "frame": 22.0
+        },
+        "calf_r": {
+          "value": 11.4999,
+          "frame": 22.0
+        },
+        "calf_l": {
+          "value": 11.2313,
+          "frame": 13.0
+        },
+        "foot_r": {
+          "value": 11.2868,
+          "frame": 12.0
+        },
+        "foot_l": {
+          "value": 11.1683,
+          "frame": 22.0
+        },
+        "clavicle_r": {
+          "value": 3.2487,
+          "frame": 22.0
+        },
+        "upperarm_r": {
+          "value": 8.2615,
+          "frame": 22.0
+        },
+        "lowerarm_r": {
+          "value": 10.8763,
+          "frame": 20.0
+        },
+        "hand_r": {
+          "value": 4.6277,
+          "frame": 20.0
+        },
+        "talon_2_r": {
+          "value": 1.0451,
+          "frame": 20.0
+        },
+        "hand_l": {
+          "value": 6.9319,
+          "frame": 20.0
+        },
+        "middle_02_l": {
+          "value": 6.204,
+          "frame": 4.0
+        }
+      },
+      "peak_velocity_change_cm_per_frame": {
+        "pelvis": {
+          "value": 2.3197,
+          "frame": 24.0
+        },
+        "spine_03": {
+          "value": 2.6526,
+          "frame": 24.0
+        },
+        "head": {
+          "value": 2.8814,
+          "frame": 24.0
+        },
+        "lowerarm_r": {
+          "value": 3.7131,
+          "frame": 25.0
+        },
+        "hand_r": {
+          "value": 4.4165,
+          "frame": 19.0
+        },
+        "talon_2_r": {
+          "value": 8.8742,
+          "frame": 20.0
+        },
+        "hand_l": {
+          "value": 7.3202,
+          "frame": 24.0
+        },
+        "calf_r": {
+          "value": 3.3006,
+          "frame": 13.0
+        },
+        "calf_l": {
+          "value": 4.8635,
+          "frame": 23.0
+        },
+        "foot_r": {
+          "value": 4.9416,
+          "frame": 15.0
+        },
+        "foot_l": {
+          "value": 4.9099,
+          "frame": 23.0
+        }
+      },
+      "knee_bend_range_deg": {
+        "r": [
+          45.01,
+          106.74
+        ],
+        "l": [
+          52.47,
+          88.53
+        ]
+      },
+      "forward": {
+        "root_speed_start_end_cm_s": [
+          0.0,
+          284.0
+        ],
+        "root_peak_cm_s": {
+          "value": 284.0,
+          "frame": 22.0
+        },
+        "minimum_hip_cm_s": {
+          "value": -23.1754,
+          "frame": 4.0
+        },
+        "maximum_hip_cm_s": {
+          "value": 321.1875,
+          "frame": 24.0
+        },
+        "maximum_hip_speed_drop_cm_s": {
+          "value": 9.501,
+          "frame": 2.0
+        },
+        "pelvis_low_cm": {
+          "value": 82.8123,
+          "frame": 8.0
+        }
+      },
+      "swing_peak_forward_cm_s": {
+        "spine_03": {
+          "value": 85.3832,
+          "frame": 9.0
+        },
+        "lowerarm_r": {
+          "value": 116.944,
+          "frame": 10.0
+        },
+        "hand_r": {
+          "value": 188.1359,
+          "frame": 14.0
+        },
+        "talon_2_r": {
+          "value": 312.3233,
+          "frame": 14.0
+        }
+      }
+    },
+    "RunToIdle": {
+      "frames": 30,
+      "duration_s": 0.9667,
+      "distance_cm": 94.6667,
+      "source": "Run",
+      "source_frame": 20,
+      "target": "Idle",
+      "target_frame": 53,
+      "entry": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "foot_r",
+          "value": 0.019
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "foot_r",
+          "value": 0.0234
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "thigh_l",
+          "value": 5.9498,
+          "same_phase_reference": 5.9665
+        },
+        "pelvis_forward_cm_s": [
+          321.188,
+          312.667
+        ],
+        "claw_speed_cm_s": [
+          447.958,
+          523.959
+        ]
+      },
+      "exit": {
+        "max_head_or_tip_gap_cm": 0.0,
+        "max_pose_gap_deg": 0.0,
+        "max_velocity_residual_cm_per_frame": {
+          "marker": "foot_l",
+          "value": 0.0001
+        },
+        "max_local_velocity_residual_deg_per_frame": {
+          "bone": "calf_l",
+          "value": 0.0001
+        },
+        "max_local_velocity_change_deg_per_frame": {
+          "bone": "neck_01",
+          "value": 0.6387,
+          "same_phase_reference": 0.6387
+        },
+        "pelvis_forward_cm_s": [
+          -1.123,
+          -1.004
+        ],
+        "claw_speed_cm_s": [
+          41.434,
+          25.726
+        ]
+      },
+      "boots": {
+        "r": {
+          "contact_frames": [
+            [
+              3,
+              13
+            ],
+            [
+              22,
+              30
+            ]
+          ],
+          "flat_frames": [
+            [
+              5,
+              6
+            ],
+            [
+              22,
+              30
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0001,
+            "frame": 30.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.0173,
+            "frame": 22.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.1981,
+            "frame": 7.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 1.1885,
+            "frame": 4.5
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.8919,
+            "frame": 9.0
+          },
+          "peak_flat_drift_mm": 0.0157
+        },
+        "l": {
+          "contact_frames": [
+            [
+              13,
+              30
+            ]
+          ],
+          "flat_frames": [
+            [
+              15,
+              30
+            ]
+          ],
+          "lowest_30hz_mm": {
+            "value": -0.0005,
+            "frame": 30.0
+          },
+          "lowest_midpoint_mm": {
+            "value": -0.0071,
+            "frame": 25.5
+          },
+          "peak_contact_slip_30hz_mm": {
+            "value": 0.0368,
+            "frame": 14.0
+          },
+          "peak_contact_slip_60hz_mm": {
+            "value": 0.0735,
+            "frame": 21.0
+          },
+          "peak_tight_slip_60hz_mm": {
+            "value": 0.0965,
+            "frame": 13.5
+          },
+          "peak_flat_drift_mm": 0.0006
+        }
+      },
+      "flight_frames": [
+        [
+          1,
+          2
+        ]
+      ],
+      "largest_local_velocity_change": {
+        "bone": "calf_r",
+        "frame": 3,
+        "deg_per_frame": 8.8159
+      },
+      "peak_local_deg_per_frame": {
+        "pelvis": {
+          "value": 4.1374,
+          "frame": 6.0
+        },
+        "spine_03": {
+          "value": 2.0095,
+          "frame": 9.0
+        },
+        "neck_01": {
+          "value": 4.3274,
+          "frame": 2.0
+        },
+        "head": {
+          "value": 3.8812,
+          "frame": 2.0
+        },
+        "jaw": {
+          "value": 3.0628,
+          "frame": 20.0
+        },
+        "calf_r": {
+          "value": 10.853,
+          "frame": 4.0
+        },
+        "calf_l": {
+          "value": 12.9771,
+          "frame": 9.0
+        },
+        "foot_r": {
+          "value": 11.0176,
+          "frame": 5.0
+        },
+        "foot_l": {
+          "value": 5.9515,
+          "frame": 6.0
+        },
+        "clavicle_r": {
+          "value": 2.6407,
+          "frame": 2.0
+        },
+        "upperarm_r": {
+          "value": 5.8799,
+          "frame": 2.0
+        },
+        "lowerarm_r": {
+          "value": 9.0087,
+          "frame": 5.0
+        },
+        "hand_r": {
+          "value": 6.4568,
+          "frame": 5.0
+        },
+        "talon_2_r": {
+          "value": 0.732,
+          "frame": 5.0
+        },
+        "hand_l": {
+          "value": 6.4152,
+          "frame": 4.0
+        },
+        "middle_02_l": {
+          "value": 3.5819,
+          "frame": 5.0
+        }
+      },
+      "peak_velocity_change_cm_per_frame": {
+        "pelvis": {
+          "value": 3.4052,
+          "frame": 6.0
+        },
+        "spine_03": {
+          "value": 3.8834,
+          "frame": 6.0
+        },
+        "head": {
+          "value": 4.4149,
+          "frame": 6.0
+        },
+        "lowerarm_r": {
+          "value": 3.7636,
+          "frame": 3.0
+        },
+        "hand_r": {
+          "value": 4.1379,
+          "frame": 3.0
+        },
+        "talon_2_r": {
+          "value": 7.3707,
+          "frame": 1.0
+        },
+        "hand_l": {
+          "value": 7.3202,
+          "frame": 1.0
+        },
+        "calf_r": {
+          "value": 3.3637,
+          "frame": 6.0
+        },
+        "calf_l": {
+          "value": 4.5767,
+          "frame": 6.0
+        },
+        "foot_r": {
+          "value": 4.7013,
+          "frame": 2.0
+        },
+        "foot_l": {
+          "value": 5.0827,
+          "frame": 3.0
+        }
+      },
+      "knee_bend_range_deg": {
+        "r": [
+          44.99,
+          86.14
+        ],
+        "l": [
+          60.11,
+          110.99
+        ]
+      },
+      "forward": {
+        "root_speed_start_end_cm_s": [
+          284.0,
+          0.0
+        ],
+        "root_peak_cm_s": {
+          "value": 284.0,
+          "frame": 2.0
+        },
+        "minimum_hip_cm_s": {
+          "value": -39.5201,
+          "frame": 20.0
+        },
+        "maximum_hip_cm_s": {
+          "value": 314.8884,
+          "frame": 4.0
+        },
+        "maximum_hip_speed_drop_cm_s": {
+          "value": 45.4571,
+          "frame": 6.0
+        },
+        "pelvis_low_cm": {
+          "value": 84.6594,
+          "frame": 7.0
+        }
+      },
+      "swing_peak_forward_cm_s": {
+        "spine_03": {
+          "value": 49.2639,
+          "frame": 5.0
+        },
+        "lowerarm_r": {
+          "value": 154.603,
+          "frame": 11.0
+        },
+        "hand_r": {
+          "value": 212.0287,
+          "frame": 11.0
+        },
+        "talon_2_r": {
+          "value": 296.4844,
+          "frame": 13.0
+        }
+      },
+      "after_root_stop": {
+        "stop_frame": 19,
+        "claw_forward_excursion_cm": {
+          "value": 16.1156,
+          "frame": 29.0
+        },
+        "claw_travel_cm": 28.3844,
+        "hip_travel_cm": 9.4879
+      }
+    }
+  }
+}

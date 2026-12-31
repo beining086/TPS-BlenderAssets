@@ -1,0 +1,240 @@
+{
+  "reader": "4.3.2",
+  "character_objects": [
+    "Armature",
+    "SK_Saltbound"
+  ],
+  "materials": 1,
+  "textures": {
+    "T_Saltbound_BaseColor.png": "e0cb6590a9e66f29a166c70b3334afb7ae6666e11c7440d73a9d01021e54b943",
+    "T_Saltbound_Normal.png": "784adae99f33968eb01d7245ad3b804deeaa24e9853d1bddcb84c39cb12c5a35",
+    "T_Saltbound_ORM.png": "8b1b74fa4ac49afa1c1941e21f61b6db8759eea9e7f0af826eb5d23500607e76"
+  },
+  "actions": 16,
+  "files": {
+    "UE5/Animations/AS_Saltbound_Alert.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "ae395a8c759fff92aa9b00ceb8d7776e495853b6f402f8320cb90d37a783c2e8"
+    },
+    "UE5/Animations/AS_Saltbound_Backpedal.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "3e5121dd60ca212346e777959a639b6580447ed229b37e2e5c51ebf8053a4fc7"
+    },
+    "UE5/Animations/AS_Saltbound_Bite.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "7deadbea76c5585a5de8a23f318f0c99e64301c26a0a8a99e110c3b043faf536"
+    },
+    "UE5/Animations/AS_Saltbound_DeathFront.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "e81d2fca49be65f27a8320d1d707d09a9e7b51f9ed50a2819b788cf71f292cb6"
+    },
+    "UE5/Animations/AS_Saltbound_Haul.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "c9c8d467081ecc7bc7fc99f4cdb410ef320d9005d5dcc2e3991fc2da76bc6b4a"
+    },
+    "UE5/Animations/AS_Saltbound_Idle.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "d4093fff19051bc18028cd9334a63c690ddb10af72bf9ea284c96a028161c8fd"
+    },
+    "UE5/Animations/AS_Saltbound_Limp.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "57f41c5013822781dc149257d7f2a036bf42972a15688399aded8127d56828fa"
+    },
+    "UE5/Animations/AS_Saltbound_Run.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "ff865a58fdad759d4ae63afaa9d66e4352885599f35c46d5bd2ff242bddba859"
+    },
+    "UE5/Animations/AS_Saltbound_Search.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "a252603d5adc337a2eca9e1668dba85ebdf2209643396a7a057d20a0e2c3a81f"
+    },
+    "UE5/Animations/AS_Saltbound_Slam.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "09373ecea56017852d7ed5f7e097bb45f97f1d52a24d35e5843399620e8aee24"
+    },
+    "UE5/Animations/AS_Saltbound_StrafeL.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "4e23551c26e1d3f282aee8a573d3c4b0d3b78efc98949b0596606ab585c80569"
+    },
+    "UE5/Animations/AS_Saltbound_StrafeR.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "fd78928bc80df6a2c6f1a6425cbc5954314ce20e9f0b209a86f63982d9820c3b"
+    },
+    "UE5/Animations/AS_Saltbound_Swipe.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "0db71426dbc21368c2bbc8b68823863b4c98916e42d663bc729ce718e6af36f2"
+    },
+    "UE5/Animations/AS_Saltbound_TurnL.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "7ccb49896c52934b8df04ee3a0a66d19f2e948ff51c59838ef6ffe7f864fb7e6"
+    },
+    "UE5/Animations/AS_Saltbound_TurnR.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "110cf4d44aa8eebfc64724d00c10509d8a9806b47aab19b7003cd4e8a7fb5d0c"
+    },
+    "UE5/Animations/AS_Saltbound_Walk.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "e809bde48db48b4736e73d320950137b2764b61761d0b3fd9277e648dab7ff12"
+    },
+    "UE5/Mesh/SK_Saltbound.fbx": {
+      "models": 42,
+      "bones": 40,
+      "meshes": 1,
+      "actions": 0,
+      "sha256": "7411eed4b00d66380aac7741cff45a9a3678314a5e72a4db169e1605e6a22b76"
+    },
+    "UE5/Optional_LODs/SK_Saltbound_LOD1.fbx": {
+      "models": 42,
+      "bones": 40,
+      "meshes": 1,
+      "actions": 0,
+      "sha256": "4cfc3b8893dafb231fd3994b7045103a0fd9a38ee8eeca9f46f8ce73abf4a2f5"
+    },
+    "UE5/Optional_LODs/SK_Saltbound_LOD2.fbx": {
+      "models": 42,
+      "bones": 40,
+      "meshes": 1,
+      "actions": 0,
+      "sha256": "49498c42875b9774571db1f845aa9560b7e6842753999060931450ddcd7c8a8a"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_Backpedal.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "f51f6f38b4d882a37454d69f87e2e248fcac205098e73753ecf99a05a989740c"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_Limp.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "8c98697179d6a151b86e6ac1f1bb4339c5279e7c466177b868c0cca775ca8a91"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_Run.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "9f234370b02bec0acb44d1957208d1ed8870eec3d032c300a9f977682bb1bbe8"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_StrafeL.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "0150c04faa689935b486e252d40fa50775d955feaf9a19b6e7a069af7a043efc"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_StrafeR.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "bd37dadd86ebd32b9f1cde1be3d9cf51df023f7e072bee75bac7bdb42e1bc1eb"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_TurnL.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "a17d9b8902f9dce35fa1d766c1d5b4bc609a5bf4b6cee989ba12d701874db4a7"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_TurnR.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "d04b425034ace3f85a46a476b674c0880c6d158392500e1248e8b7ff61828d3e"
+    },
+    "RootMotion/Animations/AS_Saltbound_RM_Walk.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "d8898e9a955c99f5a919defd9743df807101c615596176217ed518f27dc95fe3"
+    },
+    "StartsStops/Animations/AS_Saltbound_RM_IdleToRun.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "f039459af3214631d8bac1fe7b07f537448a3780e11351bde6fd5a3818510233"
+    },
+    "StartsStops/Animations/AS_Saltbound_RM_IdleToWalk.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "10f4e35445e049212ed5196788b6150a2e390ea15506be4eda547de333bf14a7"
+    },
+    "StartsStops/Animations/AS_Saltbound_RM_RunToIdle.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "7192b3035127cb2e69895ded5a398a13a5e8fc5ebf9103f63f0392c9b5f6f6db"
+    },
+    "StartsStops/Animations/AS_Saltbound_RM_WalkToIdle.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "9a07ff9deedb0953dfa1c10107b4fb9f9266f3872ed6c2ceb3a7ac01bc3e1727"
+    },
+    "Cinematic/AS_Saltbound_Encounter.fbx": {
+      "models": 41,
+      "bones": 40,
+      "meshes": 0,
+      "actions": 1,
+      "sha256": "2fe1789b7e6aaae81519f15343f21915276f026072ce0b4d3f2f193b2831b341"
+    }
+  }
+}

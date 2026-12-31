@@ -1,0 +1,68 @@
+{
+  "take": "AS_Saltbound_Encounter",
+  "reader": "Blender 4.3.2",
+  "fbx": 7400,
+  "unit": "cm",
+  "up": "+Z",
+  "forward": "-Y",
+  "fps": 30,
+  "frame_count": 654,
+  "frame_origin": 1,
+  "duration_seconds": 21.766666666666666,
+  "animation_count": 1,
+  "bones": 40,
+  "root_bone": "root",
+  "distance_cm": 1139.2,
+  "all_frames_checked": true,
+  "compared_with_source": true,
+  "checked_endpoints_per_reader": 52320,
+  "tail_basis": "authored local endpoint vectors from rig.joints",
+  "mesh_bind_error_cm": 3.18e-05,
+  "mesh_bind_error_deg": 0.0002463,
+  "blender": {
+    "max_armature_object_matrix_change": 0.0,
+    "start_error_cm": 0.0,
+    "start_error_deg": 5e-06,
+    "end_blender_xyz_cm": [
+      0.0,
+      -1139.199951,
+      0.0
+    ],
+    "max_root_error_cm": 0.0,
+    "max_root_error_deg": 5e-06,
+    "max_head_error_cm": 0.0010404,
+    "max_tail_error_cm": 0.0010936,
+    "max_joint_position_error_cm": 0.0010404,
+    "max_bone_rotation_error_deg": 0.0008896,
+    "largest_endpoint_error_at": {
+      "frame": 575,
+      "bone": "ball_l",
+      "point": "tail"
+    },
+    "rest_error_cm": 0.000104,
+    "rest_error_deg": 0.0001983
+  },
+  "second_reader": "Godot FBXDocument (ufbx) 4.7.2.stable.official.ed1daf0bf",
+  "ufbx": {
+    "max_armature_object_matrix_change": 0.0,
+    "start_error_cm": 0.0,
+    "start_error_deg": 5.6e-06,
+    "end_blender_xyz_cm": [
+      -0.0,
+      -1139.199924,
+      5e-05
+    ],
+    "max_root_error_cm": 0.0001387,
+    "max_root_error_deg": 5.6e-06,
+    "max_head_error_cm": 0.000815,
+    "max_tail_error_cm": 0.0008599,
+    "max_joint_position_error_cm": 0.000815,
+    "max_bone_rotation_error_deg": 0.0007205,
+    "largest_endpoint_error_at": {
+      "frame": 575,
+      "bone": "ball_l",
+      "point": "tail"
+    },
+    "tracks": 42
+  }
+}

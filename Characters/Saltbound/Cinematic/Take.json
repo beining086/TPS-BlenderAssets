@@ -1,0 +1,121 @@
+{
+  "count": 654,
+  "fps": 30,
+  "frame_origin": 1,
+  "hits": [
+    {
+      "key": "Swipe",
+      "start": 271,
+      "end": 277
+    },
+    {
+      "key": "Slam",
+      "start": 394,
+      "end": 398
+    },
+    {
+      "key": "Bite",
+      "start": 511,
+      "end": 514
+    }
+  ],
+  "transitions": [
+    {
+      "start": 42,
+      "end": 48,
+      "source": "Idle",
+      "target": "Alert",
+      "from_frame": 153.0,
+      "to_frame": 1,
+      "recipe": null
+    },
+    {
+      "start": 116,
+      "end": 124,
+      "source": "Alert",
+      "target": "Walk",
+      "from_frame": 75.0,
+      "to_frame": 13,
+      "recipe": null
+    },
+    {
+      "start": 170,
+      "end": 176,
+      "source": "Walk",
+      "target": "Run",
+      "from_frame": 63.0,
+      "to_frame": 32.0,
+      "recipe": "walk_run"
+    },
+    {
+      "start": 244,
+      "end": 249,
+      "source": "Run",
+      "target": "Walk",
+      "from_frame": 22.0,
+      "to_frame": 42.0,
+      "recipe": "run_brake"
+    },
+    {
+      "start": 249,
+      "end": 255,
+      "source": "Walk",
+      "target": "Swipe",
+      "from_frame": 52.21739,
+      "to_frame": 1.0,
+      "recipe": "brake_Swipe"
+    },
+    {
+      "start": 314,
+      "end": 322,
+      "source": "Swipe",
+      "target": "Walk",
+      "from_frame": 66.0,
+      "to_frame": 13.0,
+      "recipe": "Swipe_walk"
+    },
+    {
+      "start": 357,
+      "end": 365,
+      "source": "Walk",
+      "target": "Slam",
+      "from_frame": 52.0,
+      "to_frame": 1.0,
+      "recipe": "soft_walk_Slam"
+    },
+    {
+      "start": 443,
+      "end": 451,
+      "source": "Slam",
+      "target": "Walk",
+      "from_frame": 87.0,
+      "to_frame": 13.0,
+      "recipe": "Slam_walk"
+    },
+    {
+      "start": 486,
+      "end": 494,
+      "source": "Walk",
+      "target": "Bite",
+      "from_frame": 52.0,
+      "to_frame": 1.0,
+      "recipe": "soft_walk_Bite"
+    },
+    {
+      "start": 553,
+      "end": 559,
+      "source": "Bite",
+      "target": "DeathFront",
+      "from_frame": 68.0,
+      "to_frame": 1,
+      "recipe": null
+    }
+  ],
+  "fbx": "AS_Saltbound_Encounter.fbx",
+  "name": "AS_Saltbound_Encounter",
+  "duration_s": 21.7666667,
+  "forward_cm": 1139.2,
+  "loop": false,
+  "reference": "One continuous take. No extra gameplay animations. Strip no keys on import.",
+  "max_joint_deviation_cm": 0.00064012
+}

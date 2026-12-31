@@ -1,0 +1,289 @@
+{
+  "reader": "Blender 4.3.2",
+  "fbx": 7400,
+  "unit": "cm",
+  "up": "+Z",
+  "all_frames_checked": true,
+  "compared_with_pose_cache": true,
+  "compared_with_v1": true,
+  "frame_count": 1359,
+  "mesh": {
+    "vertices": 51628,
+    "triangles": 100406,
+    "bones": 40,
+    "roots": [
+      "root"
+    ],
+    "height_cm": 201.96,
+    "foot_plane_cm": 0.0,
+    "max_influences": 4,
+    "max_weight_sum_error": 4.470348358154297e-08,
+    "uv_min_max": [
+      0.0025634765625,
+      0.9974365234375
+    ],
+    "material_slots": 1
+  },
+  "optional_lods": {
+    "SK_Saltbound_LOD1": {
+      "vertices": 25933,
+      "triangles": 49198,
+      "bones": 40,
+      "roots": [
+        "root"
+      ],
+      "height_cm": 201.972,
+      "foot_plane_cm": 0.0,
+      "max_influences": 4,
+      "max_weight_sum_error": 1.2665987014770508e-07,
+      "uv_min_max": [
+        0.0025634765625,
+        0.9974365830421448
+      ],
+      "material_slots": 1
+    },
+    "SK_Saltbound_LOD2": {
+      "vertices": 12333,
+      "triangles": 22374,
+      "bones": 40,
+      "roots": [
+        "root"
+      ],
+      "height_cm": 201.993,
+      "foot_plane_cm": 0.007,
+      "max_influences": 4,
+      "max_weight_sum_error": 1.3317912817001343e-07,
+      "uv_min_max": [
+        0.0025634765625,
+        0.9974365830421448
+      ],
+      "material_slots": 1
+    }
+  },
+  "textures": {
+    "BaseColor": [
+      4096,
+      4096
+    ],
+    "Normal": [
+      4096,
+      4096
+    ],
+    "ORM": [
+      4096,
+      4096
+    ]
+  },
+  "animation_count": 16,
+  "fps": 30,
+  "clips": {
+    "AS_Saltbound_Alert": {
+      "frames": 83,
+      "samples": 83,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 39,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000162,
+      "max_joint_rotation_error_deg": 0.000159
+    },
+    "AS_Saltbound_Backpedal": {
+      "frames": 79,
+      "samples": 79,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 70,
+      "end_top_cm": 187.933,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000158,
+      "max_joint_rotation_error_deg": 0.00014
+    },
+    "AS_Saltbound_Bite": {
+      "frames": 78,
+      "samples": 78,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 40,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000166,
+      "max_joint_rotation_error_deg": 0.000176
+    },
+    "AS_Saltbound_DeathFront": {
+      "frames": 78,
+      "samples": 78,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.139,
+      "lowest_frame": 36,
+      "end_top_cm": 38.215,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000359,
+      "max_joint_rotation_error_deg": 0.000326
+    },
+    "AS_Saltbound_Haul": {
+      "frames": 119,
+      "samples": 119,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 53,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000148,
+      "max_joint_rotation_error_deg": 0.000153
+    },
+    "AS_Saltbound_Idle": {
+      "frames": 165,
+      "samples": 165,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 77,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000145,
+      "max_joint_rotation_error_deg": 0.000136
+    },
+    "AS_Saltbound_Limp": {
+      "frames": 109,
+      "samples": 109,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 32,
+      "end_top_cm": 178.95,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000192,
+      "max_joint_rotation_error_deg": 0.00018
+    },
+    "AS_Saltbound_Run": {
+      "frames": 42,
+      "samples": 42,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 34,
+      "end_top_cm": 183.787,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000159,
+      "max_joint_rotation_error_deg": 0.00018
+    },
+    "AS_Saltbound_Search": {
+      "frames": 129,
+      "samples": 129,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 15,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000142,
+      "max_joint_rotation_error_deg": 0.000151
+    },
+    "AS_Saltbound_Slam": {
+      "frames": 95,
+      "samples": 95,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 65,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000218,
+      "max_joint_rotation_error_deg": 0.00029
+    },
+    "AS_Saltbound_StrafeL": {
+      "frames": 73,
+      "samples": 73,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 50,
+      "end_top_cm": 178.558,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000173,
+      "max_joint_rotation_error_deg": 0.000143
+    },
+    "AS_Saltbound_StrafeR": {
+      "frames": 74,
+      "samples": 74,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 66,
+      "end_top_cm": 181.689,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000166,
+      "max_joint_rotation_error_deg": 0.000158
+    },
+    "AS_Saltbound_Swipe": {
+      "frames": 74,
+      "samples": 74,
+      "loop": false,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": null,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 11,
+      "end_top_cm": 183.008,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000165,
+      "max_joint_rotation_error_deg": 0.000186
+    },
+    "AS_Saltbound_TurnL": {
+      "frames": 41,
+      "samples": 41,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 29,
+      "end_top_cm": 184.946,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000189,
+      "max_joint_rotation_error_deg": 0.000142
+    },
+    "AS_Saltbound_TurnR": {
+      "frames": 37,
+      "samples": 37,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 12,
+      "end_top_cm": 187.269,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000185,
+      "max_joint_rotation_error_deg": 0.000149
+    },
+    "AS_Saltbound_Walk": {
+      "frames": 83,
+      "samples": 83,
+      "loop": true,
+      "rest_max_bone_gap_cm": 0.000104,
+      "loop_max_bone_gap_cm": 0.0,
+      "lowest_vertex_cm": -0.0,
+      "lowest_frame": 33,
+      "end_top_cm": 186.214,
+      "v1_max_vertex_delta_cm": 0.0,
+      "max_joint_position_error_cm": 0.000159,
+      "max_joint_rotation_error_deg": 0.000161
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "reader": "Blender 4.3.2",
+  "fbx": 7400,
+  "unit": "cm",
+  "up": "+Z",
+  "forward": "-Y",
+  "left": "+X",
+  "yaw_convention": "UE, positive right",
+  "fps": 30,
+  "bones": 40,
+  "root_bone": "root",
+  "animation_count": 8,
+  "compared_with_in_place": true,
+  "all_frames_checked": true,
+  "frame_count": 538,
+  "clips": {
+    "AS_Saltbound_RM_Walk": {
+      "source": "AS_Saltbound_Walk",
+      "frames": 83,
+      "expected_end_blender_xyz_cm": [
+        0.0,
+        -251.466667,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 0,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          0.0,
+          -251.46666,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 7.1e-06,
+        "max_root_error_deg": 0.0,
+        "max_unrooted_bone_error_cm": 0.0001223,
+        "max_unrooted_bone_error_deg": 0.0,
+        "unrooted_loop_error_cm": 0.0001052,
+        "unrooted_loop_error_deg": 0.0,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 2.5e-06,
+        "end_blender_xyz_cm": [
+          -0.0,
+          -251.46666,
+          1e-05
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 1.98e-05,
+        "max_root_error_deg": 2.5e-06,
+        "max_unrooted_bone_error_cm": 5.82e-05,
+        "max_unrooted_bone_error_deg": 2.5e-06,
+        "unrooted_loop_error_cm": 3.06e-05,
+        "unrooted_loop_error_deg": 2.37e-05,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_Limp": {
+      "source": "AS_Saltbound_Limp",
+      "frames": 109,
+      "expected_end_blender_xyz_cm": [
+        0.0,
+        -176.4,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 0,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          0.0,
+          -176.39999,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 7.1e-06,
+        "max_root_error_deg": 0.0,
+        "max_unrooted_bone_error_cm": 0.0001205,
+        "max_unrooted_bone_error_deg": 0.0,
+        "unrooted_loop_error_cm": 8.26e-05,
+        "unrooted_loop_error_deg": 0.0,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 2.5e-06,
+        "end_blender_xyz_cm": [
+          -0.0,
+          -176.39999,
+          1e-05
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 1.39e-05,
+        "max_root_error_deg": 2.5e-06,
+        "max_unrooted_bone_error_cm": 4.65e-05,
+        "max_unrooted_bone_error_deg": 2.5e-06,
+        "unrooted_loop_error_cm": 2.72e-05,
+        "unrooted_loop_error_deg": 1.45e-05,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_Run": {
+      "source": "AS_Saltbound_Run",
+      "frames": 42,
+      "expected_end_blender_xyz_cm": [
+        0.0,
+        -388.133333,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 0,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          0.0,
+          -388.13333,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 1.42e-05,
+        "max_root_error_deg": 0.0,
+        "max_unrooted_bone_error_cm": 0.0001984,
+        "max_unrooted_bone_error_deg": 0.0,
+        "unrooted_loop_error_cm": 0.0001214,
+        "unrooted_loop_error_deg": 0.0,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 2.5e-06,
+        "end_blender_xyz_cm": [
+          -0.0,
+          -388.13334,
+          2e-05
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 4.76e-05,
+        "max_root_error_deg": 2.5e-06,
+        "max_unrooted_bone_error_cm": 6.48e-05,
+        "max_unrooted_bone_error_deg": 2.5e-06,
+        "unrooted_loop_error_cm": 3.64e-05,
+        "unrooted_loop_error_deg": 8.1e-06,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_Backpedal": {
+      "source": "AS_Saltbound_Backpedal",
+      "frames": 79,
+      "expected_end_blender_xyz_cm": [
+        0.0,
+        179.4,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 0,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          0.0,
+          179.39999,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 6.1e-06,
+        "max_root_error_deg": 0.0,
+        "max_unrooted_bone_error_cm": 9.33e-05,
+        "max_unrooted_bone_error_deg": 0.0,
+        "unrooted_loop_error_cm": 3.59e-05,
+        "unrooted_loop_error_deg": 0.0,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 2.5e-06,
+        "end_blender_xyz_cm": [
+          0.0,
+          179.39999,
+          -1e-05
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 1.53e-05,
+        "max_root_error_deg": 2.5e-06,
+        "max_unrooted_bone_error_cm": 3.2e-05,
+        "max_unrooted_bone_error_deg": 2.5e-06,
+        "unrooted_loop_error_cm": 1.95e-05,
+        "unrooted_loop_error_deg": 9.3e-06,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_StrafeL": {
+      "source": "AS_Saltbound_StrafeL",
+      "frames": 73,
+      "expected_end_blender_xyz_cm": [
+        105.6,
+        0.0,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 0,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          105.6,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 3.6e-06,
+        "max_root_error_deg": 0.0,
+        "max_unrooted_bone_error_cm": 7.79e-05,
+        "max_unrooted_bone_error_deg": 0.0,
+        "unrooted_loop_error_cm": 4.33e-05,
+        "unrooted_loop_error_deg": 0.0,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 2.5e-06,
+        "end_blender_xyz_cm": [
+          105.6,
+          -0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 8.4e-06,
+        "max_root_error_deg": 2.5e-06,
+        "max_unrooted_bone_error_cm": 2.75e-05,
+        "max_unrooted_bone_error_deg": 2.5e-06,
+        "unrooted_loop_error_cm": 2.09e-05,
+        "unrooted_loop_error_deg": 1.03e-05,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_StrafeR": {
+      "source": "AS_Saltbound_StrafeR",
+      "frames": 74,
+      "expected_end_blender_xyz_cm": [
+        -104.633333,
+        0.0,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 0,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          -104.63333,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 3.6e-06,
+        "max_root_error_deg": 0.0,
+        "max_unrooted_bone_error_cm": 7.4e-05,
+        "max_unrooted_bone_error_deg": 0.0,
+        "unrooted_loop_error_cm": 3.91e-05,
+        "unrooted_loop_error_deg": 0.0,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 2.5e-06,
+        "end_blender_xyz_cm": [
+          -104.63333,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": 0.0,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 1.16e-05,
+        "max_root_error_deg": 2.5e-06,
+        "max_unrooted_bone_error_cm": 2.71e-05,
+        "max_unrooted_bone_error_deg": 2.5e-06,
+        "unrooted_loop_error_cm": 2.86e-05,
+        "unrooted_loop_error_deg": 1.39e-05,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_TurnL": {
+      "source": "AS_Saltbound_TurnL",
+      "frames": 41,
+      "expected_end_blender_xyz_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": -90,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": -89.99999,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 0.0,
+        "max_root_error_deg": 5.09e-05,
+        "max_unrooted_bone_error_cm": 0.0001673,
+        "max_unrooted_bone_error_deg": 0.0001143,
+        "unrooted_loop_error_cm": 4.3e-05,
+        "unrooted_loop_error_deg": 3.78e-05,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 5.6e-06,
+        "end_blender_xyz_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": -89.99999,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 0.0,
+        "max_root_error_deg": 4.19e-05,
+        "max_unrooted_bone_error_cm": 0.0001697,
+        "max_unrooted_bone_error_deg": 0.0001139,
+        "unrooted_loop_error_cm": 4.98e-05,
+        "unrooted_loop_error_deg": 3.73e-05,
+        "tracks": 42
+      }
+    },
+    "AS_Saltbound_RM_TurnR": {
+      "source": "AS_Saltbound_TurnR",
+      "frames": 37,
+      "expected_end_blender_xyz_cm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_end_ue_yaw_deg": 90,
+      "blender": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 0.0,
+        "end_blender_xyz_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": 90.00002,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 0.0,
+        "max_root_error_deg": 3.12e-05,
+        "max_unrooted_bone_error_cm": 0.000151,
+        "max_unrooted_bone_error_deg": 0.0001263,
+        "unrooted_loop_error_cm": 0.0001134,
+        "unrooted_loop_error_deg": 8.13e-05,
+        "rest_error_cm": 0.000104,
+        "rest_error_deg": 0.0001983
+      },
+      "ufbx": {
+        "start_error_cm": 0.0,
+        "start_error_deg": 5.6e-06,
+        "end_blender_xyz_cm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "end_ue_yaw_deg": 90.00002,
+        "max_armature_object_matrix_change": 0.0,
+        "max_root_error_cm": 0.0,
+        "max_root_error_deg": 2.74e-05,
+        "max_unrooted_bone_error_cm": 0.0001428,
+        "max_unrooted_bone_error_deg": 0.000116,
+        "unrooted_loop_error_cm": 0.0001306,
+        "unrooted_loop_error_deg": 9.63e-05,
+        "tracks": 42
+      }
+    }
+  },
+  "second_reader": "Godot FBXDocument (ufbx) 4.7.2.stable.official.ed1daf0bf"
+}

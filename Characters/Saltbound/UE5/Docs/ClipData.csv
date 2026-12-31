@@ -1,0 +1,17 @@
+Name,FrameCount,DurationSeconds,Looping,SpeedCmPerSec,YawDegrees,HitStartFrame,HitEndFrame
+AS_Saltbound_Swipe,74,2.433333,false,0,0,23,29
+AS_Saltbound_Slam,95,3.133333,false,0,0,38,42
+AS_Saltbound_Bite,78,2.566667,false,0,0,26,29
+AS_Saltbound_Walk,83,2.733333,true,92,0,0,0
+AS_Saltbound_Limp,109,3.6,true,49,0,0,0
+AS_Saltbound_Run,42,1.366667,true,284,0,0,0
+AS_Saltbound_Backpedal,79,2.6,true,69,0,0,0
+AS_Saltbound_StrafeL,73,2.4,true,44,0,0,0
+AS_Saltbound_StrafeR,74,2.433333,true,43,0,0,0
+AS_Saltbound_TurnL,41,1.333333,true,0,-90,0,0
+AS_Saltbound_TurnR,37,1.2,true,0,90,0,0
+AS_Saltbound_Idle,165,5.466667,true,0,0,0,0
+AS_Saltbound_Search,129,4.266667,false,0,0,0,0
+AS_Saltbound_Haul,119,3.933333,false,0,0,0,0
+AS_Saltbound_Alert,83,2.733333,false,0,0,0,0
+AS_Saltbound_DeathFront,78,2.566667,false,0,0,0,0

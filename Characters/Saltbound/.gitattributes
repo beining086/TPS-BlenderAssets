@@ -1,0 +1,11 @@
+# Preserve the checked bytes on Windows and macOS as well as Linux.
+*.csv -text whitespace=cr-at-eol
+*.json text eol=lf
+*.html text eol=lf
+*.js text eol=lf
+*.css text eol=lf
+*.sh text eol=lf
+*.mp4 binary
+*.npz binary
+# Built offline player embeds the rig and texture data. Review source in src/player.
+Saltbound_V2_Viewer.html binary linguist-generated=true

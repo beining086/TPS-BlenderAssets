@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=3,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><title>盐壳 02 · 动作查看器</title>
+<style>%CSS%</style></head>
+<body>
+<svg style="display:none" aria-hidden="true">
+<symbol id="bars" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></symbol>
+<symbol id="rig" viewBox="0 0 24 24"><circle cx="5" cy="18" r="3"/><circle cx="8" cy="5" r="3"/><circle cx="19" cy="11" r="3"/><path d="m5.6 15 1.8-7.1M10.7 6.5l5.6 3.1M8 16.6l8-4"/></symbol>
+<symbol id="repeat" viewBox="0 0 24 24"><path d="M4 12V9a3 3 0 0 1 3-3h13l-4-4M20 12v3a3 3 0 0 1-3 3H4l4 4"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m8 5 7 7-7 7"/></symbol>
+<symbol id="dots" viewBox="0 0 24 24"><path d="M4 18c9-17 6 6 16-12m-7 0h7v7"/><circle cx="4" cy="18" r="2"/></symbol>
+<symbol id="floor" viewBox="0 0 24 24"><path d="M6 5h12l4 14H2zM12 5v14M5 11h14"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M4 4v6h6M5.1 9a8 8 0 1 1-.4 5"/></symbol>
+<symbol id="prev" viewBox="0 0 24 24"><path d="M6 5v14m12-13L9 12l9 6z" fill="currentColor"/></symbol>
+<symbol id="next" viewBox="0 0 24 24"><path d="M18 5v14M6 6l9 6-9 6z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M6 5h3v14H6zm9 0h3v14h-3z" fill="currentColor"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z" fill="currentColor"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9 9c0-4 6-4 6-.5 0 2.2-3 2.3-3 5m0 3v.4"/></symbol>
+</svg>
+<header>
+<div class="identity">
+<button id="menu" aria-label="显示或隐藏动作列表" title="动作列表"><svg><use href="#bars"/></svg></button>
+<svg class="logo" viewBox="0 0 29 32"><path d="M1 30 8 6l6-3L4 28Zm8 1L18 4l5-3-11 28Zm9-4 7-20 4-2-8 20Z"/></svg>
+<b>SALTBOUND</b><strong>盐壳</strong><span>02</span>
+</div>
+<div class="tools">
+<button id="travel" title="按建议速度移动地面和朝向" aria-pressed="true"><svg><use href="#floor"/></svg><span>模拟移动</span></button>
+<button id="trail" title="显示爪尖或下颌的判定路径" aria-pressed="false"><svg><use href="#dots"/></svg><span>攻击轨迹</span></button>
+<button id="bones" title="显示骨架和靴底支撑范围  B" aria-pressed="false"><svg><use href="#rig"/></svg><span>骨架</span></button>
+<i></i>
+<button id="tip" aria-label="操作说明" title="快捷键和图例"><svg><use href="#help"/></svg></button>
+<button id="full" aria-label="全屏" title="全屏  F"><svg><use href="#expand"/></svg></button>
+</div>
+</header>
+<main>
+<div id="shade"></div>
+<aside>
+<div id="head"><b>动作列表</b><small>16</small><span>30 FPS</span></div>
+<button id="demo" aria-pressed="false" title="连续衔接演示  D"><svg><use href="#play"/></svg>连续演示<small>21.8 s</small></button>
+<div id="routes" role="group" aria-label="根运动起步与刹停"></div>
+<nav id="list" aria-label="选择动作"></nav>
+</aside>
+<section id="content">
+<div class="stage" id="stage">
+<canvas id="scene" aria-label="可旋转缩放的三维骨骼动画"></canvas>
+<canvas id="overlay" aria-hidden="true"></canvas>
+<div class="hud">
+<div class="kicker"><b id="num"></b><span id="cat"></span></div>
+<h1 id="label">回身横扫</h1>
+<p id="clip"></p>
+<div id="speed"></div>
+</div>
+<div id="eyes" role="group" aria-label="摄像机视角">
+<button data-phi="0">正面</button><button data-phi="-90">侧面</button><button data-phi="180">背面</button>
+<button id="resetView" title="恢复推荐视角  R" aria-label="恢复推荐视角"><svg><use href="#reset"/></svg></button>
+</div>
+<div id="hint">拖动旋转　滚轮缩放　右键平移</div>
+<div id="cue"></div>
+</div>
+<footer>
+<div class="bar">
+<div class="transport">
+<button id="prevFrame" title="上一帧  ←" aria-label="上一帧"><svg><use href="#prev"/></svg></button>
+<button id="toggle" title="播放或暂停  空格" aria-label="播放或暂停"><svg><use href="#pause"/></svg></button>
+<button id="nextFrame" title="下一帧  →" aria-label="下一帧"><svg><use href="#next"/></svg></button>
+<button id="loop" aria-pressed="true" title="循环播放  L" aria-label="循环播放"><svg><use href="#repeat"/></svg></button>
+</div>
+<div id="clock"><b></b> <span></span><i></i><em></em></div>
+<div class="legend" id="legend"></div>
+<div id="rate" role="group" aria-label="播放速度">
+<button data-speed=".25">¼×</button><button data-speed=".5">½×</button><button data-speed="1" class="on">1×</button><button data-speed="1.5">1.5×</button>
+</div>
+</div>
+<div id="track">
+<div id="rail"><div id="done"></div><div id="strike"></div><div id="events"></div><div id="needle"></div></div>
+<input id="scrub" type="range" min="0" max="73" step="1" aria-label="逐帧浏览">
+</div>
+</footer>
+</section>
+</main>
+<div id="busy"><div><svg class="logo" viewBox="0 0 29 32"><path d="M1 30 8 6l6-3L4 28Zm8 1L18 4l5-3-11 28Zm9-4 7-20 4-2-8 20Z"/></svg><b>SALTBOUND</b><p>正在载入模型与动作…</p></div></div>
+<dialog id="manual">
+<h2>操作与图例</h2>
+<p>左键拖动旋转，右键拖动平移，双击或按 R 复位。触屏使用单指旋转、双指缩放与平移。按住进度条可以逐帧查看。</p>
+<dl><dt>空格</dt><dd>播放或暂停</dd><dt>←　→</dt><dd>上一帧 / 下一帧</dd><dt>↑　↓</dt><dd>上一个 / 下一个动作</dd><dt>D</dt><dd>连续演示或返回单条动作</dd><dt>B　L　F</dt><dd>骨架 / 循环 / 全屏</dd></dl>
+<p>每秒 30 帧，F1 对应引擎时间 0 秒。L 和 R 标出角色左脚、右脚触地。橙色区间是建议判定帧。攻击轨迹取三根爪尖或下颌末端，仅用于检查动作。</p>
+<p>骨架模式下，青色表示左侧，橙色表示右侧。靴底的环随支点在脚跟和前掌之间移动。亮度对应建议的锁脚权重，刻意拖行或离地时会淡出。</p>
+<p id="routeInfo">按 W 看步行起停，按 S 看追击起停。两段都按原速连接待机、起步、行进、刹停和待机，包含可选包里的 4 条起停动画。左上角显示单条片段的帧号，下方读数对应整段演示。</p>
+<p>连续演示使用这套动作离线混合，过渡段额外锁脚。列表中的 16 条原始动画可单独查看。源动画的根骨固定。启用模拟移动后，地面和视角会按建议的角色速度、偏航角变化。播放当前动作用的是真实骨骼与网格，查看器的纹理经过压缩。</p>
+<button id="dismiss">返回动作</button>
+</dialog>
+<script id="config" type="application/json">%DATA%</script>
+<script id="binary" type="application/octet-stream">%GEOM%</script>
+<script id="images" type="application/json">%MAPS%</script>
+<script id="fragment" type="text/plain">%FRAGMENT%</script>
+<script>%JS%</script>
+</body></html>

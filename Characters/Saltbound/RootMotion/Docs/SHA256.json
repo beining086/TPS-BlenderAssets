@@ -1,0 +1,15 @@
+{
+  "Animations/AS_Saltbound_RM_Backpedal.fbx": "f51f6f38b4d882a37454d69f87e2e248fcac205098e73753ecf99a05a989740c",
+  "Animations/AS_Saltbound_RM_Limp.fbx": "8c98697179d6a151b86e6ac1f1bb4339c5279e7c466177b868c0cca775ca8a91",
+  "Animations/AS_Saltbound_RM_Run.fbx": "9f234370b02bec0acb44d1957208d1ed8870eec3d032c300a9f977682bb1bbe8",
+  "Animations/AS_Saltbound_RM_StrafeL.fbx": "0150c04faa689935b486e252d40fa50775d955feaf9a19b6e7a069af7a043efc",
+  "Animations/AS_Saltbound_RM_StrafeR.fbx": "bd37dadd86ebd32b9f1cde1be3d9cf51df023f7e072bee75bac7bdb42e1bc1eb",
+  "Animations/AS_Saltbound_RM_TurnL.fbx": "a17d9b8902f9dce35fa1d766c1d5b4bc609a5bf4b6cee989ba12d701874db4a7",
+  "Animations/AS_Saltbound_RM_TurnR.fbx": "d04b425034ace3f85a46a476b674c0880c6d158392500e1248e8b7ff61828d3e",
+  "Animations/AS_Saltbound_RM_Walk.fbx": "d8898e9a955c99f5a919defd9743df807101c615596176217ed518f27dc95fe3",
+  "Docs/FootIK.csv": "ff874fac231d6121608d71a3c7f179b4e80b2c6189766c797f2aa14cf57e7820",
+  "Docs/FootIK_zh.md": "0deac156d17783cd2b93a04be84c643b754b6b2cd7565a58e6771fa9dd602ded",
+  "Docs/Readback.json": "4fd3dfdccbd50e423f7c0710e9aea9276a3c39a49ad8cd746567d56883f4486b",
+  "Docs/RootMotion.json": "17160e51d6040c0355a5692e8f0fd5683eb4434f80cfc813d99fcd5c1b3d2a39",
+  "README_zh.md": "f63bdef0ae38c1fde2579370cbffabe054ad99820e17269d63ca6d229ab74e14"
+}

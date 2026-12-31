@@ -1,0 +1,275 @@
+{
+  "reader": "4.7.2.stable.official.ed1daf0bf",
+  "animation_count": 16,
+  "max_key_span_error_sec": 2.2252400366795655e-07,
+  "max_duration_error_sec": 2.1653345783079203e-11,
+  "files": {
+    "SK_Saltbound_LOD1": {
+      "animations": {},
+      "bones": 40,
+      "height": 2.01971983909607,
+      "meshes": 1,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "SK_Saltbound_LOD2": {
+      "animations": {},
+      "bones": 40,
+      "height": 2.01992988586426,
+      "meshes": 1,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "SK_Saltbound": {
+      "animations": {},
+      "bones": 40,
+      "height": 2.01960015296936,
+      "meshes": 1,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_DeathFront": {
+      "animations": {
+        "Scene": [
+          41,
+          2.56666666666667,
+          0.0,
+          2.56666660308838
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_TurnR": {
+      "animations": {
+        "Scene": [
+          41,
+          1.2,
+          0.0,
+          1.20000004768372
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_StrafeR": {
+      "animations": {
+        "Scene": [
+          41,
+          2.43333333331168,
+          0.0,
+          2.43333339691162
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Slam": {
+      "animations": {
+        "Scene": [
+          41,
+          3.13333333333333,
+          0.0,
+          3.13333344459534
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Idle": {
+      "animations": {
+        "Scene": [
+          39,
+          5.46666666666667,
+          0.0,
+          5.46666669845581
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_StrafeL": {
+      "animations": {
+        "Scene": [
+          41,
+          2.4,
+          0.0,
+          2.40000009536743
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Walk": {
+      "animations": {
+        "Scene": [
+          41,
+          2.73333333333333,
+          0.0,
+          2.73333334922791
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Limp": {
+      "animations": {
+        "Scene": [
+          41,
+          3.6,
+          0.0,
+          3.59999990463257
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Run": {
+      "animations": {
+        "Scene": [
+          41,
+          1.36666666666667,
+          0.0,
+          1.36666667461395
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_TurnL": {
+      "animations": {
+        "Scene": [
+          41,
+          1.33333333333333,
+          0.0,
+          1.33333337306976
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Backpedal": {
+      "animations": {
+        "Scene": [
+          41,
+          2.6,
+          0.0,
+          2.59999990463257
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Bite": {
+      "animations": {
+        "Scene": [
+          41,
+          2.56666666666667,
+          0.0,
+          2.56666660308838
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Swipe": {
+      "animations": {
+        "Scene": [
+          41,
+          2.43333333331168,
+          0.0,
+          2.43333339691162
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Search": {
+      "animations": {
+        "Scene": [
+          40,
+          4.26666666666667,
+          0.0,
+          4.26666688919067
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Alert": {
+      "animations": {
+        "Scene": [
+          41,
+          2.73333333333333,
+          0.0,
+          2.73333334922791
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    },
+    "AS_Saltbound_Haul": {
+      "animations": {
+        "Scene": [
+          40,
+          3.93333333333333,
+          0.0,
+          3.93333339691162
+        ]
+      },
+      "bones": 40,
+      "meshes": 0,
+      "pelvis_y": 1.02999997138977,
+      "rigs": 1,
+      "root": "root"
+    }
+  }
+}

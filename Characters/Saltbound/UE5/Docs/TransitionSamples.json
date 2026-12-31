@@ -1,0 +1,3857 @@
+{
+  "fps": 30,
+  "frame_origin": 1,
+  "foot_order": [
+    "r",
+    "l"
+  ],
+  "units": "cm, degrees, s",
+  "root_motion": false,
+  "source": "work/poses.npz and work/poses.json",
+  "sole_threshold_cm": 0.45,
+  "simulated": true,
+  "foot_lock": false,
+  "notes": "Actor speed follows alpha. Gait sample times use integrated distance / reference speed. Stationary clips stay at 1x. Keys prefixed test_ are diagnostics only. Support frames are zero-based blend offsets, not clip frame numbers.",
+  "transitions": {
+    "walk_limp": {
+      "source": "Walk",
+      "target": "Limp",
+      "source_start": 33.0,
+      "target_start": 91.0,
+      "source_end": 37.598,
+      "target_end": 99.633,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        49
+      ],
+      "distance_cm": 14.1,
+      "support_from": "L",
+      "support_to": "L",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [],
+        "L": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 4.74,
+        "knees": [
+          7.01,
+          3.48
+        ],
+        "boots": [
+          6.38,
+          0.34
+        ],
+        "wrists": [
+          10.48,
+          4.64
+        ],
+        "claw": 22.86
+      },
+      "contact_drift_cm": [
+        0.0,
+        0.85
+      ],
+      "support_gap_cm": 0.01,
+      "minimum_z_cm": -0.06,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 1.39,
+        "leg": 1.38
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 33.0,
+          "frame_B": 91.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 33.983,
+          "frame_B": 92.845,
+          "alpha": 0.074074,
+          "speed": 88.8148,
+          "distance": 3.0136,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 34.905,
+          "frame_B": 94.576,
+          "alpha": 0.259259,
+          "speed": 80.8519,
+          "distance": 5.8414,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 35.727,
+          "frame_B": 96.121,
+          "alpha": 0.5,
+          "speed": 70.5,
+          "distance": 8.3639,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 36.437,
+          "frame_B": 97.454,
+          "alpha": 0.740741,
+          "speed": 60.1481,
+          "distance": 10.5414,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 37.048,
+          "frame_B": 98.6,
+          "alpha": 0.925926,
+          "speed": 52.1852,
+          "distance": 12.4136,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 37.598,
+          "frame_B": 99.633,
+          "alpha": 1.0,
+          "speed": 49.0,
+          "distance": 14.1,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "limp_walk": {
+      "source": "Limp",
+      "target": "Walk",
+      "source_start": 11.0,
+      "target_start": 54.0,
+      "source_end": 18.194,
+      "target_end": 57.832,
+      "intervals": 5,
+      "seconds": 0.1667,
+      "speed": [
+        49,
+        92
+      ],
+      "distance_cm": 11.75,
+      "support_from": "R",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            5
+          ]
+        ],
+        "L": []
+      },
+      "gap_cm": {
+        "pelvis": 6.73,
+        "knees": [
+          3.65,
+          3.59
+        ],
+        "boots": [
+          0.33,
+          8.11
+        ],
+        "wrists": [
+          15.24,
+          7.99
+        ],
+        "claw": 20.06
+      },
+      "contact_drift_cm": [
+        0.41,
+        0.0
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.16,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 3.26,
+        "leg": 1.88
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 11.0,
+          "frame_B": 54.0,
+          "alpha": 0.0,
+          "speed": 49.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 12.046,
+          "frame_B": 54.557,
+          "alpha": 0.104,
+          "speed": 53.472,
+          "distance": 1.7079,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 13.246,
+          "frame_B": 55.196,
+          "alpha": 0.352,
+          "speed": 64.136,
+          "distance": 3.668,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 14.684,
+          "frame_B": 55.962,
+          "alpha": 0.648,
+          "speed": 76.864,
+          "distance": 6.018,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 16.362,
+          "frame_B": 56.856,
+          "alpha": 0.896,
+          "speed": 87.528,
+          "distance": 8.7579,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 18.194,
+          "frame_B": 57.832,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 11.75,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "walk_run": {
+      "source": "Walk",
+      "target": "Run",
+      "source_start": 63.0,
+      "target_start": 32.0,
+      "source_end": 75.261,
+      "target_end": 35.972,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        284
+      ],
+      "distance_cm": 37.6,
+      "support_from": "RL",
+      "support_to": "L",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            0
+          ]
+        ],
+        "L": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 6.19,
+        "knees": [
+          17.56,
+          7.66
+        ],
+        "boots": [
+          19.29,
+          3.1
+        ],
+        "wrists": [
+          17.86,
+          7.82
+        ],
+        "claw": 21.9
+      },
+      "contact_drift_cm": [
+        0.0,
+        3.53
+      ],
+      "support_gap_cm": 0.03,
+      "minimum_z_cm": -0.24,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 7.04,
+        "leg": 5.47
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 63.0,
+          "frame_B": 32.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 64.077,
+          "frame_B": 32.349,
+          "alpha": 0.074074,
+          "speed": 106.2222,
+          "distance": 3.3037,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 65.425,
+          "frame_B": 32.786,
+          "alpha": 0.259259,
+          "speed": 141.7778,
+          "distance": 7.437,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 67.217,
+          "frame_B": 33.366,
+          "alpha": 0.5,
+          "speed": 188.0,
+          "distance": 12.9333,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 69.512,
+          "frame_B": 34.11,
+          "alpha": 0.740741,
+          "speed": 234.2222,
+          "distance": 19.9704,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 72.251,
+          "frame_B": 34.997,
+          "alpha": 0.925926,
+          "speed": 269.7778,
+          "distance": 28.3704,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 75.261,
+          "frame_B": 35.972,
+          "alpha": 1.0,
+          "speed": 284.0,
+          "distance": 37.6,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "walk_run_early": {
+      "source": "Walk",
+      "target": "Run",
+      "source_start": 23.0,
+      "target_start": 12.0,
+      "source_end": 33.217,
+      "target_end": 15.31,
+      "intervals": 5,
+      "seconds": 0.1667,
+      "speed": [
+        92,
+        284
+      ],
+      "distance_cm": 31.33,
+      "support_from": "RL",
+      "support_to": "L",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            0
+          ]
+        ],
+        "L": [
+          [
+            0,
+            5
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 5.1,
+        "knees": [
+          21.22,
+          7.22
+        ],
+        "boots": [
+          20.29,
+          3.47
+        ],
+        "wrists": [
+          14.32,
+          19.38
+        ],
+        "claw": 17.17
+      },
+      "contact_drift_cm": [
+        0.0,
+        3.5
+      ],
+      "support_gap_cm": 0.03,
+      "minimum_z_cm": -0.27,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 6.8,
+        "leg": 6.7
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 23.0,
+          "frame_B": 12.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 24.109,
+          "frame_B": 12.359,
+          "alpha": 0.104,
+          "speed": 111.968,
+          "distance": 3.3995,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 25.584,
+          "frame_B": 12.837,
+          "alpha": 0.352,
+          "speed": 159.584,
+          "distance": 7.9253,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 27.628,
+          "frame_B": 13.499,
+          "alpha": 0.648,
+          "speed": 216.416,
+          "distance": 14.192,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 30.239,
+          "frame_B": 14.345,
+          "alpha": 0.896,
+          "speed": 264.032,
+          "distance": 22.1995,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 33.217,
+          "frame_B": 15.31,
+          "alpha": 1.0,
+          "speed": 284.0,
+          "distance": 31.3333,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "run_walk": {
+      "source": "Run",
+      "target": "Walk",
+      "source_start": 11.0,
+      "target_start": 19.0,
+      "source_end": 14.972,
+      "target_end": 31.261,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        284,
+        92
+      ],
+      "distance_cm": 37.6,
+      "support_from": "L",
+      "support_to": "RL",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [],
+        "L": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 5.16,
+        "knees": [
+          22.35,
+          6.65
+        ],
+        "boots": [
+          21.55,
+          3.15
+        ],
+        "wrists": [
+          15.29,
+          22.13
+        ],
+        "claw": 19.97
+      },
+      "contact_drift_cm": [
+        0.0,
+        3.18
+      ],
+      "support_gap_cm": 0.1,
+      "minimum_z_cm": -0.27,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 4.83,
+        "leg": 4.01
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 11.0,
+          "frame_B": 19.0,
+          "alpha": 0.0,
+          "speed": 284.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 11.975,
+          "frame_B": 22.01,
+          "alpha": 0.074074,
+          "speed": 269.7778,
+          "distance": 9.2296,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 12.862,
+          "frame_B": 24.749,
+          "alpha": 0.259259,
+          "speed": 234.2222,
+          "distance": 17.6296,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 13.606,
+          "frame_B": 27.043,
+          "alpha": 0.5,
+          "speed": 188.0,
+          "distance": 24.6667,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 14.186,
+          "frame_B": 28.836,
+          "alpha": 0.740741,
+          "speed": 141.7778,
+          "distance": 30.163,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 14.623,
+          "frame_B": 30.184,
+          "alpha": 0.925926,
+          "speed": 106.2222,
+          "distance": 34.2963,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 14.972,
+          "frame_B": 31.261,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 37.6,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "run_brake": {
+      "source": "Run",
+      "target": "Walk",
+      "source_start": 22.0,
+      "target_start": 42.0,
+      "source_end": 25.31,
+      "target_end": 52.217,
+      "intervals": 5,
+      "seconds": 0.1667,
+      "speed": [
+        284,
+        92
+      ],
+      "distance_cm": 31.33,
+      "support_from": "R",
+      "support_to": "L",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            5
+          ]
+        ],
+        "L": []
+      },
+      "gap_cm": {
+        "pelvis": 4.14,
+        "knees": [
+          5.89,
+          15.22
+        ],
+        "boots": [
+          4.48,
+          17.61
+        ],
+        "wrists": [
+          8.36,
+          5.68
+        ],
+        "claw": 11.94
+      },
+      "contact_drift_cm": [
+        4.82,
+        0.0
+      ],
+      "support_gap_cm": 0.05,
+      "minimum_z_cm": -0.13,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 8.15,
+        "leg": 4.71
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 22.0,
+          "frame_B": 42.0,
+          "alpha": 0.0,
+          "speed": 284.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 22.965,
+          "frame_B": 44.978,
+          "alpha": 0.104,
+          "speed": 264.032,
+          "distance": 9.1339,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 23.811,
+          "frame_B": 47.59,
+          "alpha": 0.352,
+          "speed": 216.416,
+          "distance": 17.1413,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 24.473,
+          "frame_B": 49.633,
+          "alpha": 0.648,
+          "speed": 159.584,
+          "distance": 23.408,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 24.951,
+          "frame_B": 51.109,
+          "alpha": 0.896,
+          "speed": 111.968,
+          "distance": 27.9339,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 25.31,
+          "frame_B": 52.217,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 31.3333,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "turnL_walk": {
+      "source": "TurnL",
+      "target": "Walk",
+      "source_start": 31.0,
+      "target_start": 28.0,
+      "source_end": 41.0,
+      "target_end": 33.0,
+      "intervals": 10,
+      "seconds": 0.3333,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 15.33,
+      "support_from": "L",
+      "support_to": "L",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [],
+        "L": [
+          [
+            0,
+            10
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 2.65,
+        "knees": [
+          22.72,
+          5.56
+        ],
+        "boots": [
+          36.66,
+          5.75
+        ],
+        "wrists": [
+          12.78,
+          12.41
+        ],
+        "claw": 20.52
+      },
+      "contact_drift_cm": [
+        0.0,
+        6.18
+      ],
+      "support_gap_cm": 0.0,
+      "minimum_z_cm": -0.21,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 1.46,
+        "leg": 1.84
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 31.0,
+          "frame_B": 28.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": -67.5
+        },
+        {
+          "k": 1,
+          "frame_A": 32.0,
+          "frame_B": 28.014,
+          "alpha": 0.028,
+          "speed": 2.576,
+          "distance": 0.0429,
+          "ue_yaw_deg": -69.75
+        },
+        {
+          "k": 2,
+          "frame_A": 33.0,
+          "frame_B": 28.08,
+          "alpha": 0.104,
+          "speed": 9.568,
+          "distance": 0.2453,
+          "ue_yaw_deg": -72.0
+        },
+        {
+          "k": 3,
+          "frame_A": 34.0,
+          "frame_B": 28.24,
+          "alpha": 0.216,
+          "speed": 19.872,
+          "distance": 0.736,
+          "ue_yaw_deg": -74.25
+        },
+        {
+          "k": 4,
+          "frame_A": 35.0,
+          "frame_B": 28.524,
+          "alpha": 0.352,
+          "speed": 32.384,
+          "distance": 1.6069,
+          "ue_yaw_deg": -76.5
+        },
+        {
+          "k": 5,
+          "frame_A": 36.0,
+          "frame_B": 28.95,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.9133,
+          "ue_yaw_deg": -78.75
+        },
+        {
+          "k": 6,
+          "frame_A": 37.0,
+          "frame_B": 29.524,
+          "alpha": 0.648,
+          "speed": 59.616,
+          "distance": 4.6736,
+          "ue_yaw_deg": -81.0
+        },
+        {
+          "k": 7,
+          "frame_A": 38.0,
+          "frame_B": 30.24,
+          "alpha": 0.784,
+          "speed": 72.128,
+          "distance": 6.8693,
+          "ue_yaw_deg": -83.25
+        },
+        {
+          "k": 8,
+          "frame_A": 39.0,
+          "frame_B": 31.08,
+          "alpha": 0.896,
+          "speed": 82.432,
+          "distance": 9.4453,
+          "ue_yaw_deg": -85.5
+        },
+        {
+          "k": 9,
+          "frame_A": 40.0,
+          "frame_B": 32.014,
+          "alpha": 0.972,
+          "speed": 89.424,
+          "distance": 12.3096,
+          "ue_yaw_deg": -87.75
+        },
+        {
+          "k": 10,
+          "frame_A": 41.0,
+          "frame_B": 33.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 15.3333,
+          "ue_yaw_deg": -90.0
+        }
+      ]
+    },
+    "turnR_walk": {
+      "source": "TurnR",
+      "target": "Walk",
+      "source_start": 29.0,
+      "target_start": 8.0,
+      "source_end": 37.0,
+      "target_end": 12.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 12.27,
+      "support_from": "R",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": []
+      },
+      "gap_cm": {
+        "pelvis": 5.63,
+        "knees": [
+          4.45,
+          19.79
+        ],
+        "boots": [
+          6.05,
+          33.87
+        ],
+        "wrists": [
+          7.34,
+          29.59
+        ],
+        "claw": 12.11
+      },
+      "contact_drift_cm": [
+        5.96,
+        0.0
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.11,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 2.79,
+        "leg": 3.25
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 29.0,
+          "frame_B": 8.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 70.0
+        },
+        {
+          "k": 1,
+          "frame_A": 30.0,
+          "frame_B": 8.021,
+          "alpha": 0.042969,
+          "speed": 3.9531,
+          "distance": 0.0659,
+          "ue_yaw_deg": 72.5
+        },
+        {
+          "k": 2,
+          "frame_A": 31.0,
+          "frame_B": 8.121,
+          "alpha": 0.15625,
+          "speed": 14.375,
+          "distance": 0.3714,
+          "ue_yaw_deg": 75.0
+        },
+        {
+          "k": 3,
+          "frame_A": 32.0,
+          "frame_B": 8.357,
+          "alpha": 0.316406,
+          "speed": 29.1094,
+          "distance": 1.0961,
+          "ue_yaw_deg": 77.5
+        },
+        {
+          "k": 4,
+          "frame_A": 33.0,
+          "frame_B": 8.766,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.3479,
+          "ue_yaw_deg": 80.0
+        },
+        {
+          "k": 5,
+          "frame_A": 34.0,
+          "frame_B": 9.357,
+          "alpha": 0.683594,
+          "speed": 62.8906,
+          "distance": 4.1628,
+          "ue_yaw_deg": 82.5
+        },
+        {
+          "k": 6,
+          "frame_A": 35.0,
+          "frame_B": 10.121,
+          "alpha": 0.84375,
+          "speed": 77.625,
+          "distance": 6.5047,
+          "ue_yaw_deg": 85.0
+        },
+        {
+          "k": 7,
+          "frame_A": 36.0,
+          "frame_B": 11.021,
+          "alpha": 0.957031,
+          "speed": 88.0469,
+          "distance": 9.2659,
+          "ue_yaw_deg": 87.5
+        },
+        {
+          "k": 8,
+          "frame_A": 37.0,
+          "frame_B": 12.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 90.0
+        }
+      ]
+    },
+    "idle_Swipe": {
+      "source": "Idle",
+      "target": "Swipe",
+      "source_start": 160.0,
+      "target_start": 1.0,
+      "source_end": 164.0,
+      "target_end": 5.0,
+      "intervals": 4,
+      "seconds": 0.1333,
+      "speed": [
+        0,
+        0
+      ],
+      "distance_cm": 0.0,
+      "support_from": "RL",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "RL",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            4
+          ]
+        ],
+        "L": [
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 1.22,
+        "knees": [
+          0.88,
+          1.33
+        ],
+        "boots": [
+          0.0,
+          0.0
+        ],
+        "wrists": [
+          1.86,
+          2.58
+        ],
+        "claw": 5.73
+      },
+      "contact_drift_cm": [
+        0.01,
+        0.01
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.01,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 2.08,
+        "leg": 1.01
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 160.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 161.0,
+          "frame_B": 2.0,
+          "alpha": 0.15625,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 162.0,
+          "frame_B": 3.0,
+          "alpha": 0.5,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 163.0,
+          "frame_B": 4.0,
+          "alpha": 0.84375,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 164.0,
+          "frame_B": 5.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "walk_Swipe": {
+      "source": "Walk",
+      "target": "Swipe",
+      "source_start": 52.0,
+      "target_start": 1.0,
+      "source_end": 55.0,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 9.2,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 8.85,
+        "knees": [
+          4.28,
+          8.72
+        ],
+        "boots": [
+          5.15,
+          9.03
+        ],
+        "wrists": [
+          19.32,
+          46.62
+        ],
+        "claw": 49.13
+      },
+      "contact_drift_cm": [
+        3.78,
+        0.46
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.22,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 6.69,
+        "leg": 3.46
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 52.963,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 85.1852,
+          "distance": 2.9531,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 53.796,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 68.1481,
+          "distance": 5.5086,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.417,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 7.4111,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 54.796,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 23.8519,
+          "distance": 8.5753,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 54.963,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 6.8148,
+          "distance": 9.0864,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.0,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 9.2,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "soft_walk_Swipe": {
+      "source": "Walk",
+      "target": "Swipe",
+      "source_start": 52.0,
+      "target_start": 1.0,
+      "source_end": 56.0,
+      "target_end": 9.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 12.27,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            7,
+            8
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 8.92,
+        "knees": [
+          3.18,
+          10.28
+        ],
+        "boots": [
+          4.31,
+          10.75
+        ],
+        "wrists": [
+          15.42,
+          42.05
+        ],
+        "claw": 44.2
+      },
+      "contact_drift_cm": [
+        4.65,
+        0.57
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.27,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 5.0,
+        "leg": 2.96
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 52.979,
+          "frame_B": 2.0,
+          "alpha": 0.042969,
+          "speed": 88.0469,
+          "distance": 3.0008,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 53.879,
+          "frame_B": 3.0,
+          "alpha": 0.15625,
+          "speed": 77.625,
+          "distance": 5.762,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.643,
+          "frame_B": 4.0,
+          "alpha": 0.316406,
+          "speed": 62.8906,
+          "distance": 8.1039,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 55.234,
+          "frame_B": 5.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 9.9188,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 55.643,
+          "frame_B": 6.0,
+          "alpha": 0.683594,
+          "speed": 29.1094,
+          "distance": 11.1706,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.879,
+          "frame_B": 7.0,
+          "alpha": 0.84375,
+          "speed": 14.375,
+          "distance": 11.8953,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 7,
+          "frame_A": 55.979,
+          "frame_B": 8.0,
+          "alpha": 0.957031,
+          "speed": 3.9531,
+          "distance": 12.2008,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 8,
+          "frame_A": 56.0,
+          "frame_B": 9.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "brake_Swipe": {
+      "source": "Walk",
+      "target": "Swipe",
+      "source_start": 52.21739,
+      "target_start": 1.0,
+      "source_end": 55.217,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 9.2,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 8.84,
+        "knees": [
+          3.9,
+          9.46
+        ],
+        "boots": [
+          4.76,
+          9.09
+        ],
+        "wrists": [
+          18.86,
+          46.14
+        ],
+        "claw": 48.87
+      },
+      "contact_drift_cm": [
+        3.7,
+        0.58
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.22,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 6.66,
+        "leg": 3.54
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.217,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 53.18,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 85.1852,
+          "distance": 2.9531,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 54.014,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 68.1481,
+          "distance": 5.5086,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.634,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 7.4111,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 55.014,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 23.8519,
+          "distance": 8.5753,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 55.18,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 6.8148,
+          "distance": 9.0864,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.217,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 9.2,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "Swipe_walk": {
+      "source": "Swipe",
+      "target": "Walk",
+      "source_start": 66.0,
+      "target_start": 13.0,
+      "source_end": 74.0,
+      "target_end": 17.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 12.27,
+      "support_from": "RL",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 6.29,
+        "knees": [
+          4.75,
+          9.24
+        ],
+        "boots": [
+          6.96,
+          10.27
+        ],
+        "wrists": [
+          24.14,
+          38.12
+        ],
+        "claw": 60.85
+      },
+      "contact_drift_cm": [
+        6.84,
+        0.02
+      ],
+      "support_gap_cm": 0.01,
+      "minimum_z_cm": -0.39,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 4.98,
+        "leg": 1.41
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 66.0,
+          "frame_B": 13.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 67.0,
+          "frame_B": 13.021,
+          "alpha": 0.042969,
+          "speed": 3.9531,
+          "distance": 0.0659,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 68.0,
+          "frame_B": 13.121,
+          "alpha": 0.15625,
+          "speed": 14.375,
+          "distance": 0.3714,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 69.0,
+          "frame_B": 13.357,
+          "alpha": 0.316406,
+          "speed": 29.1094,
+          "distance": 1.0961,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 70.0,
+          "frame_B": 13.766,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.3479,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 71.0,
+          "frame_B": 14.357,
+          "alpha": 0.683594,
+          "speed": 62.8906,
+          "distance": 4.1628,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 72.0,
+          "frame_B": 15.121,
+          "alpha": 0.84375,
+          "speed": 77.625,
+          "distance": 6.5047,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 7,
+          "frame_A": 73.0,
+          "frame_B": 16.021,
+          "alpha": 0.957031,
+          "speed": 88.0469,
+          "distance": 9.2659,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 8,
+          "frame_A": 74.0,
+          "frame_B": 17.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "idle_Slam": {
+      "source": "Idle",
+      "target": "Slam",
+      "source_start": 157.0,
+      "target_start": 1.0,
+      "source_end": 161.0,
+      "target_end": 5.0,
+      "intervals": 4,
+      "seconds": 0.1333,
+      "speed": [
+        0,
+        0
+      ],
+      "distance_cm": 0.0,
+      "support_from": "RL",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "RL",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            4
+          ]
+        ],
+        "L": [
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 0.98,
+        "knees": [
+          1.24,
+          0.71
+        ],
+        "boots": [
+          0.0,
+          0.0
+        ],
+        "wrists": [
+          2.91,
+          4.45
+        ],
+        "claw": 8.27
+      },
+      "contact_drift_cm": [
+        0.01,
+        0.01
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.01,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 2.82,
+        "leg": 1.21
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 157.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 158.0,
+          "frame_B": 2.0,
+          "alpha": 0.15625,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 159.0,
+          "frame_B": 3.0,
+          "alpha": 0.5,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 160.0,
+          "frame_B": 4.0,
+          "alpha": 0.84375,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 161.0,
+          "frame_B": 5.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "walk_Slam": {
+      "source": "Walk",
+      "target": "Slam",
+      "source_start": 52.0,
+      "target_start": 1.0,
+      "source_end": 55.0,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 9.2,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 9.64,
+        "knees": [
+          3.36,
+          9.31
+        ],
+        "boots": [
+          5.15,
+          9.03
+        ],
+        "wrists": [
+          20.64,
+          45.3
+        ],
+        "claw": 50.03
+      },
+      "contact_drift_cm": [
+        3.8,
+        0.46
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.23,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 5.8,
+        "leg": 3.54
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 52.963,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 85.1852,
+          "distance": 2.9531,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 53.796,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 68.1481,
+          "distance": 5.5086,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.417,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 7.4111,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 54.796,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 23.8519,
+          "distance": 8.5753,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 54.963,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 6.8148,
+          "distance": 9.0864,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.0,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 9.2,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "soft_walk_Slam": {
+      "source": "Walk",
+      "target": "Slam",
+      "source_start": 52.0,
+      "target_start": 1.0,
+      "source_end": 56.0,
+      "target_end": 9.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 12.27,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            7,
+            8
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 9.86,
+        "knees": [
+          2.72,
+          11.06
+        ],
+        "boots": [
+          4.31,
+          10.75
+        ],
+        "wrists": [
+          17.93,
+          40.12
+        ],
+        "claw": 44.57
+      },
+      "contact_drift_cm": [
+        4.79,
+        0.58
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.27,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 3.9,
+        "leg": 3.05
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 52.979,
+          "frame_B": 2.0,
+          "alpha": 0.042969,
+          "speed": 88.0469,
+          "distance": 3.0008,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 53.879,
+          "frame_B": 3.0,
+          "alpha": 0.15625,
+          "speed": 77.625,
+          "distance": 5.762,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.643,
+          "frame_B": 4.0,
+          "alpha": 0.316406,
+          "speed": 62.8906,
+          "distance": 8.1039,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 55.234,
+          "frame_B": 5.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 9.9188,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 55.643,
+          "frame_B": 6.0,
+          "alpha": 0.683594,
+          "speed": 29.1094,
+          "distance": 11.1706,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.879,
+          "frame_B": 7.0,
+          "alpha": 0.84375,
+          "speed": 14.375,
+          "distance": 11.8953,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 7,
+          "frame_A": 55.979,
+          "frame_B": 8.0,
+          "alpha": 0.957031,
+          "speed": 3.9531,
+          "distance": 12.2008,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 8,
+          "frame_A": 56.0,
+          "frame_B": 9.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "brake_Slam": {
+      "source": "Walk",
+      "target": "Slam",
+      "source_start": 52.21739,
+      "target_start": 1.0,
+      "source_end": 55.217,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 9.2,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 9.64,
+        "knees": [
+          2.98,
+          10.06
+        ],
+        "boots": [
+          4.76,
+          9.09
+        ],
+        "wrists": [
+          20.04,
+          44.7
+        ],
+        "claw": 49.68
+      },
+      "contact_drift_cm": [
+        3.74,
+        0.58
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.23,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 5.64,
+        "leg": 3.67
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.217,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 53.18,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 85.1852,
+          "distance": 2.9531,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 54.014,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 68.1481,
+          "distance": 5.5086,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.634,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 7.4111,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 55.014,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 23.8519,
+          "distance": 8.5753,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 55.18,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 6.8148,
+          "distance": 9.0864,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.217,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 9.2,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "Slam_walk": {
+      "source": "Slam",
+      "target": "Walk",
+      "source_start": 87.0,
+      "target_start": 13.0,
+      "source_end": 95.0,
+      "target_end": 17.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 12.27,
+      "support_from": "RL",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 6.43,
+        "knees": [
+          5.97,
+          8.76
+        ],
+        "boots": [
+          6.96,
+          10.27
+        ],
+        "wrists": [
+          29.81,
+          37.84
+        ],
+        "claw": 69.23
+      },
+      "contact_drift_cm": [
+        6.76,
+        0.05
+      ],
+      "support_gap_cm": 0.01,
+      "minimum_z_cm": -0.41,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 4.27,
+        "leg": 1.39
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 87.0,
+          "frame_B": 13.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 88.0,
+          "frame_B": 13.021,
+          "alpha": 0.042969,
+          "speed": 3.9531,
+          "distance": 0.0659,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 89.0,
+          "frame_B": 13.121,
+          "alpha": 0.15625,
+          "speed": 14.375,
+          "distance": 0.3714,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 90.0,
+          "frame_B": 13.357,
+          "alpha": 0.316406,
+          "speed": 29.1094,
+          "distance": 1.0961,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 91.0,
+          "frame_B": 13.766,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.3479,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 92.0,
+          "frame_B": 14.357,
+          "alpha": 0.683594,
+          "speed": 62.8906,
+          "distance": 4.1628,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 93.0,
+          "frame_B": 15.121,
+          "alpha": 0.84375,
+          "speed": 77.625,
+          "distance": 6.5047,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 7,
+          "frame_A": 94.0,
+          "frame_B": 16.021,
+          "alpha": 0.957031,
+          "speed": 88.0469,
+          "distance": 9.2659,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 8,
+          "frame_A": 95.0,
+          "frame_B": 17.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "idle_Bite": {
+      "source": "Idle",
+      "target": "Bite",
+      "source_start": 1.0,
+      "target_start": 1.0,
+      "source_end": 5.0,
+      "target_end": 5.0,
+      "intervals": 4,
+      "seconds": 0.1333,
+      "speed": [
+        0,
+        0
+      ],
+      "distance_cm": 0.0,
+      "support_from": "RL",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "RL",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            4
+          ]
+        ],
+        "L": [
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 0.61,
+        "knees": [
+          0.69,
+          0.16
+        ],
+        "boots": [
+          0.0,
+          0.0
+        ],
+        "wrists": [
+          2.53,
+          1.66
+        ],
+        "claw": 4.63
+      },
+      "contact_drift_cm": [
+        0.02,
+        0.01
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.0,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 1.77,
+        "leg": 0.42
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 1.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 2.0,
+          "frame_B": 2.0,
+          "alpha": 0.15625,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 3.0,
+          "frame_B": 3.0,
+          "alpha": 0.5,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 4.0,
+          "frame_B": 4.0,
+          "alpha": 0.84375,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 5.0,
+          "frame_B": 5.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "walk_Bite": {
+      "source": "Walk",
+      "target": "Bite",
+      "source_start": 52.0,
+      "target_start": 1.0,
+      "source_end": 55.0,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 9.2,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 9.23,
+        "knees": [
+          4.97,
+          10.67
+        ],
+        "boots": [
+          5.15,
+          9.03
+        ],
+        "wrists": [
+          16.1,
+          54.16
+        ],
+        "claw": 45.34
+      },
+      "contact_drift_cm": [
+        3.78,
+        0.48
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.2,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 6.72,
+        "leg": 3.77
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 52.963,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 85.1852,
+          "distance": 2.9531,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 53.796,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 68.1481,
+          "distance": 5.5086,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.417,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 7.4111,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 54.796,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 23.8519,
+          "distance": 8.5753,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 54.963,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 6.8148,
+          "distance": 9.0864,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.0,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 9.2,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "soft_walk_Bite": {
+      "source": "Walk",
+      "target": "Bite",
+      "source_start": 52.0,
+      "target_start": 1.0,
+      "source_end": 56.0,
+      "target_end": 9.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 12.27,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            7,
+            8
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 9.15,
+        "knees": [
+          3.53,
+          12.98
+        ],
+        "boots": [
+          4.31,
+          10.75
+        ],
+        "wrists": [
+          12.17,
+          54.79
+        ],
+        "claw": 39.07
+      },
+      "contact_drift_cm": [
+        4.68,
+        0.59
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.22,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 4.43,
+        "leg": 3.19
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 52.979,
+          "frame_B": 2.0,
+          "alpha": 0.042969,
+          "speed": 88.0469,
+          "distance": 3.0008,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 53.879,
+          "frame_B": 3.0,
+          "alpha": 0.15625,
+          "speed": 77.625,
+          "distance": 5.762,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.643,
+          "frame_B": 4.0,
+          "alpha": 0.316406,
+          "speed": 62.8906,
+          "distance": 8.1039,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 55.234,
+          "frame_B": 5.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 9.9188,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 55.643,
+          "frame_B": 6.0,
+          "alpha": 0.683594,
+          "speed": 29.1094,
+          "distance": 11.1706,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.879,
+          "frame_B": 7.0,
+          "alpha": 0.84375,
+          "speed": 14.375,
+          "distance": 11.8953,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 7,
+          "frame_A": 55.979,
+          "frame_B": 8.0,
+          "alpha": 0.957031,
+          "speed": 3.9531,
+          "distance": 12.2008,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 8,
+          "frame_A": 56.0,
+          "frame_B": 9.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "brake_Bite": {
+      "source": "Walk",
+      "target": "Bite",
+      "source_start": 52.21739,
+      "target_start": 1.0,
+      "source_end": 55.217,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        0
+      ],
+      "distance_cm": 9.2,
+      "support_from": "R",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            5,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 9.23,
+        "knees": [
+          4.6,
+          11.4
+        ],
+        "boots": [
+          4.76,
+          9.09
+        ],
+        "wrists": [
+          15.64,
+          53.65
+        ],
+        "claw": 45.02
+      },
+      "contact_drift_cm": [
+        3.72,
+        0.61
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.21,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 6.57,
+        "leg": 3.91
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 52.217,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 53.18,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 85.1852,
+          "distance": 2.9531,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 54.014,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 68.1481,
+          "distance": 5.5086,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 54.634,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 7.4111,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 55.014,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 23.8519,
+          "distance": 8.5753,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 55.18,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 6.8148,
+          "distance": 9.0864,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 55.217,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 9.2,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "Bite_walk": {
+      "source": "Bite",
+      "target": "Walk",
+      "source_start": 70.0,
+      "target_start": 13.0,
+      "source_end": 78.0,
+      "target_end": 17.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 12.27,
+      "support_from": "RL",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 7.96,
+        "knees": [
+          4.05,
+          8.91
+        ],
+        "boots": [
+          6.96,
+          10.27
+        ],
+        "wrists": [
+          22.2,
+          30.88
+        ],
+        "claw": 59.38
+      },
+      "contact_drift_cm": [
+        6.87,
+        0.07
+      ],
+      "support_gap_cm": 0.01,
+      "minimum_z_cm": -0.5,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 3.31,
+        "leg": 1.4
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 70.0,
+          "frame_B": 13.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 71.0,
+          "frame_B": 13.021,
+          "alpha": 0.042969,
+          "speed": 3.9531,
+          "distance": 0.0659,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 72.0,
+          "frame_B": 13.121,
+          "alpha": 0.15625,
+          "speed": 14.375,
+          "distance": 0.3714,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 73.0,
+          "frame_B": 13.357,
+          "alpha": 0.316406,
+          "speed": 29.1094,
+          "distance": 1.0961,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 74.0,
+          "frame_B": 13.766,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.3479,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 75.0,
+          "frame_B": 14.357,
+          "alpha": 0.683594,
+          "speed": 62.8906,
+          "distance": 4.1628,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 76.0,
+          "frame_B": 15.121,
+          "alpha": 0.84375,
+          "speed": 77.625,
+          "distance": 6.5047,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 7,
+          "frame_A": 77.0,
+          "frame_B": 16.021,
+          "alpha": 0.957031,
+          "speed": 88.0469,
+          "distance": 9.2659,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 8,
+          "frame_A": 78.0,
+          "frame_B": 17.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "test_run_stop_native": {
+      "source": "Run",
+      "target": "Swipe",
+      "source_start": 11,
+      "target_start": 1,
+      "source_end": 17,
+      "target_end": 7,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        284,
+        0
+      ],
+      "distance_cm": 28.4,
+      "support_from": "L",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [
+          [
+            5,
+            6
+          ]
+        ],
+        "L": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 3.59,
+        "knees": [
+          14.36,
+          7.68
+        ],
+        "boots": [
+          25.19,
+          13.38
+        ],
+        "wrists": [
+          47.18,
+          47.36
+        ],
+        "claw": 75.02
+      },
+      "contact_drift_cm": [
+        0.59,
+        14.72
+      ],
+      "support_gap_cm": 0.1,
+      "minimum_z_cm": -0.47,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 8.8,
+        "leg": 5.91
+      },
+      "clock": "native",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 11.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 284.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 12.0,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 262.963,
+          "distance": 9.116,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 13.0,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 210.3704,
+          "distance": 17.0049,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 14.0,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 142.0,
+          "distance": 22.8778,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 15.0,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 73.6296,
+          "distance": 26.4716,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 16.0,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 21.037,
+          "distance": 28.0494,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 17.0,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 28.4,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "test_run_stop_distance": {
+      "source": "Run",
+      "target": "Swipe",
+      "source_start": 11.0,
+      "target_start": 1.0,
+      "source_end": 14.0,
+      "target_end": 7.0,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        284,
+        0
+      ],
+      "distance_cm": 28.4,
+      "support_from": "L",
+      "support_to": "RL",
+      "end_support": "RL",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [
+          [
+            5,
+            6
+          ]
+        ],
+        "L": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 3.51,
+        "knees": [
+          9.87,
+          5.41
+        ],
+        "boots": [
+          26.38,
+          9.12
+        ],
+        "wrists": [
+          46.05,
+          44.26
+        ],
+        "claw": 67.57
+      },
+      "contact_drift_cm": [
+        1.63,
+        12.42
+      ],
+      "support_gap_cm": 0.1,
+      "minimum_z_cm": -0.23,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 9.25,
+        "leg": 4.69
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 11.0,
+          "frame_B": 1.0,
+          "alpha": 0.0,
+          "speed": 284.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 11.963,
+          "frame_B": 2.0,
+          "alpha": 0.074074,
+          "speed": 262.963,
+          "distance": 9.116,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 12.796,
+          "frame_B": 3.0,
+          "alpha": 0.259259,
+          "speed": 210.3704,
+          "distance": 17.0049,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 13.417,
+          "frame_B": 4.0,
+          "alpha": 0.5,
+          "speed": 142.0,
+          "distance": 22.8778,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 13.796,
+          "frame_B": 5.0,
+          "alpha": 0.740741,
+          "speed": 73.6296,
+          "distance": 26.4716,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 13.963,
+          "frame_B": 6.0,
+          "alpha": 0.925926,
+          "speed": 21.037,
+          "distance": 28.0494,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 14.0,
+          "frame_B": 7.0,
+          "alpha": 1.0,
+          "speed": 0.0,
+          "distance": 28.4,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "test_limp_run": {
+      "source": "Limp",
+      "target": "Run",
+      "source_start": 7.0,
+      "target_start": 25.0,
+      "source_end": 27.388,
+      "target_end": 28.518,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        49,
+        284
+      ],
+      "distance_cm": 33.3,
+      "support_from": "R",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": []
+      },
+      "gap_cm": {
+        "pelvis": 6.66,
+        "knees": [
+          6.87,
+          8.08
+        ],
+        "boots": [
+          4.92,
+          12.81
+        ],
+        "wrists": [
+          16.9,
+          22.03
+        ],
+        "claw": 22.49
+      },
+      "contact_drift_cm": [
+        6.06,
+        0.0
+      ],
+      "support_gap_cm": -0.0,
+      "minimum_z_cm": -0.32,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 6.46,
+        "leg": 5.98
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 7.0,
+          "frame_B": 25.0,
+          "alpha": 0.0,
+          "speed": 49.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 8.178,
+          "frame_B": 25.203,
+          "alpha": 0.074074,
+          "speed": 66.4074,
+          "distance": 1.9235,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 9.977,
+          "frame_B": 25.514,
+          "alpha": 0.259259,
+          "speed": 109.9259,
+          "distance": 4.8623,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 12.798,
+          "frame_B": 26.0,
+          "alpha": 0.5,
+          "speed": 166.5,
+          "distance": 9.4694,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 16.773,
+          "frame_B": 26.686,
+          "alpha": 0.740741,
+          "speed": 223.0741,
+          "distance": 15.9623,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 21.769,
+          "frame_B": 27.548,
+          "alpha": 0.925926,
+          "speed": 266.5926,
+          "distance": 24.1235,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 27.388,
+          "frame_B": 28.518,
+          "alpha": 1.0,
+          "speed": 284.0,
+          "distance": 33.3,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "test_run_limp": {
+      "source": "Run",
+      "target": "Limp",
+      "source_start": 23.0,
+      "target_start": 103.0,
+      "source_end": 26.518,
+      "target_end": 15.388,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        284,
+        49
+      ],
+      "distance_cm": 33.3,
+      "support_from": "R",
+      "support_to": "L",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": []
+      },
+      "gap_cm": {
+        "pelvis": 5.71,
+        "knees": [
+          6.31,
+          13.78
+        ],
+        "boots": [
+          4.15,
+          16.47
+        ],
+        "wrists": [
+          15.74,
+          18.14
+        ],
+        "claw": 19.81
+      },
+      "contact_drift_cm": [
+        5.07,
+        0.0
+      ],
+      "support_gap_cm": 0.01,
+      "minimum_z_cm": -0.21,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 7.84,
+        "leg": 6.16
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 23.0,
+          "frame_B": 103.0,
+          "alpha": 0.0,
+          "speed": 284.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 23.969,
+          "frame_B": 108.618,
+          "alpha": 0.074074,
+          "speed": 266.5926,
+          "distance": 9.1765,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 24.831,
+          "frame_B": 5.615,
+          "alpha": 0.259259,
+          "speed": 223.0741,
+          "distance": 17.3377,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 25.517,
+          "frame_B": 9.59,
+          "alpha": 0.5,
+          "speed": 166.5,
+          "distance": 23.8306,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 26.004,
+          "frame_B": 12.411,
+          "alpha": 0.740741,
+          "speed": 109.9259,
+          "distance": 28.4377,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 26.314,
+          "frame_B": 14.21,
+          "alpha": 0.925926,
+          "speed": 66.4074,
+          "distance": 31.3765,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 26.518,
+          "frame_B": 15.388,
+          "alpha": 1.0,
+          "speed": 49.0,
+          "distance": 33.3,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "test_walk_limp_native": {
+      "source": "Walk",
+      "target": "Limp",
+      "source_start": 33,
+      "target_start": 91,
+      "source_end": 39,
+      "target_end": 97,
+      "intervals": 6,
+      "seconds": 0.2,
+      "speed": [
+        92,
+        49
+      ],
+      "distance_cm": 14.1,
+      "support_from": "L",
+      "support_to": "L",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [],
+        "L": [
+          [
+            0,
+            6
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 4.96,
+        "knees": [
+          11.67,
+          3.79
+        ],
+        "boots": [
+          14.22,
+          4.28
+        ],
+        "wrists": [
+          15.24,
+          10.26
+        ],
+        "claw": 28.57
+      },
+      "contact_drift_cm": [
+        0.0,
+        4.27
+      ],
+      "support_gap_cm": 0.0,
+      "minimum_z_cm": -0.1,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 1.64,
+        "leg": 1.93
+      },
+      "clock": "native",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 33.0,
+          "frame_B": 91.0,
+          "alpha": 0.0,
+          "speed": 92.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 1,
+          "frame_A": 34.0,
+          "frame_B": 92.0,
+          "alpha": 0.074074,
+          "speed": 88.8148,
+          "distance": 3.0136,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 2,
+          "frame_A": 35.0,
+          "frame_B": 93.0,
+          "alpha": 0.259259,
+          "speed": 80.8519,
+          "distance": 5.8414,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 3,
+          "frame_A": 36.0,
+          "frame_B": 94.0,
+          "alpha": 0.5,
+          "speed": 70.5,
+          "distance": 8.3639,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 4,
+          "frame_A": 37.0,
+          "frame_B": 95.0,
+          "alpha": 0.740741,
+          "speed": 60.1481,
+          "distance": 10.5414,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 5,
+          "frame_A": 38.0,
+          "frame_B": 96.0,
+          "alpha": 0.925926,
+          "speed": 52.1852,
+          "distance": 12.4136,
+          "ue_yaw_deg": 0.0
+        },
+        {
+          "k": 6,
+          "frame_A": 39.0,
+          "frame_B": 97.0,
+          "alpha": 1.0,
+          "speed": 49.0,
+          "distance": 14.1,
+          "ue_yaw_deg": 0.0
+        }
+      ]
+    },
+    "test_held_turnR": {
+      "source": "TurnR",
+      "target": "Walk",
+      "source_start": 37.0,
+      "target_start": 8.0,
+      "source_end": 37.0,
+      "target_end": 12.0,
+      "intervals": 8,
+      "seconds": 0.2667,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 12.27,
+      "support_from": "RL",
+      "support_to": "R",
+      "end_support": "R",
+      "common_mid": "R",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            8
+          ]
+        ],
+        "L": [
+          [
+            0,
+            4
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 8.79,
+        "knees": [
+          11.08,
+          14.15
+        ],
+        "boots": [
+          9.93,
+          34.05
+        ],
+        "wrists": [
+          11.98,
+          25.45
+        ],
+        "claw": 20.19
+      },
+      "contact_drift_cm": [
+        15.08,
+        12.87
+      ],
+      "support_gap_cm": 0.03,
+      "minimum_z_cm": -0.71,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 5.13,
+        "leg": 2.64
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 37.0,
+          "frame_B": 8.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": 90.0
+        },
+        {
+          "k": 1,
+          "frame_A": 37.0,
+          "frame_B": 8.021,
+          "alpha": 0.042969,
+          "speed": 3.9531,
+          "distance": 0.0659,
+          "ue_yaw_deg": 92.5
+        },
+        {
+          "k": 2,
+          "frame_A": 37.0,
+          "frame_B": 8.121,
+          "alpha": 0.15625,
+          "speed": 14.375,
+          "distance": 0.3714,
+          "ue_yaw_deg": 95.0
+        },
+        {
+          "k": 3,
+          "frame_A": 37.0,
+          "frame_B": 8.357,
+          "alpha": 0.316406,
+          "speed": 29.1094,
+          "distance": 1.0961,
+          "ue_yaw_deg": 97.5
+        },
+        {
+          "k": 4,
+          "frame_A": 37.0,
+          "frame_B": 8.766,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.3479,
+          "ue_yaw_deg": 100.0
+        },
+        {
+          "k": 5,
+          "frame_A": 37.0,
+          "frame_B": 9.357,
+          "alpha": 0.683594,
+          "speed": 62.8906,
+          "distance": 4.1628,
+          "ue_yaw_deg": 102.5
+        },
+        {
+          "k": 6,
+          "frame_A": 37.0,
+          "frame_B": 10.121,
+          "alpha": 0.84375,
+          "speed": 77.625,
+          "distance": 6.5047,
+          "ue_yaw_deg": 105.0
+        },
+        {
+          "k": 7,
+          "frame_A": 37.0,
+          "frame_B": 11.021,
+          "alpha": 0.957031,
+          "speed": 88.0469,
+          "distance": 9.2659,
+          "ue_yaw_deg": 107.5
+        },
+        {
+          "k": 8,
+          "frame_A": 37.0,
+          "frame_B": 12.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 12.2667,
+          "ue_yaw_deg": 110.0
+        }
+      ]
+    },
+    "test_held_turnL": {
+      "source": "TurnL",
+      "target": "Walk",
+      "source_start": 41.0,
+      "target_start": 28.0,
+      "source_end": 41.0,
+      "target_end": 33.0,
+      "intervals": 10,
+      "seconds": 0.3333,
+      "speed": [
+        0,
+        92
+      ],
+      "distance_cm": 15.33,
+      "support_from": "RL",
+      "support_to": "L",
+      "end_support": "L",
+      "common_mid": "L",
+      "support_frames": {
+        "R": [
+          [
+            0,
+            6
+          ]
+        ],
+        "L": [
+          [
+            0,
+            10
+          ]
+        ]
+      },
+      "gap_cm": {
+        "pelvis": 6.6,
+        "knees": [
+          20.63,
+          13.23
+        ],
+        "boots": [
+          36.23,
+          9.66
+        ],
+        "wrists": [
+          25.37,
+          34.62
+        ],
+        "claw": 43.92
+      },
+      "contact_drift_cm": [
+        17.11,
+        14.37
+      ],
+      "support_gap_cm": 0.03,
+      "minimum_z_cm": -0.52,
+      "peak_delta_cm_per_frame2": {
+        "wrist": 5.7,
+        "leg": 2.03
+      },
+      "clock": "distance",
+      "samples": [
+        {
+          "k": 0,
+          "frame_A": 41.0,
+          "frame_B": 28.0,
+          "alpha": 0.0,
+          "speed": 0.0,
+          "distance": 0.0,
+          "ue_yaw_deg": -90.0
+        },
+        {
+          "k": 1,
+          "frame_A": 41.0,
+          "frame_B": 28.014,
+          "alpha": 0.028,
+          "speed": 2.576,
+          "distance": 0.0429,
+          "ue_yaw_deg": -92.25
+        },
+        {
+          "k": 2,
+          "frame_A": 41.0,
+          "frame_B": 28.08,
+          "alpha": 0.104,
+          "speed": 9.568,
+          "distance": 0.2453,
+          "ue_yaw_deg": -94.5
+        },
+        {
+          "k": 3,
+          "frame_A": 41.0,
+          "frame_B": 28.24,
+          "alpha": 0.216,
+          "speed": 19.872,
+          "distance": 0.736,
+          "ue_yaw_deg": -96.75
+        },
+        {
+          "k": 4,
+          "frame_A": 41.0,
+          "frame_B": 28.524,
+          "alpha": 0.352,
+          "speed": 32.384,
+          "distance": 1.6069,
+          "ue_yaw_deg": -99.0
+        },
+        {
+          "k": 5,
+          "frame_A": 41.0,
+          "frame_B": 28.95,
+          "alpha": 0.5,
+          "speed": 46.0,
+          "distance": 2.9133,
+          "ue_yaw_deg": -101.25
+        },
+        {
+          "k": 6,
+          "frame_A": 41.0,
+          "frame_B": 29.524,
+          "alpha": 0.648,
+          "speed": 59.616,
+          "distance": 4.6736,
+          "ue_yaw_deg": -103.5
+        },
+        {
+          "k": 7,
+          "frame_A": 41.0,
+          "frame_B": 30.24,
+          "alpha": 0.784,
+          "speed": 72.128,
+          "distance": 6.8693,
+          "ue_yaw_deg": -105.75
+        },
+        {
+          "k": 8,
+          "frame_A": 41.0,
+          "frame_B": 31.08,
+          "alpha": 0.896,
+          "speed": 82.432,
+          "distance": 9.4453,
+          "ue_yaw_deg": -108.0
+        },
+        {
+          "k": 9,
+          "frame_A": 41.0,
+          "frame_B": 32.014,
+          "alpha": 0.972,
+          "speed": 89.424,
+          "distance": 12.3096,
+          "ue_yaw_deg": -110.25
+        },
+        {
+          "k": 10,
+          "frame_A": 41.0,
+          "frame_B": 33.0,
+          "alpha": 1.0,
+          "speed": 92.0,
+          "distance": 15.3333,
+          "ue_yaw_deg": -112.5
+        }
+      ]
+    }
+  }
+}

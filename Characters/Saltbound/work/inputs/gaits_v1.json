@@ -1,0 +1,59 @@
+{
+  "Walk": {
+    "label": "前行",
+    "frames": 43,
+    "loop": true,
+    "speed_cm_s": 86,
+    "yaw_deg": 0,
+    "hits": [],
+    "steps": [
+      [
+        1,
+        "r"
+      ],
+      [
+        22,
+        "l"
+      ]
+    ],
+    "notes": "角色移动组件按表中速度驱动。"
+  },
+  "Limp": {
+    "label": "拖步",
+    "frames": 55,
+    "loop": true,
+    "speed_cm_s": 53,
+    "yaw_deg": 0,
+    "hits": [],
+    "steps": [
+      [
+        1,
+        "r"
+      ],
+      [
+        24,
+        "l"
+      ]
+    ],
+    "notes": "角色移动组件按表中速度驱动。"
+  },
+  "Run": {
+    "label": "冲刺",
+    "frames": 21,
+    "loop": true,
+    "speed_cm_s": 306,
+    "yaw_deg": 0,
+    "hits": [],
+    "steps": [
+      [
+        1,
+        "r"
+      ],
+      [
+        11,
+        "l"
+      ]
+    ],
+    "notes": "角色移动组件按表中速度驱动。"
+  }
+}

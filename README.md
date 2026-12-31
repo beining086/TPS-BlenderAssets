@@ -1,12 +1,18 @@
 # TPS 场景素材库
 
-面向 Blender 5.3 的独立场景素材库，包含 262 个静态模型、42 套平铺材质和 309 张贴图，约 960 MB。可以单独使用，不需要安装 Unreal Engine 或 Git LFS。
+面向 Blender 5.3 的场景素材库，静态部分包含 262 个模型、42 套平铺材质和 309 张贴图，约 960 MB。可以单独使用，不需要安装 Unreal Engine 或 Git LFS。
+
+## 骨骼角色 · 盐壳 V2
+
+[角色目录与动作清单](Characters/Saltbound/README.md) · [Blender 工程](Characters/Saltbound/Saltbound_V2.blend) · [UE5 导入指南](Characters/Saltbound/UE5/README_zh.md) · [离线动作查看器](Characters/Saltbound/Saltbound_V2_Viewer.html)
+
+角色文件独立放在 `Characters/Saltbound`，约 269 MiB。从当前分支的 **Code → Download ZIP** 下载并解压，在本地打开查看器，即可逐帧检查 16 条主动作、4 段起停和连续表演。导入 UE5 时使用角色目录里的骨骼网格和动画流程。下方的检索页、布局回传与静态 FBX 工具仅用于场景素材。
+
+## 静态素材库首次使用
 
 ![中文检索页](Preview.png)
 
-## 第一次使用
-
-[直接下载 ZIP](https://github.com/beining086/TPS-BlenderAssets/archive/refs/heads/main.zip) 后完整解压，或在独立目录运行下面的命令。
+[下载静态库主分支 ZIP](https://github.com/beining086/TPS-BlenderAssets/archive/refs/heads/main.zip) 后完整解压，或在独立目录运行下面的命令。
 
 ```sh
 git clone --depth 1 https://github.com/beining086/TPS-BlenderAssets.git
@@ -61,9 +67,9 @@ runpy.run_path(r"D:/Art/TPS-BlenderAssets/Tools/UnrealLayout.py")["place"](r"D:/
 - Base Color 用 sRGB，法线、ORM、单通道粗糙度、金属度和高度图用 Non-Color。ORM 红通道为 AO、绿为粗糙度、蓝为金属度。AO 和高度可按需要单独接入，未默认叠加到颜色或位移。
 - 平铺材质使用 DirectX 法线，Blender 节点已翻转绿色通道，UE 直接使用原文件。源道具的 `nor_gl` 法线使用 OpenGL，直接导入 UE 时开启 Flip Green Channel。不要重复翻转。
 - UE 导出的物件保留几何、UV、材质槽和顶点色，Blender 材质仅近似显示。程序磨损、世界坐标混合、透明效果和灯光以 UE 为准。FBX 工具不内嵌贴图。可从清单按原路径找回 UE 材质。
-- [sources.json](sources.json) 记录每张贴图的来源、许可、尺寸及 SHA-256。扫描道具与纹理来自 [Poly Haven](https://polyhaven.com/license) 或 [ambientCG](https://docs.ambientcg.com/license/)，适用 CC0。CC0 仅适用于相应的扫描源素材和贴图。其他原创模型、脚本及文件未附开放许可，公开可见不代表授予额外使用或再分发权利。未包含植被、角色、动画、整张地图或未核实再分发权限的第三方资源包。
+- [sources.json](sources.json) 记录每张贴图的来源、许可、尺寸及 SHA-256。扫描道具与纹理来自 [Poly Haven](https://polyhaven.com/license) 或 [ambientCG](https://docs.ambientcg.com/license/)，适用 CC0。CC0 仅适用于相应的扫描源素材和贴图。其他原创模型、脚本及文件未附开放许可，公开可见不代表授予额外使用或再分发权利。未包含植被、整张地图或未核实再分发权限的第三方资源包。
 
-## 验证范围
+## 静态素材库验证范围
 
 基于 Blender 5.3 和 UE 5.9。已重新打开八个库文件，核对预览和全部贴图引用。221 个带 UE 路径的模型已比对源网格尺寸和三角面数，并通过 UE 布局解析测试。FBX 工具用 1 × 2 × 3 米的测试块在 Blender 中完成导出和回读。没有在正式关卡中落地测试场景。
 
