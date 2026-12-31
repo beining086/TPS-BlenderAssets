@@ -1,0 +1,3618 @@
+[
+  {
+    "file": "Textures/Surfaces/Wood/T_Caldera_Wood_D.jpg",
+    "source": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "0bd2b3195db9b54d55aa0f842801220ec5e1d389f5fc1e670b378bdaca3f8e7b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Wood/T_Caldera_Wood_N.png",
+    "source": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "e0bcd917d992b59995ed6534bc909654d7d63ba91d6752f743fa72be1e0c80ef",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Wood/T_Caldera_Wood_ORM.jpg",
+    "source": "https://polyhaven.com/a/rough_wood",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "bd7597ff0d2d6682e6990a0204b67260c001cdffe01acf95e8f8b43881edb4af",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Board/T_Caldera_Board_D.jpg",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "license": "CC0-1.0",
+    "author": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "sha256": "e763f1257acdfdbb31764c9ec9d480fd4efa5cc008f8b63d73a916d53d938942",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Board/T_Caldera_Board_N.jpg",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "license": "CC0-1.0",
+    "author": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "sha256": "c9411c57f375f83952cd01b102d8b5cfccbd179a998eae061b48cae2149d323b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Board/T_Caldera_Board_ORM.jpg",
+    "source": "https://polyhaven.com/a/weathered_planks",
+    "license": "CC0-1.0",
+    "author": [
+      "Dario Barresi",
+      "Dimitrios Savva"
+    ],
+    "sha256": "379c785034a890844ac6a88497680a6d8a972d1fe489a8031fab432e007361c4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Stone/T_Caldera_Stone_D.jpg",
+    "source": "https://polyhaven.com/a/stone_brick_wall_001",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "sha256": "2374d49b7de8046226f67ff97eecc4f558ebe3372ec5b854f0211816af87c050",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Stone/T_Caldera_Stone_N.jpg",
+    "source": "https://polyhaven.com/a/stone_brick_wall_001",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "sha256": "edbe6d87a6a58f402e1e0b23a2af02b244bad4ef6e82da98299bbd1aa7efb28b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Stone/T_Caldera_Stone_ORM.jpg",
+    "source": "https://polyhaven.com/a/stone_brick_wall_001",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "sha256": "11b3825ef854bbdd9ac3a3be686167c3a491ad903918132ef82933b61bfb9e81",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Plaster/T_Caldera_Plaster_D.jpg",
+    "source": "https://polyhaven.com/a/rough_plaster_brick_04",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "ac66672681bc5db8ae8c41da79145d2458c84a21eeea11814efa9a29ae55eee7",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Plaster/T_Caldera_Plaster_N.png",
+    "source": "https://polyhaven.com/a/rough_plaster_brick_04",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "2de2170e2f5b36ca224a9c103ccc9433961bd8dadef204d1d13d1919630ab724",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Plaster/T_Caldera_Plaster_ORM.jpg",
+    "source": "https://polyhaven.com/a/rough_plaster_brick_04",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "feafe2e65c2c38fa13561fb0358a4656cdb4db6a666b0233aaa742d54613c23f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Brick/T_Caldera_Brick_D.jpg",
+    "source": "https://polyhaven.com/a/worn_brick_wall",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "ccd7b31c4860c4f86f6c0b7bb9773932624581a77b5c65805534f61de9602a86",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Brick/T_Caldera_Brick_N.jpg",
+    "source": "https://polyhaven.com/a/worn_brick_wall",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "6cc474434355dafd3084274c127cadd7f6ba6dbde0f121de51b0017cd49b1257",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Brick/T_Caldera_Brick_ORM.jpg",
+    "source": "https://polyhaven.com/a/worn_brick_wall",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "68b4ca264ba64381e2d297e9591ab14278bab29f75eb2c294ea70142296c1b09",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Concrete/T_Caldera_Concrete_D.jpg",
+    "source": "https://polyhaven.com/a/concrete_wall_007",
+    "license": "CC0-1.0",
+    "author": [
+      "Dario Barresi",
+      "Rico Cilliers",
+      "Charlotte Baglioni"
+    ],
+    "sha256": "6399f39d4937d07b41a10f592eef5b4c955810545b889c0ba808fae77e394de4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Concrete/T_Caldera_Concrete_N.jpg",
+    "source": "https://polyhaven.com/a/concrete_wall_007",
+    "license": "CC0-1.0",
+    "author": [
+      "Dario Barresi",
+      "Rico Cilliers",
+      "Charlotte Baglioni"
+    ],
+    "sha256": "8d984b2cdab3db360158e1cc05a733d270932b77d8d9f73d12a328e415714a0d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Concrete/T_Caldera_Concrete_ORM.jpg",
+    "source": "https://polyhaven.com/a/concrete_wall_007",
+    "license": "CC0-1.0",
+    "author": [
+      "Dario Barresi",
+      "Rico Cilliers",
+      "Charlotte Baglioni"
+    ],
+    "sha256": "e821fb48a8a1f31fbee196ef8c7a6a67957fd71f77422391d59b7ae436660341",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Steel/T_Caldera_Steel_D.jpg",
+    "source": "https://polyhaven.com/a/rusty_metal_04",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "dc17baa7c113af0a8db59a7166dbebd1d8bc842e69b1f07b89d9e90531ebbd22",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Steel/T_Caldera_Steel_N.png",
+    "source": "https://polyhaven.com/a/rusty_metal_04",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "febd64de5764bae3d76c53e4bf94cafaea8fd4a085b48f7cd37ed0df180ff8aa",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Steel/T_Caldera_Steel_ORM.jpg",
+    "source": "https://polyhaven.com/a/rusty_metal_04",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "ac62465ccd41994d31fc5b6f0c1651a1e9cdd2d80ec32e3bb0cc3b4fe22f3caa",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Rust/T_Caldera_Rust_D.jpg",
+    "source": "https://polyhaven.com/a/rust_coarse_01",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "sha256": "5b8801674fa53ff1b6f7853300f50aa7a1b31e69278554803bd957fe9fa7e392",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Rust/T_Caldera_Rust_N.png",
+    "source": "https://polyhaven.com/a/rust_coarse_01",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "sha256": "9f8e305588fe98ea3f9d4ad48d751db8abaf4136eb0854519a53d1df730d082c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Rust/T_Caldera_Rust_ORM.jpg",
+    "source": "https://polyhaven.com/a/rust_coarse_01",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva",
+      "Rico Cilliers"
+    ],
+    "sha256": "22f10597662e8d5268f79960d23c4a03790a2083f9f05d0680c3535152b26843",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Iron/T_Caldera_Iron_D.jpg",
+    "source": "https://polyhaven.com/a/rusty_metal_sheet",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "1bba003f3da47728b7108fb54a8f51fec17b3d62d89eefb2bf711688e2e929b6",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Iron/T_Caldera_Iron_N.png",
+    "source": "https://polyhaven.com/a/rusty_metal_sheet",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "9fa5bdf3424dc030f25e808a148d0f31135c6b1ec8c2831c7cf081943b7a186e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Iron/T_Caldera_Iron_ORM.jpg",
+    "source": "https://polyhaven.com/a/rusty_metal_sheet",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "74b60652855d424870baf353cc1535ad85602b6889ea1f0e064b00886b333ce9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Tile/T_Caldera_Tile_D.jpg",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "570e1878985993bf81433d785b4fa2d4ab9f6d32447706193089b11ff0851731",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Tile/T_Caldera_Tile_N.jpg",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "292320e0518ead151aa73bd543e9f94eca1b922698787d0b8be81deec215bf20",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Tile/T_Caldera_Tile_ORM.jpg",
+    "source": "https://polyhaven.com/a/clay_roof_tiles_02",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "8e7cb954ebff60591bb19fb950f6e85727793caca16077bc2b42222e050efbb7",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Fabric/T_Caldera_Fabric_D.jpg",
+    "source": "https://polyhaven.com/a/hessian_380",
+    "license": "CC0-1.0",
+    "author": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "sha256": "14a21d84cdd20cb3c64457b070d1ce220496e25652de063709ceed2ab453ee09",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Fabric/T_Caldera_Fabric_N.jpg",
+    "source": "https://polyhaven.com/a/hessian_380",
+    "license": "CC0-1.0",
+    "author": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "sha256": "049978ddf7bddc4b6f57ad030d9dfd56ad5f9a0013244f6d9cca5240ec34ab70",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Fabric/T_Caldera_Fabric_ORM.jpg",
+    "source": "https://polyhaven.com/a/hessian_380",
+    "license": "CC0-1.0",
+    "author": [
+      "colormass",
+      "Rico Cilliers"
+    ],
+    "sha256": "f37593fcc2e247b360aa8f6244618ca95c87d6b8caf3a6de5a97a5b1fa742b19",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Asphalt/T_Caldera_Asphalt_D.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "28f5ba8690553f192c0e5e1a5ff40f34765b4b93f4cc7059b1a3e9c795b6c28c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Asphalt/T_Caldera_Asphalt_N.png",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "5005be1e5825b4a28b701e60a1a9f73569447deecf59574b1cfa7b1394d4293b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Asphalt/T_Caldera_Asphalt_ORM.jpg",
+    "source": "https://polyhaven.com/a/asphalt_02",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "ed70e88640e4ed51cf1c3e57cb20db26983599b20b867c2526439e3a2c849fea",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Worn/T_Caldera_Worn_D.jpg",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "8313d3f8d25515d6ef0be59d461cdeb0feb484694eae385711ecf688c0afa4de",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Worn/T_Caldera_Worn_N.jpg",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "dcbd83e1ad67ce9b95b0e0d3ca0e900ec5564edd4b80cc63d957616f28cf7d3e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Worn/T_Caldera_Worn_ORM.jpg",
+    "source": "https://polyhaven.com/a/worn_asphalt",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "82e4e37bf67f0f5cbd3bd534ac617eef17e536b612beea7948cae53067c1cd66",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Slate/T_Caldera_Slate_D.jpg",
+    "source": "https://polyhaven.com/a/dark_rock",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "0f01bfec36ec4546e23576a10c52ef073f9eb815826c5fce2a1cdb08cd8188b8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Slate/T_Caldera_Slate_N.png",
+    "source": "https://polyhaven.com/a/dark_rock",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "f14c3929b73f8875aec4744058e3874bdb9b8ba1421d4a7cee2ca66006342240",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Slate/T_Caldera_Slate_ORM.jpg",
+    "source": "https://polyhaven.com/a/dark_rock",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "d3a26098ea5329f78a42e223e57c10f00af2a72854982197cc37cc151aa2fd5f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Tar/T_Caldera_Tar_D.jpg",
+    "source": "https://polyhaven.com/a/bitumen",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "709bf2bd8753197f90c0ea1fc3a735c1e06ffd7cb4aabdb9bd9401f9df607e31",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Tar/T_Caldera_Tar_N.jpg",
+    "source": "https://polyhaven.com/a/bitumen",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "96fe2292374b3ea0a50fc0b6806d1ade6c7bdeee8b848a0c9f77959493993929",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Tar/T_Caldera_Tar_ORM.jpg",
+    "source": "https://polyhaven.com/a/bitumen",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "e231ad709b90ff3df25ab46ec4c6d1e6ddfcccaf62f2d6c19d868ba6755f5390",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Copper/T_Caldera_Copper_D.jpg",
+    "source": "https://ambientcg.com/a/Metal058C",
+    "license": "CC0-1.0",
+    "author": [
+      "ambientCG"
+    ],
+    "sha256": "be0e8af48979ca04207f1503c6e9292851157229deadb2ad6dfc0df9cbd2a30e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Copper/T_Caldera_Copper_N.jpg",
+    "source": "https://ambientcg.com/a/Metal058C",
+    "license": "CC0-1.0",
+    "author": [
+      "ambientCG"
+    ],
+    "sha256": "fa28c44ad18f6698289b421b09d86eaa5ecb3ba47d738fda7901b09a671ec71c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Copper/T_Caldera_Copper_R.jpg",
+    "source": "https://ambientcg.com/a/Metal058C",
+    "license": "CC0-1.0",
+    "author": [
+      "ambientCG"
+    ],
+    "sha256": "651592a12ce69ad4e6842d8f0871de11edc43573f4ccfaa23652c053e86bd01d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Copper/T_Caldera_Copper_M.jpg",
+    "source": "https://ambientcg.com/a/Metal058C",
+    "license": "CC0-1.0",
+    "author": [
+      "ambientCG"
+    ],
+    "sha256": "5690b1d9f7764c256ef5bb9f9986037438554649b95146d6141d359c08a3de8f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Cinder/T_Caldera_Cinder_D.jpg",
+    "source": "https://polyhaven.com/a/concrete_floor_03",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel",
+      "Matterfield"
+    ],
+    "sha256": "43b304e9dc3a0426b9501c2d6f4971c186e3a98ffe6b40ac91fe418074f8f73e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Cinder/T_Caldera_Cinder_N.jpg",
+    "source": "https://polyhaven.com/a/concrete_floor_03",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel",
+      "Matterfield"
+    ],
+    "sha256": "1e50cc3167547ae449f0edd935982aeaa8742e1f69e4ef937f8e198e16577fe2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Cinder/T_Caldera_Cinder_ORM.jpg",
+    "source": "https://polyhaven.com/a/concrete_floor_03",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel",
+      "Matterfield"
+    ],
+    "sha256": "f59114c6c47b6dba558f54b15828b1a1a47507ba4bf577b8fb21031fa422b9a4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Spatter/T_Caldera_Spatter_D.jpg",
+    "source": "https://polyhaven.com/a/dirty_concrete",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "774ed7fec21f4fe14d625b3d21d3fd882a766a7f63e16217f32f8513b93f78bc",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Spatter/T_Caldera_Spatter_N.jpg",
+    "source": "https://polyhaven.com/a/dirty_concrete",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "0f3286627eeefa397fb8af57f69cf36211b2f3b10a877f07b09e0951e6f98c85",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Spatter/T_Caldera_Spatter_ORM.jpg",
+    "source": "https://polyhaven.com/a/dirty_concrete",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "219916e7646c423485a24ed60fcc5ce8357fdc5d2a994f3f29f6bf28b67ab609",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/WearFloor/T_Caldera_WearFloor_D.jpg",
+    "source": "https://polyhaven.com/a/worn_concrete_floor",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva"
+    ],
+    "sha256": "2229081e063bb440026e647d461a8e4de059f88ef75e9dd4ee9f33aca2fcd5df",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/WearFloor/T_Caldera_WearFloor_N.jpg",
+    "source": "https://polyhaven.com/a/worn_concrete_floor",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva"
+    ],
+    "sha256": "91dfd9598dcdd6e18689f7affbb5e85674bbf033328257a9cc0f926da5716e33",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/WearFloor/T_Caldera_WearFloor_ORM.jpg",
+    "source": "https://polyhaven.com/a/worn_concrete_floor",
+    "license": "CC0-1.0",
+    "author": [
+      "Dimitrios Savva"
+    ],
+    "sha256": "89633ee486cdefafd2c809fe6225cf9ca1e27db15702e2e8c79a3f5c6b06c2c6",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Avenue/T_Caldera_Avenue_D.jpg",
+    "source": "https://polyhaven.com/a/aerial_asphalt_01",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "d2630ee85a486626711534ea7ce9b1a557e03718d67b7cd456d77e6785f93f37",
+    "dimensions": [
+      4096,
+      4096
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Avenue/T_Caldera_Avenue_N.jpg",
+    "source": "https://polyhaven.com/a/aerial_asphalt_01",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "7b86ed3d4a50df2128cdb08439a416ee2ad59df7b1d2235a04db854029c62c48",
+    "dimensions": [
+      4096,
+      4096
+    ]
+  },
+  {
+    "file": "Textures/Surfaces/Avenue/T_Caldera_Avenue_ORM.jpg",
+    "source": "https://polyhaven.com/a/aerial_asphalt_01",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "546266579e0333473d7e87cc08877b40716848102ebbeb086585969c250d65d4",
+    "dimensions": [
+      4096,
+      4096
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Earth/T_FW_Earth_base.jpg",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c86b4e3e86218fb06efb69691a7fe25a61dab82fb0967542b33fbd5cacc5ddc0",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Earth/T_FW_Earth_normal.jpg",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "08cf90b010ca45380885c8ed5632a9cdd3199e16625e7060af68fddc27937921",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Earth/T_FW_Earth_orm.jpg",
+    "source": "https://polyhaven.com/a/farm_soil",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5e721aa1dfd392df9142fa6910e8ca00469b203d4116a433ba9b747a6a1dc0ad",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Fired/T_FW_Fired_base.jpg",
+    "source": "https://polyhaven.com/a/brick_gravel",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "80deb3023ec0536972fea198a321c3cb86f08ee948008560523a8a499481a16e",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Fired/T_FW_Fired_normal.jpg",
+    "source": "https://polyhaven.com/a/brick_gravel",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "8f5305d54195fe6075f3301b79276d430ce3260ced74de29c8503e5af844d908",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Fired/T_FW_Fired_orm.jpg",
+    "source": "https://polyhaven.com/a/brick_gravel",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6d62a9e90a17215678c3f55a3abcff435a9285b4aedc7cc22e30a1e11e03ea59",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Grit/T_FW_Grit_base.jpg",
+    "source": "https://polyhaven.com/a/gravel_concrete_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "371a6cbe1f03f1117eb46e2fa26e11f80ac1c7cc361b4807d3990b6eb2704501",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Grit/T_FW_Grit_height.png",
+    "source": "https://polyhaven.com/a/gravel_concrete_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0e2bffeaed91ee2b8c56337c4535129a1e6f12ddab30201004b1dcf79e7d432a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Grit/T_FW_Grit_normal.jpg",
+    "source": "https://polyhaven.com/a/gravel_concrete_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9b6f29194718dec64e8f74202408e9cea74fb03d7971cc3ee956c76a85416412",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Grit/T_FW_Grit_orm.jpg",
+    "source": "https://polyhaven.com/a/gravel_concrete_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9d057fe97c2333cd629794f6645619fc64ea74045a187c3392a3f4b49ccedf12",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Gypsum/T_FW_Gypsum_base.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0ca5245ba70777d3e41ff4566c9f8d363855461891802c55cb7dc0f6f85f084e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Gypsum/T_FW_Gypsum_normal.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9395eda83bd3e9697cf56c5782d100832b1a8403b346684eda5f8d1062173b60",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Gypsum/T_FW_Gypsum_orm.jpg",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "acdb65bfabb3613812bdad9156021400e518bdf4998c011921ce43695a5e24d4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Larch/T_FW_Larch_base.jpg",
+    "source": "https://polyhaven.com/a/plywood",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "050a15a796413b91c9cd5ca026dd3c4df83746bb1103ae14ae91503577dead8c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Larch/T_FW_Larch_normal.jpg",
+    "source": "https://polyhaven.com/a/plywood",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "26021f4f5609cd13e57efce42ead06f41f82698c489466128c6db8e11261da39",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Larch/T_FW_Larch_orm.jpg",
+    "source": "https://polyhaven.com/a/plywood",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d3f2901628fd8532ad9580b87ed5218072826786ecc118610f79c0e1a42341da",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Mineral/T_FW_Mineral_base.jpg",
+    "source": "https://polyhaven.com/a/grey_plaster_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5d0fa0b107b1fe6513701d3e2606cce25da4f0f1c4290dc063cd2c8f88196039",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Mineral/T_FW_Mineral_normal.jpg",
+    "source": "https://polyhaven.com/a/grey_plaster_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b66865e3a88b4e20266fecc72060759040a1dc4b23576369954777248eebdd16",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Mineral/T_FW_Mineral_orm.jpg",
+    "source": "https://polyhaven.com/a/grey_plaster_03",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c87e8b0ed9cb84eb5e7a70db41979cfaa8669323b7f74d68948c03a889e87d1f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Stipple/T_FW_Stipple_base.jpg",
+    "source": "https://polyhaven.com/a/granular_concrete",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "37b70522207aff7a3ca7c70118b80ecc2d07a9fee983c2d544c5838e5fe8c8f5",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Stipple/T_FW_Stipple_normal.jpg",
+    "source": "https://polyhaven.com/a/granular_concrete",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "57955da223d2db3aff7887d9d6be9fc30310029e6c3705098e5ffdb109e17a02",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Stipple/T_FW_Stipple_orm.jpg",
+    "source": "https://polyhaven.com/a/granular_concrete",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5b28835f860e7532195ed03c05c55b9538bc572e1e095dc8500d95439162f247",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Terrazzo/T_FW_Terrazzo_base.jpg",
+    "source": "https://polyhaven.com/a/terrazzo_tiles",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "26cc390c19e468de03fc9699198398590a7adc1ddd4972e6d6fb65d76403bb66",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Terrazzo/T_FW_Terrazzo_normal.jpg",
+    "source": "https://polyhaven.com/a/terrazzo_tiles",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "92f0b52e617724cfec0de73b0f9d233d15647183d663b75d338c825afd458ab4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Terrazzo/T_FW_Terrazzo_orm.jpg",
+    "source": "https://polyhaven.com/a/terrazzo_tiles",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "4480ba6a92d33d475b730126bb9608cfaa93d9b4b668b57181102cf23c380f1e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Weave/T_FW_Weave_base.jpg",
+    "source": "https://polyhaven.com/a/rough_linen",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "04897d7611d7390ddf5b2c6f7273f448dfc48341fdbd1f4f207fa30b331d7f57",
+    "dimensions": [
+      1024,
+      1026
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Weave/T_FW_Weave_normal.jpg",
+    "source": "https://polyhaven.com/a/rough_linen",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e76e1d7bd6568a5fbc4cb4ef9908d4233af5493c533a8342283db46f210110f0",
+    "dimensions": [
+      1024,
+      1026
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/Weave/T_FW_Weave_orm.jpg",
+    "source": "https://polyhaven.com/a/rough_linen",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e1ca6b51ed62834063253e08f8f2e23836aa00d72675b960ddd8e608d9f0c7e6",
+    "dimensions": [
+      1024,
+      1026
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Ballast/T_IG_Ballast_D.jpg",
+    "source": "https://polyhaven.com/a/concrete_debris",
+    "license": "CC0-1.0",
+    "author": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "e61c978d964460e1935d8811b5fd0ec625356bc70f2360bcc63c73bedb5d983a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Ballast/T_IG_Ballast_H.png",
+    "source": "https://polyhaven.com/a/concrete_debris",
+    "license": "CC0-1.0",
+    "author": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "bc5d677ac0621dd66203f735597faf3cca24a5c6fe712313605c57a4ac4cfcfe",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Ballast/T_IG_Ballast_N.jpg",
+    "source": "https://polyhaven.com/a/concrete_debris",
+    "license": "CC0-1.0",
+    "author": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "1520d80a5ad082a57350be6f591f7c46b4562fe28a3d7426425d242c1b3d5792",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Ballast/T_IG_Ballast_ARM.jpg",
+    "source": "https://polyhaven.com/a/concrete_debris",
+    "license": "CC0-1.0",
+    "author": {
+      "Amal Kumar": "All"
+    },
+    "sha256": "413fff0839041cf61d7cf86e9a6fe3056186e86718e6650e0f406add1fd88c9d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Bitumen/T_IG_Bitumen_D.jpg",
+    "source": "https://polyhaven.com/a/road_damaged_2",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "6e3a069bfb23d04598e4e759ded26aa68ffe2d85d15ac7a125034980cae6ef3f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Bitumen/T_IG_Bitumen_H.png",
+    "source": "https://polyhaven.com/a/road_damaged_2",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "a3503fc47cf2e40953acdee59870f5d9441de6a1a056abfa6293cf67a564824b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Bitumen/T_IG_Bitumen_N.jpg",
+    "source": "https://polyhaven.com/a/road_damaged_2",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "afbb65403543a7f897e659640c8e65230c55fe815cb8eb04d5d57f3b835d1d32",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Bitumen/T_IG_Bitumen_ARM.jpg",
+    "source": "https://polyhaven.com/a/road_damaged_2",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "1c4d0d3bfa091bc338800f2bc61508b4cb80a9213f3d2c32fdbe0574bb142a7f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pebbles/T_IG_Pebbles_D.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "3397689c36be4fda00da2649fd81983fbcd6f5664189086a42ad404d6281bd48",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pebbles/T_IG_Pebbles_H.png",
+    "source": "https://polyhaven.com/a/rocks_ground_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "d81e3fa663a7bcc0b4d120f1aab0b870fba7074908d7e9a848900b9ce8047173",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pebbles/T_IG_Pebbles_N.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "e3cb917a29b12ce472ed780a1200b98dead46132e46a14c1dcc1163e4bc5cfbc",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pebbles/T_IG_Pebbles_ARM.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_01",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "1b0fb23657be81ff1c7eb1dc09fe9bcf74126638fea22feda4a913999d615c0b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pumice/T_IG_Pumice_D.jpg",
+    "source": "https://polyhaven.com/a/stony_dirt_path",
+    "license": "CC0-1.0",
+    "author": {
+      "eye-candy.xyz": "All"
+    },
+    "sha256": "9c35b98628c17382b3a494ae15f17f95410edcaaac2e5922e50e5878f98d4a20",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pumice/T_IG_Pumice_H.png",
+    "source": "https://polyhaven.com/a/stony_dirt_path",
+    "license": "CC0-1.0",
+    "author": {
+      "eye-candy.xyz": "All"
+    },
+    "sha256": "2cd5ce3501247b4e775ee1b23233156dc1ccb8366269cdc95d8e50aafb442b90",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pumice/T_IG_Pumice_N.jpg",
+    "source": "https://polyhaven.com/a/stony_dirt_path",
+    "license": "CC0-1.0",
+    "author": {
+      "eye-candy.xyz": "All"
+    },
+    "sha256": "8afac071a3c94296eb17b2037716f900f97e40b2679aad4c5603b2a6670b6d9f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Pumice/T_IG_Pumice_ARM.jpg",
+    "source": "https://polyhaven.com/a/stony_dirt_path",
+    "license": "CC0-1.0",
+    "author": {
+      "eye-candy.xyz": "All"
+    },
+    "sha256": "6b8dcf5c01623d83a0e4902e398367c0cd37193aba4593007d7201606959bd00",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Regolith/T_IG_Regolith_D.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_09",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "cf93419edfeb18b8d1d82b033d8dd5010d5b7dceb996d9871471fefeea3cca87",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Regolith/T_IG_Regolith_H.png",
+    "source": "https://polyhaven.com/a/rocks_ground_09",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "8506ff8d2397307218ed7e3b51b7bf76def7ad3f1cfb0c1135851a4a0be0c564",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Regolith/T_IG_Regolith_N.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_09",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "e1872f3591744b2f0230533cbf5dcbcbb46d0bb317ecd1f54432df02f2108254",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Regolith/T_IG_Regolith_ARM.jpg",
+    "source": "https://polyhaven.com/a/rocks_ground_09",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "a4d2377653213195ea15ef50524780cd573c7eade6997afb23211ae53fbe9421",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Repair/T_IG_Repair_D.jpg",
+    "source": "https://polyhaven.com/a/tarred_gravel",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "e0555303a794d7aa1f83a64ca67117006cb5556bf780cbf6e273b2f7a9c664a9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Repair/T_IG_Repair_H.png",
+    "source": "https://polyhaven.com/a/tarred_gravel",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "4ef6d3fb4f16fa1ade4756bf5fe3b6b6e865c85c64755abd9a76073519f74b1e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Repair/T_IG_Repair_N.jpg",
+    "source": "https://polyhaven.com/a/tarred_gravel",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "45aefe1d08a844ce2b5fc25e7708ac5b0d29c3f23f592665a17dd91f88dc0ac4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Repair/T_IG_Repair_ARM.jpg",
+    "source": "https://polyhaven.com/a/tarred_gravel",
+    "license": "CC0-1.0",
+    "author": {
+      "Dimitrios Savva": "All"
+    },
+    "sha256": "f30ad1586a4f4f42477b8b3e19bee085e2197adc4d0dd693221709f3b6f76cca",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Smear/T_IG_Smear_D.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "57a87dae26769677578ab53b8829fe9b1e4dfec1ae1726f2942ce99fc73f400b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Smear/T_IG_Smear_H.png",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "fac05fffc977b0b2c522660532aac6cbb541471936caa216e03b409073c6977d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Smear/T_IG_Smear_N.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "9c7c9a7a47d28ce1a29aee834fa5c5afe210ef206390a329bc09476e13f30ddc",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Impact/Bedrock/Smear/T_IG_Smear_ARM.jpg",
+    "source": "https://polyhaven.com/a/brown_mud_03",
+    "license": "CC0-1.0",
+    "author": {
+      "Rob Tuytel": "All"
+    },
+    "sha256": "29dae9a0c85cb0b91bd8c9b878d184f36363472212bd6a02662f415627f06992",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Interiors/Scans/T_IndoorWear_base.jpg",
+    "source": "https://polyhaven.com/a/worn_tile_floor",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c900a66f7307a100ec52a246bda856f37fd39ee2cda2f155aa4f7d37258326a8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Interiors/Scans/T_IndoorWear_normal.jpg",
+    "source": "https://polyhaven.com/a/worn_tile_floor",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "fd063c65f2c598cee1c52e73c13be4ceaa403b9d96ee4d94bf2399d8de5eb22a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Interiors/Scans/T_IndoorLime_base.jpg",
+    "source": "https://polyhaven.com/a/damaged_plaster",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "7bb34e3829bac09d9bc7d667998e7d02b19ffda50b8be3452f9edfdfedb3012f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Interiors/Scans/T_IndoorLime_normal.jpg",
+    "source": "https://polyhaven.com/a/damaged_plaster",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "56495a4fa7d55a3bda2f1efc188c2e9f316b4c5ebc0865ffe10fd262ce2585d2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Interiors/Scans/T_IndoorLime_orm.jpg",
+    "source": "https://polyhaven.com/a/damaged_plaster",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c618562937238681739c4d77f134133977e1370cd473b6ca1cb3948d585c9832",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Fissure_D.jpg",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "6d3f99604c85a818277150db784ac66e67a4d91ddc255dabf61b3e956564090d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Fissure_N.png",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "c95740b61f275225f1f8b04097726be49dfdb3c81f97daee6ae85093b19ff087",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Fissure_ORM.jpg",
+    "source": "https://polyhaven.com/a/sandstone_cracks",
+    "license": "CC0-1.0",
+    "author": [
+      "Rob Tuytel"
+    ],
+    "sha256": "dceb90e9b1f1c8dfcdb33f953bcd5b585a6ddd25de066255e52ea43b82ade5df",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Herringbone_D.jpg",
+    "source": "https://polyhaven.com/a/worn_brick_path",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "f7662f2d89e32b5995e39d6713192e953deeb2d4cc01ffcfe8841c1ae11fa303",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Herringbone_N.png",
+    "source": "https://polyhaven.com/a/worn_brick_path",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "471e73045a686eb8b9e12c58f86555ff253a06f087fd1425597237464f749976",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Herringbone_ORM.jpg",
+    "source": "https://polyhaven.com/a/worn_brick_path",
+    "license": "CC0-1.0",
+    "author": [
+      "Amal Kumar"
+    ],
+    "sha256": "7365355a7850c98bb082527af59cac6cd5aa6628ae7301ee3bc0850814136232",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Aggregate_D.jpg",
+    "source": "https://polyhaven.com/a/sandy_gravel",
+    "license": "CC0-1.0",
+    "author": [
+      "Charlotte Baglioni"
+    ],
+    "sha256": "4cc3886a5c346201a0b13ac70d556cb9eba58e4b8a1c7f169940808cca245ec9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Aggregate_N.png",
+    "source": "https://polyhaven.com/a/sandy_gravel",
+    "license": "CC0-1.0",
+    "author": [
+      "Charlotte Baglioni"
+    ],
+    "sha256": "c55d333395da2c2c7c5ed90ea616c47638db075604014fb754570b49ab75e2ad",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/WaterGarden/T_Garden_Aggregate_ORM.jpg",
+    "source": "https://polyhaven.com/a/sandy_gravel",
+    "license": "CC0-1.0",
+    "author": [
+      "Charlotte Baglioni"
+    ],
+    "sha256": "b1f78113ab0d98c81ea9c7f782cb4ea62c30b543727725f89dc471327a72d4f4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Springhead/T_Springhead_Marble_D.jpg",
+    "source": "https://polyhaven.com/a/marble_rock_02",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "sha256": "8c3d7103368ac77ec1b94bc2079c9d6ca3480759ed5cf46993d0b657b0b4c98e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Springhead/T_Springhead_Marble_N.png",
+    "source": "https://polyhaven.com/a/marble_rock_02",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "sha256": "92000e6e141b4c3a0b29215043d798246efdea07cb6325b203a0a81ee3073695",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Springhead/T_Springhead_Marble_ORM.jpg",
+    "source": "https://polyhaven.com/a/marble_rock_02",
+    "license": "CC0-1.0",
+    "author": "Amal Kumar",
+    "sha256": "2d3e3df4adf471169e450ef74d5bdf3f57f5471ccff4ccf017310b084bb7c9be",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/industrial_storage_cart/textures/industrial_storage_cart_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/industrial_storage_cart",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5fe0db42ab40f00825451ec5462ac1e15640126f7d7d8abfb57fa840770d9f92",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/industrial_storage_cart/textures/industrial_storage_cart_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/industrial_storage_cart",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2fd85dc7a89719368e69b259a365b6c2814a9034f28bae0e8f066186fe02b0ad",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/industrial_storage_cart/textures/industrial_storage_cart_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/industrial_storage_cart",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a0d8a23a499314d3e5227620a3f6df45eaff4fb29b71908abea1beb260d741c2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_toolbox/textures/metal_toolbox_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "ff84f51ac4c88c13407a591abd2111ed6210566b3528232c655806429e4e0b44",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_toolbox/textures/metal_toolbox_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e2eeb85716bd244973583dd74b7aec7a2aee1cde5d15d2f49a6a7c2b8cc60b0f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_toolbox/textures/metal_toolbox_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_toolbox",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a44b02d7a7d0e694cac55f74942d4a16246a74fbc9d5bdb551aded247c5ff623",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_trash_can/textures/metal_trash_can_rust_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b927a4eeb7be65eb8f0bb1fd8d4ae19647bf7a86759c09c0de43cdc8256a45d6",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_trash_can/textures/metal_trash_can_rust_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "48c901b6acd1fa161fc9d0de0f4b6945629315133819f2d5ad5957a67686722c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_trash_can/textures/metal_trash_can_rust_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "410d2508ed6ef2525f2126979f5a55f0f3d273bcb4ab5231f1a624c47f300488",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/old_drill_press/textures/old_drill_press_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/old_drill_press",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "40045df723be9ca9fc348f6ed233de34b25862ca296c99a9c9e1d9c7293b936b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/old_drill_press/textures/old_drill_press_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/old_drill_press",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "136501bd9988b3b93cc8bed9ec9137dde268ad0f3e08c514a128d512dd39ffff",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/old_drill_press/textures/old_drill_press_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/old_drill_press",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c2ac4e964c049f0ed4ae00c789033c03d3b6f7aa2c403ed9cb3b9e72e3391c96",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/old_tyre/textures/old_tyre_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/old_tyre",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "fc84489da73f20898deb28c85a6a392e1d752a6f57be0f45be55edfa088b48c9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/old_tyre/textures/old_tyre_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/old_tyre",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "46b54580adcc86af76d80c1e524c268e36fa7a46dade269fafb1109bf56a6df1",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/old_tyre/textures/old_tyre_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/old_tyre",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2a5bcb0b7a9f447de60bbf6f492dc01059dcbbfe94cf67eee8c5e1b2892ff5eb",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/painted_wooden_chair_02/textures/painted_wooden_chair_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "7b5b06b10d2b11b51465974bcea3cb5cd9333bbefb3c6d35a5de16bf695b6c55",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/painted_wooden_chair_02/textures/painted_wooden_chair_02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b0a7131c14078cd7dc7bad3ea4512d49f90ce1c3c86fa0489f0ea3e478802562",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/painted_wooden_chair_02/textures/painted_wooden_chair_02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/painted_wooden_chair_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b5bddec6863cadee32cb60f11703bbb6fd73f671364005c7374ed276ee3f2159",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_cassette_player/textures/portable_cassette_player_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/portable_cassette_player",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "12b6c67ac46752390348869777895dae2cc60d7c06b572868981e93e688facaf",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_cassette_player/textures/portable_cassette_player_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/portable_cassette_player",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "ddc5ddf06a7ba5c6a8d21f81269c1536edf41ad9c8e2d728716f974a5e6c9ae9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_cassette_player/textures/portable_cassette_player_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/portable_cassette_player",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "bc033549aeea6292ec171b2cfac016dc4cd8ec1a24da67bc6eff557f61f2ab15",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_cassette_player/textures/portable_cassette_player_alpha_2k.png",
+    "source": "https://polyhaven.com/a/portable_cassette_player",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a054391e4a04225c1ad1e5538036cc5fbbd60f36aedbbed7abb02a727dda31ef",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_generator/textures/portable_generator_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "18321bec1851f5863fefee6e299af18629015701d8999e02c51560bb0581ae2e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_generator/textures/portable_generator_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d98066fa97e59dacefd4878df5069b8f59e3e653a0f7e739545fcf400a93b680",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_generator/textures/portable_generator_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "8f2c0b3ff0366393b547680a712416de1cfd522b0178d3a2cfb7b61b7decb427",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/portable_generator/textures/portable_generator_alpha_2k.png",
+    "source": "https://polyhaven.com/a/portable_generator",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "66ac40e0874281440c535c1c8fb36d7be494b46a46af82f516646ff21492512f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/rubber_boots/textures/rubber_boots_dirty_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "67a685564c0a16dfeb996bab01e028a83986f2278db13d7d6cbd2e2120a0198b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/rubber_boots/textures/rubber_boots_dirty_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c5166dd02d93899a240da1aa4736524f7131c8542811b3c589b4b69c8e92f39a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/rubber_boots/textures/rubber_boots_dirty_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "403014c471163effa23bfe0f7a8a0aecdb6e4c735a255d80f72db80ff34e2f3e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/tool_cart/textures/tool_cart_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/tool_cart",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0906a849c3130027b49036f0f474bef74ba145eb95eb2f9c947739dc9522183a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/tool_cart/textures/tool_cart_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/tool_cart",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "476067789444681a9c423d9940067eb72756a6b840db3a5a255ef25485c246d9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/tool_cart/textures/tool_cart_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/tool_cart",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "cdd42d9566d4bb5eb45b32276a6e7823769a8f7f24a81a11dbceabac30267d65",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/utility_box_02/textures/utility_box_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/utility_box_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "59554c019e3bf270cd59eae1ff4f105ba92383174d9b706120cc92de872751a6",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/utility_box_02/textures/utility_box_02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/utility_box_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e8963358ce46a96cd63e78a5a950f06043231dfd2a7e31e4a9ed9d176ceac638",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/utility_box_02/textures/utility_box_02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/utility_box_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e767bef42b431106db00cfb50374dd399f8acfe8a8d05045ab2590593920a177",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_a_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "cc63b2b028220078f6d0c6a5d4f84ae1f0fbbe0ee624c4200d219eced7de90e4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_a_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "29a724f63d6e086af353c79bbccee26ffca60e27c867997d9c4de866dd97661f",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_a_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "1bfa2b3f063732bea88acf7e4b2847b5623ad6723a0081df7f997fe5ad4d1aa2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_b_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e7ae2408e697a8edbd21a8f012b72c21e32a4a58e1f8422556a138bb970475e8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_b_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c3a0e0c3e7d6746f2cdfa074a9e4eea0a9ba98458325dcf834fa3b8610cb61ec",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_b_rough_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a7ed80c995d6cfb1bfa1867c0ce43c613e571041e1e0debae732ed44fb53b8de",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_cabinet_01/textures/vintage_cabinet_01_a_rough_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_cabinet_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9f5f5ef24954530f8f8463b960496ef2aa58f6a6de659da3c413314527457acc",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_crutches_01/textures/vintage_crutches_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_crutches_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "4a378b755e38c8af7c6a1789aaa9d4638da84d09e12f65bfcd3ac35ac77b6232",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_crutches_01/textures/vintage_crutches_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_crutches_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "4818396495fe32e35a24921ee6448a16c2757018e8b8ab59370aa922f0576b92",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_crutches_01/textures/vintage_crutches_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_crutches_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "072f4e2db16f007c6da2d430564d68525fc3fa01d3aba23d3c2731c85ff4d7a6",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_day_bed/textures/vintage_day_bed_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_day_bed",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "1233f9c2578d305196c20104af66b16cd979427a0eda880106b027e88d346e78",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_day_bed/textures/vintage_day_bed_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_day_bed",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "3e5de86318a6c095f90248dc672233a6175539454f5e3bf4ca4199ac6021592b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_day_bed/textures/vintage_day_bed_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_day_bed",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "855bc16659865387308fcf16c87ea5483424455c1f846e89886122a55debd92d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_electric_kettle/textures/vintage_electric_kettle_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6861d30b8cbeab6214d4afb5793fd7b2147a356aca3f437a3aaf06c2acb65a6e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_electric_kettle/textures/vintage_electric_kettle_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6b2eef6085f51cecda56d24dec251537f35102c4cdffdbb4e5c93e759273bd8d",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_electric_kettle/textures/vintage_electric_kettle_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e11dc1cd2eaa23759c65d8f864647dbbde31a599ea23a1726c8f2494df2f96c9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_electric_kettle/textures/vintage_electric_kettle_alpha_2k.png",
+    "source": "https://polyhaven.com/a/vintage_electric_kettle",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "44ed458917ecc3307d67b0990e25093a369b85ae098a73dd2a56636170a1f228",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_stapler/textures/vintage_stapler_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_stapler",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "01547638bddc0daac21e51c48253100463152ebab8a4379fb92d975d978c5df4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_stapler/textures/vintage_stapler_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_stapler",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "505f0002f02c0ed2b68ebf72b1cf1877bab2cf57f0174bc5e1ffd75bf0bd5c83",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_stapler/textures/vintage_stapler_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_stapler",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "12182a7327bbba61e32b6fab68c5a34f75793a7be05dd46a6b021619004bd65c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_suitcase/textures/vintage_suitcase_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f3d17fb4023cb59f0cdbc74027163d2336455d268b4517a48b1ead084b32aca4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_suitcase/textures/vintage_suitcase_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "ce79ebf2f20eefbf3c265af3c7fb08d4375fdecd1402d3b4dcec0b509fc25ef8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_suitcase/textures/vintage_suitcase_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5a696cdd9ac9e583a7d775d7b317994bd39aab4f4f07e61d7ec68f5c154b0672",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_telephone_wall_clock",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a40c4e0630d4e2931d69f4cf2a77131eec52f74ae79c6ebb07350c5da503fd82",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_telephone_wall_clock",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d11ed6edf141ef036c929e93c5d31801a8f84a02bd9ef0a8e5c4a4bc0036f63c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_telephone_wall_clock",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "626a0708483ec87a487e8379e99ddb565c18e3c737f8440cfc8f25aeabe0b7eb",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_telephone_wall_clock/textures/vintage_telephone_wall_clock_alpha_2k.png",
+    "source": "https://polyhaven.com/a/vintage_telephone_wall_clock",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "434a0ee396e35a6527b79c94d790fe4b7e22ec280687548e85e965acd19febe9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_wooden_drawer_01/textures/vintage_wooden_drawer_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9b32c5a27b97e36b13d7beddeaf4f2badfac39312b931d1b23af1e057d10df1e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_wooden_drawer_01/textures/vintage_wooden_drawer_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9c778882b86c4ea484e15037efb5f84e669882358abf728f511aedab5f95abd5",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_wooden_drawer_01/textures/vintage_wooden_drawer_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_wooden_drawer_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "96ad2018f8a5a5935491994b6c5d7172cf3ab108cca7c404c87c9dc58da14095",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wheelchair_01/textures/wheelchair_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wheelchair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "4c53c7534576f59b4d8e803c14f966053b493b90605de58f29737115804a2a43",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wheelchair_01/textures/wheelchair_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wheelchair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0dad8104df77c6aa20dc59b4e0587009a5539c66e6e31b4df1b31af6be07f373",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wheelchair_01/textures/wheelchair_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wheelchair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c612534f3c93e1f4bfa4ae1ca1e48eb2e88e03499013ecfd26668cd7b07af4ec",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wicker_basket_01/textures/wicker_basket_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wicker_basket_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "ffc48a6f829f36d6baf7461cbe8d0b71971893315840d93c0e50f3c8b95a9dce",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wicker_basket_01/textures/wicker_basket_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wicker_basket_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "74eb1bd455ff66f6dd00abe26fa5ad9669a5b67217f394be981d9b04d3e9e774",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wicker_basket_01/textures/wicker_basket_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wicker_basket_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b1932ee1cd909fde89d4cd73b69b33d9c62b9bebf10063a37133461164f9e672",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_barrel01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9712db80b6ce8e8afc85fa67855abef7261339cb5efc6d366e1ffd96476f7089",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_barrel01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "1688fe3dd19beef088ed5880bc4c5ff82ad3dcee468a94ef89a43ba01fbcccb0",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_barrel01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f6b51c989a84179c63f04f63382019087ead88b55d28569df2879101c76cd730",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_broom/textures/wooden_broom_bristles_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_broom",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "35e2d4b0b0b3b3af8993f14eebfc41e25cf6d66580614220935dd38a7c335b7a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_broom/textures/wooden_broom_bristles_alpha_2k.png",
+    "source": "https://polyhaven.com/a/wooden_broom",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d55356e29d1a672f24450863e543b054f112dbe436f512191055a31d5cc0bfb2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_broom/textures/wooden_broom_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_broom",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "46baaa98b3eefb7e1321f3f0c38eb583dfe20fe62a9d7deee003e27523cf4c1e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_broom/textures/wooden_broom_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_broom",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "faa3948a9e13fd5301985879531a4f6f3df4f52d8eb40fee71092c86e87d8cf2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_broom/textures/wooden_broom_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_broom",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f09755ab89a25b8942fd4ae9c733f97981eba0f355aa72814dc1e51d1f37af26",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_crate_01/textures/wooden_crate_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0ba1a7745837c7b5495b6a90051ddb92b25224476526ebd19418286afc3d429b",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_crate_01/textures/wooden_crate_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d163fac0801aa15a6153a8b19de898442b849f82bd720ce1418e300fee9f2c75",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_crate_01/textures/wooden_crate_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_crate_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "00568882a62e4870a3ca9bbaad72606381bf3da857f0cb7a71b004edde39653c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_crate_02/textures/wooden_crate_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e39ab2f122698069f4ee7d56f22624349eaf587dc9af51109d450f632d25f7ae",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_crate_02/textures/wooden_crate_02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "04274163275dc16b9dbd829aa45145796bd129cf980c916280fcad352cf5542e",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_crate_02/textures/wooden_crate_02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c426597684b4e86bc2189bfaaf9d162118b54a01523ed4eec625cdbe2f1e52c8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_ladder_02/textures/wooden_ladder_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_ladder_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2868e1be3daf2815f0f12b3847ab5c7df5121d4b0bd7a1e7ac70dd0e89c4d9c5",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_ladder_02/textures/wooden_ladder_02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_ladder_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9c1a5876af620a5e5c9b6ef26293955bc8583a7e5d774db2568963c5faca51d2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_ladder_02/textures/wooden_ladder_02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_ladder_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6603efab9a868aea3fa592a78cdcac8a7089bd0b72c802197122a5caef3c948c",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_trash_can/textures/metal_trash_can_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2f2cec31a3d8cd2117eb0358e253e53f78181310975441b9e6e45b580d0079e7",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_trash_can/textures/metal_trash_can_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "7bb12839b501bdb605be02a8ba86c3f283197ec35bbcb5be5a85e8cdfdb7f953",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/metal_trash_can/textures/metal_trash_can_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/metal_trash_can",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "168c3143575152a64c4d5b205a53e0748d76eeb6ea8376e14914b41c9f6fd6a2",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_suitcase/textures/vintage_suitcase_02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c04e1e4f801e2a602658a7039f50c9426c42efb019237e34f841faaaf44f5fb9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_suitcase/textures/vintage_suitcase_02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "eed991c879b18e5f8bb67ceb4f3c54d86ca852814e235b041b8d324401403507",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/vintage_suitcase/textures/vintage_suitcase_02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/vintage_suitcase",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0c53ba2096048d93640a944882b156e204335523595c15cf00fe3ec73037ce29",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/rubber_boots/textures/rubber_boots_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "edfa6972a7596c601a27398ad3fdaf66d294230cc145ed3b4fe7cb04e20535c5",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/rubber_boots/textures/rubber_boots_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b105a0a2ee88452fb0e536a06740fda4c4a537d715132d7c20c8d570fcf88bf4",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/rubber_boots/textures/rubber_boots_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/rubber_boots",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "8e79aa61d1bac6c9c0212d9de0956118e0880c36b6a9e071037e95d437b05ee1",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_barrel02_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "82ef7f7c95f46205d08bf1b357d73ceee0d41857c7c8e4bf1f5c50ce40372357",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_barrel02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6b38d0c9be7ac930e688cf3d34e455bcc54ed39efa045406c4d43a8980531a56",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_barrel02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "35b90d35093550357db30f66ff92373c5d9dd2d4dad8290c0b7e1ee554422af8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_pieces_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "de4a266727e4c1beda7f4a2d5d508fffebd66419cfb77a3eef16d7ff1f490431",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_pieces_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9b0a16897b4f8cefb427dff47591c8cfd8dba894b5e3027f600dd523a1636c88",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Stores/wooden_barrels_01/textures/wooden_barrels_01_pieces_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/wooden_barrels_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "90685b98ab179dd7bb410563ccd7ace601a2f9a9a3bf09ec7d15f63f9b1de169",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/namaqualand_stones_01/textures/namaqualand_stones_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/namaqualand_stones_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "4eda0d22b0e6595e13697a03ae19c75ec965028c16e1468e36ac4994ec9a4471",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/namaqualand_stones_01/textures/namaqualand_stones_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/namaqualand_stones_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6fcc17f19174bee3ab01ce80b7dea9d978ec7f8f655ee45410a94ec412420827",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/namaqualand_stones_01/textures/namaqualand_stones_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/namaqualand_stones_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "26f1fe7d179d52e1f0f35dbf0a2bf9aad6ae6b2f9fbdb08403912cfac7e9f1d0",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/croissant/textures/croissant_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/croissant",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "0eb9b98058f96f3c4f08f78c0a0b3cd6951edd24f9ca8347ff167e2d740d9405",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/croissant/textures/croissant_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/croissant",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9706598c6aa7ec3f2311f3ab20eba3a2c2ea7dd1099a27ec269c19c8bd0411cf",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/croissant/textures/croissant_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/croissant",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5184d5ac5874484b541b1f6249d400db83da129e7c72fe497f91d1dea2bd8708",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/food_apple_01/textures/food_apple_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/food_apple_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b7fc17cfb5013958167bbc089ea4d1c193fb1c61ea4f3c974a9894ed9ba82e8a",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/food_apple_01/textures/food_apple_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/food_apple_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c81b1e51ce7e789b65bfde2f046dcb5ba5773b5c6be3e572313be0600c51721b",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/food_apple_01/textures/food_apple_01_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/food_apple_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2e5a503af38df7b570b0e81cc9563125f0913b466e01140d4e24ea5ebdbec587",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/food_pears_asian_01/textures/food_pears_asian_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/food_pears_asian_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c07a55c97b966d49a0a3e6a628fcd38ce9d2abdddc57e24a742110245f4085c5",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/food_pears_asian_01/textures/food_pears_asian_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/food_pears_asian_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5e31717c809fd7237e3be31b191dcbe52e317b8d4cc7af27abcb404658dceb05",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/food_pears_asian_01/textures/food_pears_asian_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/food_pears_asian_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "e62f7cb1045a7b82906940c3c9e1f7ae1b733cb39e9532c4ec79988f1ba1aa51",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_01_diff_2k.jpg",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a346d5f9f6e5c130e051529811443b61af8dfd7f2391b4358931ecef29c403b8",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_01_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f0d04099be28fe83a0c2dd9454c82838b3980520b244d25e912e5ffe56958837",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_01_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "1a146357454fc143ed7e3b1443abc901d675d3dbef6b8c5afc9705d53be681a9",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_01_opacity_2k.jpg",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "38247caa9353b1875ba983702e13417732381e25cf0d9ef2945baabb938bd184",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_02_nor_gl_2k.jpg",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "64276d1799429842b823881c557dbf0efffa784096dafd1f69be719866acc39a",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_02_arm_2k.jpg",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "4817491a80bbe44a63d88d6191fe4771128b2e1bc9f772851ce61bcf1d673d49",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/exterior_aircon_unit/textures/exterior_aircon_unit_01_opacity_2k.png",
+    "source": "https://polyhaven.com/a/exterior_aircon_unit",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9cbfb8cb1781a8842f713350f3c5d725ce6ae2e63f6cb0452d8d4101f291c751",
+    "dimensions": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/security_camera_01/textures/security_camera_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/security_camera_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "572968d8c693682aa5c87d59428e1db234b0d81ec620af8a019c72e3f011d53f",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/security_camera_01/textures/security_camera_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/security_camera_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "80e791da5d975177d16d5f30202deac0b262ffe6b13311605c09c630b93d0de5",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/security_camera_01/textures/security_camera_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/security_camera_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "68bb728aff5af6bd4141201cd221c7e17ef537f49978c321b0e183677f8877ba",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2d874513cfb6d7485b67e936ee32e7af14992da6a5eedf980dbdfc32a2119987",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b6ba7a7cafa04557c93dc63b44260b635863f0a95f8ba1445b75758dac3443d3",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2c8fa0a85d5acc5f4e784ecefd8bfd16e1aafd112e553bfcece0c81c9b129eea",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2d56948aa72a9bad6133db3e6b17fa0df1a56cdf25db4b7e21e6ceb21999a038",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "caaa26dd438e827e994c69605091d58ecc6a152813ece776cc561e0b24a8433a",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "542b45184bb0ea66cdd2f180792148c45d45862a12f1ac341f798e53029015b9",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_opacity_1k.png",
+    "source": "https://polyhaven.com/a/korean_fire_extinguisher_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "fbdf7fa8f970f0df296e5516b690a8401dd05ad4d9d39650f058b8bb389b8505",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/desk_lamp_arm_01/textures/desk_lamp_arm_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "159eb178aba3271bd555cbe07ca36431d8af9a006f0b8e9d8c67030cbdc9e4d3",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/desk_lamp_arm_01/textures/desk_lamp_arm_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "feefedc3835ecef3634e97a24977451671f8f57747a023f48cd14c84bc73513a",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/desk_lamp_arm_01/textures/desk_lamp_arm_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/desk_lamp_arm_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "206404c79fb7dcf8e2c4558c13544342f87d2190526231a1750c3c9adc256fbc",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/office_notepads/textures/office_notepads_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/office_notepads",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6cce5f76748a73954a9158904b6d26319f028f796166c140b3cbf0bbb7c62727",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/office_notepads/textures/office_notepads_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/office_notepads",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d6be173e3c16755e3c163724b205114f0dc93ff2d6a746b819815f4100432018",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/office_notepads/textures/office_notepads_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/office_notepads",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a4a1c7356075ab0de890ae7de0397a0b4c35f6dd7feacafe3a32e773b76c7e68",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/plastic_crate_02/textures/plastic_crate_02_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/plastic_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f153478d5f44f39ab27a967850caac27b35ee8f04185d0d4eaf7ad501742fb15",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/plastic_crate_02/textures/plastic_crate_02_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/plastic_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "492b4cb03b043fb30a21b5de1cdf91dfbcd9bb7d080957af69a333d622050f30",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/plastic_crate_02/textures/plastic_crate_02_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/plastic_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f0c667358c7afd46be37b40c30435b63ae3dba8432b45c507f3298fc6f163418",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/plastic_crate_02/textures/plastic_crate_02_opacity_1k.png",
+    "source": "https://polyhaven.com/a/plastic_crate_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2f755d95d8c28792c54b31427523bdd5ada6ddc003762ac6d057530d224fa170",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/medical_box/textures/medical_box_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/medical_box",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "64627e4be15f9a83a2d160b62e54bb9963f225c2312671b3d6d82928f7de19a9",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/medical_box/textures/medical_box_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/medical_box",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "9afa38d3139b6cd9c022e371e3c53d2e8c21ab6cb2326a08e9457c506d82058c",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/medical_box/textures/medical_box_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/medical_box",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "eb61c506d05506fabd141a1a0caa130e305f81bb75847ab5dba7eaf621ad49c4",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/clipboard/textures/clipboard_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/clipboard",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2e823a490f24a70ff76418c578871f08608bfc370f64f5068d833e5ee63b457a",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/clipboard/textures/clipboard_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/clipboard",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "ea6700ba026222656f47c654d1631f075aedb57d52977ca22bdf8d417e1eca07",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/clipboard/textures/clipboard_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/clipboard",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "79658043713f9adb64d2dfc956e2818cda727d7a08fd85aa0967f1f4f9ce660f",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/binder_notebook/textures/binder_notebook_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/binder_notebook",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "8591cce815138bd737c252dc12a4d9bf41bceb499ace7dbfef0725e64dadda2d",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/binder_notebook/textures/binder_notebook_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/binder_notebook",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "24b18d9792c3816337d7d09b30aed400a887747ea6beb04b23612b6e1210a29e",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/binder_notebook/textures/binder_notebook_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/binder_notebook",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c0bc38cd13e5ada9552c3a9b60f88c36acf9e672011d97d066a6c0148f01898a",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/cardboard_box_01/textures/cardboard_box_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/cardboard_box_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "122c7ba8c5935e289804a730b480677a4bffdf74a45c91970cba682df92e171c",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/cardboard_box_01/textures/cardboard_box_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/cardboard_box_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "d2d1f529a851966b65411b5094510dd9eba03cd5c0a89921f79325c377a8e8eb",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/cardboard_box_01/textures/cardboard_box_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/cardboard_box_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "5db63828d0f904c6a8d9c83afc912260b2a27261c15a28d06360519384574d2b",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c08bfbf7576a86a4a09d386ae9f0a92965fc652bf82f3a8dba1c796b1aa9e535",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "dd75bd21a901581325f5c363bd89b45430b8531cb27dead314cd087196a33c27",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_ceiling_lamp_01/textures/modern_ceiling_lamp_01_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_ceiling_lamp_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f4c6a8e7c86b1deaaf0f74099539ff635063b63f594b0fadfc3ec8fac805df4e",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_arm_chair_01/textures/modern_arm_chair_01_legs_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "6291421a8db6cd9bbbc8c141aa087465d698427249f813d24c6e5ccdbf0bf536",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_arm_chair_01/textures/modern_arm_chair_01_legs_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "af328e8530884907cf0d38a675338bb4e2b03c56ed2d21eb5abf505bb67c11de",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_arm_chair_01/textures/modern_arm_chair_01_legs_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "c76b65200a52cf649a865baf7f879dc34277b923edaac7ec8164eaf7c51c935d",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "f1935436b460ad5c03ac7ff9d1e1b4aaedcdc9a503d79c257beb8cdac2e9e1f7",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2717b9d22e1d3533e3c7436a0230b00b1d25bf396246679825c8db08edaba0a8",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_arm_chair_01/textures/modern_arm_chair_01_pillow_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_arm_chair_01",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "fec333290ddfd70e78428251874d30d5410d6d0a956dd84922b0d3f3596e4b7a",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/stationery_supplies/textures/stationery_supplies_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/stationery_supplies",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "a70e92052b2da3457a6059aec0fa83bc01bf0d376be814661cee0b49e4abb9ad",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/stationery_supplies/textures/stationery_supplies_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/stationery_supplies",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "23c332f95ca9cafc24f51a1ad54ca81548d3ab60559401e793fdec00cbe7952c",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/stationery_supplies/textures/stationery_supplies_arm_1k.jpg",
+    "source": "https://polyhaven.com/a/stationery_supplies",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "b7b00e07f043d9928aa4b6dc6a3feede9c870e6e810ae75b54692171cfba6052",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/ceramic_vase_02/textures/ceramic_vase_02_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/ceramic_vase_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "12320e404c744095945b164293e522baadb6a0b393648f5908bfea2903f7fcc0",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/ceramic_vase_02/textures/ceramic_vase_02_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/ceramic_vase_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "29fc2dc6f236d29d403367517249a32c87eb7ce4b70d79ba9ee22d7571eb153f",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/ceramic_vase_02/textures/ceramic_vase_02_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/ceramic_vase_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "137ffbd61551654d94aebfd5f0b18fe9d85ed5c1515d32cca65c9db62fccd01b",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_coffee_table_02/textures/modern_coffee_table_02_base_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "51a59d991f668466126e43abae9f8572e907df55ac6de3ce36ce0580aebb92d4",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_coffee_table_02/textures/modern_coffee_table_02_base_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "ade042c3569e7f6bc43b80b2ebf99959a60628f64cec5712c402c01fcee78bfd",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_coffee_table_02/textures/modern_coffee_table_02_base_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "2f9b6626c474b8a6205bdd49f0312a914e3dd2eadba4e94d5273cd0c29750ea7",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_coffee_table_02/textures/modern_coffee_table_02_wood_diff_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "305e52392c98f226e5a5c543258c45052061a1caf154a47d5fe21c9e4c69b216",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_coffee_table_02/textures/modern_coffee_table_02_wood_nor_gl_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "99f6ceeb329280464f27bd246a926021df9ab3ce33512d70eb2f6c7a55a4963f",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "file": "Textures/Fieldwork/modern_coffee_table_02/textures/modern_coffee_table_02_wood_rough_1k.jpg",
+    "source": "https://polyhaven.com/a/modern_coffee_table_02",
+    "license": "CC0-1.0",
+    "author": "",
+    "sha256": "11de733bd4e7564aeec8e9d5c65fd878fe0e82add127fd358ecc6b0bf02b3ba3",
+    "dimensions": [
+      1024,
+      1024
+    ]
+  }
+]
