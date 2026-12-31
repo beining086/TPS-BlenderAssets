@@ -1,0 +1,1475 @@
+{
+  "asset": "Rasp 120 Hz animation extension",
+  "offline_only": true,
+  "unreal_editor_tested": false,
+  "fbx_full_sampling": {
+    "checked_in": "ufbx",
+    "sample_rate_hz": 120,
+    "animation_files": 54,
+    "bone_count": 55,
+    "animation_frames": 10218,
+    "total_key_timestamps": 5057910,
+    "max_time_error_seconds": 2.165150866196751e-11,
+    "max_reference_matrix_error": 0.0,
+    "max_joint_position_error_cm": 0.0011207065475897513,
+    "max_rotation_matrix_error": 2.0528815503600972e-05,
+    "min_z_cm": {
+      "game": 0.0029275063425302505,
+      "lod1": 0.005796931684017181,
+      "lod2": 0.005796931684017181
+    }
+  },
+  "blender_reimport": {
+    "blender": "4.3.2",
+    "files": 54,
+    "fps": 120,
+    "frames": 10218,
+    "checks": 270,
+    "max_rest_matrix_error": 0.0001678466796875,
+    "max_unanimated_pose_error": 0.0001220703125,
+    "max_position_error_cm": 0.0008034441348026779,
+    "max_rotation_matrix_error": 2.0768353610922663e-05,
+    "max_main_mesh_bone_error": 0.0002288818359375
+  },
+  "pre_export": {
+    "source_keys": 2595,
+    "source_key_step": 4,
+    "original_keys_identical": true,
+    "non_leg_tracks_match_parent_local_interpolation": true,
+    "clips_with_foot_corrections": 42,
+    "clips_resampled_only": 12,
+    "vertices_by_lod": {
+      "game": 57678,
+      "lod1": 26024,
+      "lod2": 11824
+    },
+    "vertices_checked": {
+      "game": 589353804,
+      "lod1": 265913232,
+      "lod2": 120817632
+    },
+    "max_leg_joint_offset_from_interpolated_path_cm": 0.8342959178263439,
+    "pounce_left_foot_samples_124_to_128_cm": {
+      "before": [
+        0.14435315132141113,
+        -0.39723631739616394,
+        -0.5760345458984375,
+        -0.3966083824634552,
+        0.12407577037811279
+      ],
+      "after": [
+        0.14435315132141113,
+        0.13928377628326416,
+        0.13421446084976196,
+        0.12914514541625977,
+        0.12407577037811279
+      ]
+    }
+  },
+  "clips": [
+    {
+      "file": "AS_Rasp_Idle_120.fbx",
+      "frames": 577,
+      "duration_seconds": 4.8,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 285615,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025138741412996204,
+      "max_rotation_matrix_error": 2.5426907307446456e-06,
+      "min_z_cm": {
+        "game": 0.012798608280718327,
+        "lod1": 0.015721997246146202,
+        "lod2": 0.015721997246146202
+      },
+      "blender_checked_samples": [
+        0,
+        193,
+        288,
+        432,
+        576
+      ],
+      "blender_position_error_cm": 0.00023004467634733607
+    },
+    {
+      "file": "AS_Rasp_IdleAlert_120.fbx",
+      "frames": 297,
+      "duration_seconds": 2.466666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 147015,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002567945947593254,
+      "max_rotation_matrix_error": 3.664616670423504e-06,
+      "min_z_cm": {
+        "game": 0.012308100238442421,
+        "lod1": 0.015231150202453136,
+        "lod2": 0.015231150202453136
+      },
+      "blender_checked_samples": [
+        0,
+        100,
+        148,
+        222,
+        296
+      ],
+      "blender_position_error_cm": 0.00025773617548138084
+    },
+    {
+      "file": "AS_Rasp_Listen_120.fbx",
+      "frames": 277,
+      "duration_seconds": 2.2999999999783487,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 137115,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002534196626613029,
+      "max_rotation_matrix_error": 2.552844414582811e-06,
+      "min_z_cm": {
+        "game": 0.011940617114305496,
+        "lod1": 0.014864630065858364,
+        "lod2": 0.014864630065858364
+      },
+      "blender_checked_samples": [
+        0,
+        93,
+        138,
+        207,
+        276
+      ],
+      "blender_position_error_cm": 0.0002269227918963158
+    },
+    {
+      "file": "AS_Rasp_Roar_120.fbx",
+      "frames": 325,
+      "duration_seconds": 2.7,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 160875,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002616518289289235,
+      "max_rotation_matrix_error": 4.768026974757977e-06,
+      "min_z_cm": {
+        "game": 0.00426628440618515,
+        "lod1": 0.0071891071274876595,
+        "lod2": 0.0071891071274876595
+      },
+      "blender_checked_samples": [
+        0,
+        109,
+        162,
+        243,
+        324
+      ],
+      "blender_position_error_cm": 0.00024315587250039805
+    },
+    {
+      "file": "AS_Rasp_Walk_120.fbx",
+      "frames": 177,
+      "duration_seconds": 1.4666666666450152,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 87615,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.000272470353320955,
+      "max_rotation_matrix_error": 4.566629322022564e-06,
+      "min_z_cm": {
+        "game": 0.0033796485513448715,
+        "lod1": 0.006410135887563229,
+        "lod2": 0.006410135887563229
+      },
+      "blender_checked_samples": [
+        0,
+        60,
+        88,
+        132,
+        176
+      ],
+      "blender_position_error_cm": 0.0003068871132618332
+    },
+    {
+      "file": "AS_Rasp_Walk_RM_120.fbx",
+      "frames": 177,
+      "duration_seconds": 1.4666666666450152,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 87615,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00028551907968577255,
+      "max_rotation_matrix_error": 4.566629322022564e-06,
+      "min_z_cm": {
+        "game": 0.0033805661369115114,
+        "lod1": 0.006397610530257225,
+        "lod2": 0.006397610530257225
+      },
+      "blender_checked_samples": [
+        0,
+        60,
+        88,
+        132,
+        176
+      ],
+      "blender_position_error_cm": 0.0003086019522917246
+    },
+    {
+      "file": "AS_Rasp_Limp_120.fbx",
+      "frames": 225,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 111375,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002526579043298216,
+      "max_rotation_matrix_error": 5.425850705620405e-06,
+      "min_z_cm": {
+        "game": 0.0029480895027518272,
+        "lod1": 0.005948089994490147,
+        "lod2": 0.005948089994490147
+      },
+      "blender_checked_samples": [
+        0,
+        76,
+        112,
+        168,
+        224
+      ],
+      "blender_position_error_cm": 0.0003505186035001719
+    },
+    {
+      "file": "AS_Rasp_Limp_RM_120.fbx",
+      "frames": 225,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 111375,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00028075956057400903,
+      "max_rotation_matrix_error": 5.425850705620405e-06,
+      "min_z_cm": {
+        "game": 0.0029467446729540825,
+        "lod1": 0.005946745164692402,
+        "lod2": 0.005946745164692402
+      },
+      "blender_checked_samples": [
+        0,
+        76,
+        112,
+        168,
+        224
+      ],
+      "blender_position_error_cm": 0.00035265232645696526
+    },
+    {
+      "file": "AS_Rasp_Backpedal_120.fbx",
+      "frames": 161,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 79695,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00026188320320864395,
+      "max_rotation_matrix_error": 4.729944561021604e-06,
+      "min_z_cm": {
+        "game": 0.002985631115734577,
+        "lod1": 0.005943457596004009,
+        "lod2": 0.005943457596004009
+      },
+      "blender_checked_samples": [
+        0,
+        54,
+        80,
+        120,
+        160
+      ],
+      "blender_position_error_cm": 0.0002631306123959386
+    },
+    {
+      "file": "AS_Rasp_Backpedal_RM_120.fbx",
+      "frames": 161,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 79695,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.000254999137614461,
+      "max_rotation_matrix_error": 4.729944561021604e-06,
+      "min_z_cm": {
+        "game": 0.0029783938080072403,
+        "lod1": 0.005939074791967869,
+        "lod2": 0.005939074791967869
+      },
+      "blender_checked_samples": [
+        0,
+        54,
+        80,
+        120,
+        160
+      ],
+      "blender_position_error_cm": 0.00026353703800367973
+    },
+    {
+      "file": "AS_Rasp_StrafeLeft_120.fbx",
+      "frames": 121,
+      "duration_seconds": 1.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 59895,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003361578672492643,
+      "max_rotation_matrix_error": 5.230723878063559e-06,
+      "min_z_cm": {
+        "game": 0.0037401453591883183,
+        "lod1": 0.00805715098977089,
+        "lod2": 0.00805715098977089
+      },
+      "blender_checked_samples": [
+        0,
+        41,
+        60,
+        90,
+        120
+      ],
+      "blender_position_error_cm": 0.00047615259446079047
+    },
+    {
+      "file": "AS_Rasp_StrafeLeft_RM_120.fbx",
+      "frames": 121,
+      "duration_seconds": 1.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 59895,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00033142155244219196,
+      "max_rotation_matrix_error": 5.230723878063559e-06,
+      "min_z_cm": {
+        "game": 0.0037359120324254036,
+        "lod1": 0.008046383038163185,
+        "lod2": 0.008046383038163185
+      },
+      "blender_checked_samples": [
+        0,
+        41,
+        60,
+        90,
+        120
+      ],
+      "blender_position_error_cm": 0.000481803492802506
+    },
+    {
+      "file": "AS_Rasp_StrafeRight_120.fbx",
+      "frames": 121,
+      "duration_seconds": 1.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 59895,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00033575254161080995,
+      "max_rotation_matrix_error": 4.844145661653254e-06,
+      "min_z_cm": {
+        "game": 0.004394735209643841,
+        "lod1": 0.007420108653604984,
+        "lod2": 0.007420108653604984
+      },
+      "blender_checked_samples": [
+        0,
+        41,
+        60,
+        90,
+        120
+      ],
+      "blender_position_error_cm": 0.0004661444618445419
+    },
+    {
+      "file": "AS_Rasp_StrafeRight_RM_120.fbx",
+      "frames": 121,
+      "duration_seconds": 1.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 59895,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003319945969333151,
+      "max_rotation_matrix_error": 4.844145661653254e-06,
+      "min_z_cm": {
+        "game": 0.00439607584849,
+        "lod1": 0.007411918602883816,
+        "lod2": 0.007411918602883816
+      },
+      "blender_checked_samples": [
+        0,
+        41,
+        60,
+        90,
+        120
+      ],
+      "blender_position_error_cm": 0.0004661444618445419
+    },
+    {
+      "file": "AS_Rasp_Run_120.fbx",
+      "frames": 97,
+      "duration_seconds": 0.8,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 48015,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00043216600509344476,
+      "max_rotation_matrix_error": 9.387653822051645e-06,
+      "min_z_cm": {
+        "game": 0.012964149937033653,
+        "lod1": 0.01588699035346508,
+        "lod2": 0.01588699035346508
+      },
+      "blender_checked_samples": [
+        0,
+        2,
+        48,
+        72,
+        96
+      ],
+      "blender_position_error_cm": 0.00043600754910128086
+    },
+    {
+      "file": "AS_Rasp_Run_RM_120.fbx",
+      "frames": 97,
+      "duration_seconds": 0.8,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 48015,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00043903725440552733,
+      "max_rotation_matrix_error": 9.387653822051645e-06,
+      "min_z_cm": {
+        "game": 0.012936487793922424,
+        "lod1": 0.01585932821035385,
+        "lod2": 0.01585932821035385
+      },
+      "blender_checked_samples": [
+        0,
+        2,
+        48,
+        72,
+        96
+      ],
+      "blender_position_error_cm": 0.00044801569433346096
+    },
+    {
+      "file": "AS_Rasp_RushLow_120.fbx",
+      "frames": 89,
+      "duration_seconds": 0.7333333333116818,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 44055,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005014106522435878,
+      "max_rotation_matrix_error": 9.200877200798985e-06,
+      "min_z_cm": {
+        "game": 0.012917405925691128,
+        "lod1": 0.01583995670080185,
+        "lod2": 0.01583995670080185
+      },
+      "blender_checked_samples": [
+        0,
+        2,
+        44,
+        66,
+        88
+      ],
+      "blender_position_error_cm": 0.0004600198112603515
+    },
+    {
+      "file": "AS_Rasp_RushLow_RM_120.fbx",
+      "frames": 89,
+      "duration_seconds": 0.7333333333116818,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 44055,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005193770682035088,
+      "max_rotation_matrix_error": 9.200877200798985e-06,
+      "min_z_cm": {
+        "game": 0.012911679223179817,
+        "lod1": 0.01583523117005825,
+        "lod2": 0.01583523117005825
+      },
+      "blender_checked_samples": [
+        0,
+        2,
+        44,
+        66,
+        88
+      ],
+      "blender_position_error_cm": 0.00046702998581273834
+    },
+    {
+      "file": "AS_Rasp_TurnLeft90_120.fbx",
+      "frames": 141,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 69795,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003611376937759794,
+      "max_rotation_matrix_error": 5.032103240321106e-06,
+      "min_z_cm": {
+        "game": 0.004780662711709738,
+        "lod1": 0.008061576634645462,
+        "lod2": 0.008061576634645462
+      },
+      "blender_checked_samples": [
+        0,
+        48,
+        70,
+        105,
+        140
+      ],
+      "blender_position_error_cm": 0.0003076431397011184
+    },
+    {
+      "file": "AS_Rasp_TurnLeft90_RM_120.fbx",
+      "frames": 141,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 69795,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003710988128925402,
+      "max_rotation_matrix_error": 4.952610712316563e-06,
+      "min_z_cm": {
+        "game": 0.004796855617314577,
+        "lod1": 0.008061576634645462,
+        "lod2": 0.008061576634645462
+      },
+      "blender_checked_samples": [
+        0,
+        48,
+        70,
+        105,
+        140
+      ],
+      "blender_position_error_cm": 0.00031535231772548874
+    },
+    {
+      "file": "AS_Rasp_TurnRight90_120.fbx",
+      "frames": 141,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 69795,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003391323685969676,
+      "max_rotation_matrix_error": 5.300472423308555e-06,
+      "min_z_cm": {
+        "game": 0.004258450586348772,
+        "lod1": 0.009678194299340248,
+        "lod2": 0.009678194299340248
+      },
+      "blender_checked_samples": [
+        0,
+        48,
+        70,
+        105,
+        140
+      ],
+      "blender_position_error_cm": 0.0003499567439690507
+    },
+    {
+      "file": "AS_Rasp_TurnRight90_RM_120.fbx",
+      "frames": 141,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 69795,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00033916397482279667,
+      "max_rotation_matrix_error": 5.137034004509822e-06,
+      "min_z_cm": {
+        "game": 0.004246149677783251,
+        "lod1": 0.009678194299340248,
+        "lod2": 0.009678194299340248
+      },
+      "blender_checked_samples": [
+        0,
+        48,
+        70,
+        105,
+        140
+      ],
+      "blender_position_error_cm": 0.0003417482832693119
+    },
+    {
+      "file": "AS_Rasp_WalkStart_120.fbx",
+      "frames": 73,
+      "duration_seconds": 0.6,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 36135,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00030353360421779573,
+      "max_rotation_matrix_error": 5.798946163773633e-06,
+      "min_z_cm": {
+        "game": 0.003047976642847061,
+        "lod1": 0.005979402922093868,
+        "lod2": 0.005979402922093868
+      },
+      "blender_checked_samples": [
+        0,
+        25,
+        36,
+        54,
+        72
+      ],
+      "blender_position_error_cm": 0.0003152667161921755
+    },
+    {
+      "file": "AS_Rasp_WalkStart_RM_120.fbx",
+      "frames": 73,
+      "duration_seconds": 0.6,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 36135,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003076702327000667,
+      "max_rotation_matrix_error": 5.798946163773633e-06,
+      "min_z_cm": {
+        "game": 0.003057146444916725,
+        "lod1": 0.005988572724163532,
+        "lod2": 0.005988572724163532
+      },
+      "blender_checked_samples": [
+        0,
+        25,
+        36,
+        54,
+        72
+      ],
+      "blender_position_error_cm": 0.0003113225605325098
+    },
+    {
+      "file": "AS_Rasp_WalkStop_120.fbx",
+      "frames": 85,
+      "duration_seconds": 0.6999999999783485,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 42075,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00026511003932690305,
+      "max_rotation_matrix_error": 6.1141935947250925e-06,
+      "min_z_cm": {
+        "game": 0.006393079645931721,
+        "lod1": 0.011034148745238781,
+        "lod2": 0.011034148745238781
+      },
+      "blender_checked_samples": [
+        0,
+        29,
+        42,
+        63,
+        84
+      ],
+      "blender_position_error_cm": 0.0003500793303947711
+    },
+    {
+      "file": "AS_Rasp_WalkStop_RM_120.fbx",
+      "frames": 85,
+      "duration_seconds": 0.6999999999783485,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 42075,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025816236221618656,
+      "max_rotation_matrix_error": 6.1141935947250925e-06,
+      "min_z_cm": {
+        "game": 0.00639255391433835,
+        "lod1": 0.011032233014702797,
+        "lod2": 0.011032233014702797
+      },
+      "blender_checked_samples": [
+        0,
+        29,
+        42,
+        63,
+        84
+      ],
+      "blender_position_error_cm": 0.0003504528967329067
+    },
+    {
+      "file": "AS_Rasp_SwipeRight_120.fbx",
+      "frames": 209,
+      "duration_seconds": 1.7333333333333334,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 103455,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002818208006056798,
+      "max_rotation_matrix_error": 5.3405479369939e-06,
+      "min_z_cm": {
+        "game": 0.0029275063425302505,
+        "lod1": 0.006481088697910309,
+        "lod2": 0.006481088697910309
+      },
+      "blender_checked_samples": [
+        0,
+        70,
+        104,
+        156,
+        208
+      ],
+      "blender_position_error_cm": 0.00036721252149807986
+    },
+    {
+      "file": "AS_Rasp_RakeLow_120.fbx",
+      "frames": 189,
+      "duration_seconds": 1.5666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 93555,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00029979667652813333,
+      "max_rotation_matrix_error": 7.873808104214008e-06,
+      "min_z_cm": {
+        "game": 0.002944669686257839,
+        "lod1": 0.005796931684017181,
+        "lod2": 0.005796931684017181
+      },
+      "blender_checked_samples": [
+        0,
+        64,
+        94,
+        141,
+        188
+      ],
+      "blender_position_error_cm": 0.00026648230434760697
+    },
+    {
+      "file": "AS_Rasp_DoubleRend_120.fbx",
+      "frames": 257,
+      "duration_seconds": 2.1333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 127215,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003015859002514826,
+      "max_rotation_matrix_error": 6.886771885400433e-06,
+      "min_z_cm": {
+        "game": 0.0031826840713620186,
+        "lod1": 0.006096287630498409,
+        "lod2": 0.006096287630498409
+      },
+      "blender_checked_samples": [
+        0,
+        86,
+        128,
+        192,
+        256
+      ],
+      "blender_position_error_cm": 0.00030367295650907746
+    },
+    {
+      "file": "AS_Rasp_OverheadCrush_120.fbx",
+      "frames": 285,
+      "duration_seconds": 2.3666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 141075,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003798159621741822,
+      "max_rotation_matrix_error": 9.799578449626312e-06,
+      "min_z_cm": {
+        "game": 0.0033181377220898867,
+        "lod1": 0.006275038234889507,
+        "lod2": 0.006275038234889507
+      },
+      "blender_checked_samples": [
+        0,
+        138,
+        142,
+        213,
+        284
+      ],
+      "blender_position_error_cm": 0.0004183167410715473
+    },
+    {
+      "file": "AS_Rasp_LungeBite_120.fbx",
+      "frames": 225,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 111375,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005945802299358383,
+      "max_rotation_matrix_error": 6.89613567697589e-06,
+      "min_z_cm": {
+        "game": 0.003275923430919647,
+        "lod1": 0.006182429380714893,
+        "lod2": 0.006182429380714893
+      },
+      "blender_checked_samples": [
+        0,
+        70,
+        112,
+        168,
+        224
+      ],
+      "blender_position_error_cm": 0.0003887381512445998
+    },
+    {
+      "file": "AS_Rasp_LungeBite_RM_120.fbx",
+      "frames": 225,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 111375,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005832273579678226,
+      "max_rotation_matrix_error": 6.89613567697589e-06,
+      "min_z_cm": {
+        "game": 0.003275923430919647,
+        "lod1": 0.006182429380714893,
+        "lod2": 0.006182429380714893
+      },
+      "blender_checked_samples": [
+        0,
+        70,
+        112,
+        168,
+        224
+      ],
+      "blender_position_error_cm": 0.00039377422865647993
+    },
+    {
+      "file": "AS_Rasp_Pounce_120.fbx",
+      "frames": 281,
+      "duration_seconds": 2.3333333333333335,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 139095,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005352213121532709,
+      "max_rotation_matrix_error": 1.1031082083584609e-05,
+      "min_z_cm": {
+        "game": 0.0031170714646577835,
+        "lod1": 0.006050322204828262,
+        "lod2": 0.006050322204828262
+      },
+      "blender_checked_samples": [
+        0,
+        126,
+        140,
+        210,
+        280
+      ],
+      "blender_position_error_cm": 0.00040513727674073137
+    },
+    {
+      "file": "AS_Rasp_Pounce_RM_120.fbx",
+      "frames": 281,
+      "duration_seconds": 2.3333333333333335,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 139095,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005403412153153658,
+      "max_rotation_matrix_error": 1.1031082083584609e-05,
+      "min_z_cm": {
+        "game": 0.003125712275505066,
+        "lod1": 0.006058963015675545,
+        "lod2": 0.006058963015675545
+      },
+      "blender_checked_samples": [
+        0,
+        126,
+        140,
+        210,
+        280
+      ],
+      "blender_position_error_cm": 0.0004080794890388189
+    },
+    {
+      "file": "AS_Rasp_HitFront_120.fbx",
+      "frames": 101,
+      "duration_seconds": 0.8333333333333334,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 49995,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00027983954061338223,
+      "max_rotation_matrix_error": 3.865241585077062e-06,
+      "min_z_cm": {
+        "game": 0.004064313136041164,
+        "lod1": 0.007959792390465736,
+        "lod2": 0.007959792390465736
+      },
+      "blender_checked_samples": [
+        0,
+        34,
+        50,
+        75,
+        100
+      ],
+      "blender_position_error_cm": 0.00023361240469444585
+    },
+    {
+      "file": "AS_Rasp_HitBack_120.fbx",
+      "frames": 109,
+      "duration_seconds": 0.9,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 53955,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00023840885998557379,
+      "max_rotation_matrix_error": 4.133842321715764e-06,
+      "min_z_cm": {
+        "game": 0.003788578324019909,
+        "lod1": 0.006708155386149883,
+        "lod2": 0.006708155386149883
+      },
+      "blender_checked_samples": [
+        0,
+        37,
+        54,
+        81,
+        108
+      ],
+      "blender_position_error_cm": 0.00024974785492969847
+    },
+    {
+      "file": "AS_Rasp_HitLeft_120.fbx",
+      "frames": 105,
+      "duration_seconds": 0.8666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 51975,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002507030486439126,
+      "max_rotation_matrix_error": 3.787880642813768e-06,
+      "min_z_cm": {
+        "game": 0.004954841453582048,
+        "lod1": 0.008206546306610107,
+        "lod2": 0.008206546306610107
+      },
+      "blender_checked_samples": [
+        0,
+        36,
+        52,
+        78,
+        104
+      ],
+      "blender_position_error_cm": 0.000220021719405188
+    },
+    {
+      "file": "AS_Rasp_HitRight_120.fbx",
+      "frames": 105,
+      "duration_seconds": 0.8666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 51975,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002598527016067967,
+      "max_rotation_matrix_error": 4.307925628110887e-06,
+      "min_z_cm": {
+        "game": 0.005434192251414061,
+        "lod1": 0.008945990353822708,
+        "lod2": 0.008945990353822708
+      },
+      "blender_checked_samples": [
+        0,
+        36,
+        52,
+        78,
+        104
+      ],
+      "blender_position_error_cm": 0.0002447844796919615
+    },
+    {
+      "file": "AS_Rasp_HitHead_120.fbx",
+      "frames": 121,
+      "duration_seconds": 1.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 59895,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025718137157583183,
+      "max_rotation_matrix_error": 4.465845952039693e-06,
+      "min_z_cm": {
+        "game": 0.003521241247653961,
+        "lod1": 0.00644377525895834,
+        "lod2": 0.00644377525895834
+      },
+      "blender_checked_samples": [
+        0,
+        41,
+        60,
+        90,
+        120
+      ],
+      "blender_position_error_cm": 0.0002356214180550092
+    },
+    {
+      "file": "AS_Rasp_HitLegLeft_120.fbx",
+      "frames": 161,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 79695,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00047673068121851565,
+      "max_rotation_matrix_error": 8.770320956030808e-06,
+      "min_z_cm": {
+        "game": 0.003022107295691967,
+        "lod1": 0.005933488719165325,
+        "lod2": 0.005933488719165325
+      },
+      "blender_checked_samples": [
+        0,
+        54,
+        80,
+        120,
+        160
+      ],
+      "blender_position_error_cm": 0.00040457138784577064
+    },
+    {
+      "file": "AS_Rasp_HitLegRight_120.fbx",
+      "frames": 161,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 79695,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00044922082933828534,
+      "max_rotation_matrix_error": 8.957735520231935e-06,
+      "min_z_cm": {
+        "game": 0.002958540106192231,
+        "lod1": 0.007735071703791618,
+        "lod2": 0.007735071703791618
+      },
+      "blender_checked_samples": [
+        0,
+        54,
+        80,
+        120,
+        160
+      ],
+      "blender_position_error_cm": 0.0004916609960144548
+    },
+    {
+      "file": "AS_Rasp_StaggerBack_120.fbx",
+      "frames": 197,
+      "duration_seconds": 1.6333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 97515,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003554048363607415,
+      "max_rotation_matrix_error": 7.36759670638687e-06,
+      "min_z_cm": {
+        "game": 0.005337415263056755,
+        "lod1": 0.008746996521949768,
+        "lod2": 0.008746996521949768
+      },
+      "blender_checked_samples": [
+        0,
+        66,
+        98,
+        147,
+        196
+      ],
+      "blender_position_error_cm": 0.0003442461723454749
+    },
+    {
+      "file": "AS_Rasp_StaggerBack_RM_120.fbx",
+      "frames": 197,
+      "duration_seconds": 1.6333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 97515,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00035177887824532176,
+      "max_rotation_matrix_error": 7.36759670638687e-06,
+      "min_z_cm": {
+        "game": 0.0053296578116714954,
+        "lod1": 0.00875244103372097,
+        "lod2": 0.00875244103372097
+      },
+      "blender_checked_samples": [
+        0,
+        66,
+        98,
+        147,
+        196
+      ],
+      "blender_position_error_cm": 0.0003445653640254102
+    },
+    {
+      "file": "AS_Rasp_DeathBack_120.fbx",
+      "frames": 337,
+      "duration_seconds": 2.7999999999783487,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 166815,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005678310207883349,
+      "max_rotation_matrix_error": 1.4245757853581509e-05,
+      "min_z_cm": {
+        "game": 0.0031008501537144184,
+        "lod1": 0.007598730735480785,
+        "lod2": 0.007598730735480785
+      },
+      "blender_checked_samples": [
+        0,
+        113,
+        168,
+        252,
+        336
+      ],
+      "blender_position_error_cm": 0.0006550097740793015
+    },
+    {
+      "file": "AS_Rasp_DeathFront_120.fbx",
+      "frames": 361,
+      "duration_seconds": 3.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 178695,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005629987481123919,
+      "max_rotation_matrix_error": 1.054578202352996e-05,
+      "min_z_cm": {
+        "game": 0.0034351153299212456,
+        "lod1": 0.008233769796788692,
+        "lod2": 0.008233769796788692
+      },
+      "blender_checked_samples": [
+        0,
+        166,
+        180,
+        270,
+        360
+      ],
+      "blender_position_error_cm": 0.0006139821516692295
+    },
+    {
+      "file": "AS_Rasp_GetUpBack_120.fbx",
+      "frames": 285,
+      "duration_seconds": 2.3666666666666667,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 141075,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005275013886698609,
+      "max_rotation_matrix_error": 2.0528815503600972e-05,
+      "min_z_cm": {
+        "game": 0.0051590693183243275,
+        "lod1": 0.008077900856733322,
+        "lod2": 0.008077900856733322
+      },
+      "blender_checked_samples": [
+        0,
+        96,
+        142,
+        213,
+        284
+      ],
+      "blender_position_error_cm": 0.0006994297679625048
+    },
+    {
+      "file": "AS_Rasp_CrawlIdle_120.fbx",
+      "frames": 401,
+      "duration_seconds": 3.3333333333333335,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 198495,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005588652997075235,
+      "max_rotation_matrix_error": 7.981800048906251e-06,
+      "min_z_cm": {
+        "game": 0.04311078414320946,
+        "lod1": 0.04311078414320946,
+        "lod2": 0.10785790532827377
+      },
+      "blender_checked_samples": [
+        0,
+        134,
+        200,
+        300,
+        400
+      ],
+      "blender_position_error_cm": 0.0003991414960953481
+    },
+    {
+      "file": "AS_Rasp_Crawl_120.fbx",
+      "frames": 145,
+      "duration_seconds": 1.2,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 71775,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0011207065475897513,
+      "max_rotation_matrix_error": 1.7825559417816716e-05,
+      "min_z_cm": {
+        "game": 0.015199313871562481,
+        "lod1": 0.015199313871562481,
+        "lod2": 0.07981663942337036
+      },
+      "blender_checked_samples": [
+        0,
+        49,
+        72,
+        108,
+        144
+      ],
+      "blender_position_error_cm": 0.0007990162919251133
+    },
+    {
+      "file": "AS_Rasp_Crawl_RM_120.fbx",
+      "frames": 145,
+      "duration_seconds": 1.2,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 71775,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.001112986321741243,
+      "max_rotation_matrix_error": 1.7825559417816716e-05,
+      "min_z_cm": {
+        "game": 0.015181677415966988,
+        "lod1": 0.015181677415966988,
+        "lod2": 0.07981526851654053
+      },
+      "blender_checked_samples": [
+        0,
+        49,
+        72,
+        108,
+        144
+      ],
+      "blender_position_error_cm": 0.0008034441348026779
+    },
+    {
+      "file": "AS_Rasp_DropToCrawl_120.fbx",
+      "frames": 137,
+      "duration_seconds": 1.1333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 67815,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005487425331757506,
+      "max_rotation_matrix_error": 1.3171056913230395e-05,
+      "min_z_cm": {
+        "game": 0.007806575391441584,
+        "lod1": 0.010749170556664467,
+        "lod2": 0.010749170556664467
+      },
+      "blender_checked_samples": [
+        0,
+        46,
+        68,
+        102,
+        136
+      ],
+      "blender_position_error_cm": 0.00041080049950932795
+    },
+    {
+      "file": "AS_Rasp_RiseFromCrawl_120.fbx",
+      "frames": 173,
+      "duration_seconds": 1.4333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 85635,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005355489367331439,
+      "max_rotation_matrix_error": 1.1790116211218837e-05,
+      "min_z_cm": {
+        "game": 0.005901606287807226,
+        "lod1": 0.010506941005587578,
+        "lod2": 0.010506941005587578
+      },
+      "blender_checked_samples": [
+        0,
+        58,
+        86,
+        129,
+        172
+      ],
+      "blender_position_error_cm": 0.00039656352855249957
+    },
+    {
+      "file": "AS_Rasp_CrawlRake_120.fbx",
+      "frames": 173,
+      "duration_seconds": 1.4333333333333333,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 85635,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005728702908819951,
+      "max_rotation_matrix_error": 1.1145286561736745e-05,
+      "min_z_cm": {
+        "game": 0.011263582855463028,
+        "lod1": 0.011263582855463028,
+        "lod2": 0.06753583997488022
+      },
+      "blender_checked_samples": [
+        0,
+        58,
+        86,
+        129,
+        172
+      ],
+      "blender_position_error_cm": 0.00041404059053997257
+    },
+    {
+      "file": "AS_Rasp_DeathCrawl_120.fbx",
+      "frames": 241,
+      "duration_seconds": 2.0,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 119295,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005390890843948873,
+      "max_rotation_matrix_error": 1.0761774081574638e-05,
+      "min_z_cm": {
+        "game": 0.008733749389648438,
+        "lod1": 0.008733749389648438,
+        "lod2": 0.008733749389648438
+      },
+      "blender_checked_samples": [
+        0,
+        58,
+        120,
+        180,
+        240
+      ],
+      "blender_position_error_cm": 0.0004618161044633734
+    },
+    {
+      "file": "AS_Rasp_GetUpFront_120.fbx",
+      "frames": 273,
+      "duration_seconds": 2.2666666666666666,
+      "fps": 120,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 135135,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005571395462295834,
+      "max_rotation_matrix_error": 1.0938620128964072e-05,
+      "min_z_cm": {
+        "game": 0.006520867347717285,
+        "lod1": 0.0066280364990234375,
+        "lod2": 0.0066280364990234375
+      },
+      "blender_checked_samples": [
+        0,
+        102,
+        136,
+        204,
+        272
+      ],
+      "blender_position_error_cm": 0.0004947666338411495
+    }
+  ]
+}

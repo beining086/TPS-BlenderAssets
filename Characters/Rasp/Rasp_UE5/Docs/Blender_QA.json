@@ -1,0 +1,15 @@
+{
+  "blender": "4.3.2",
+  "mesh_vertices": 57678,
+  "blend": {
+    "max_vertex_error_cm": 0.0006933258192915192,
+    "packed_images": 4,
+    "actions": 54,
+    "verified_frames_per_action": 5
+  },
+  "fbx": {
+    "max_vertex_error_cm": 0.0008611235496274694,
+    "actions": 54,
+    "verified_frames_per_action": 5
+  }
+}

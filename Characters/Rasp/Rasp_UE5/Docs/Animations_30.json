@@ -1,0 +1,2443 @@
+{
+  "character": "Rasp",
+  "space": "UE character local frame. X forward, Y right, Z up, centimetres. Yaw positive to the right.",
+  "timing": "Zero-based samples. Hit windows include the last_frame_inclusive and exclude end_s_exclusive.",
+  "notes": "The movement_reference values give travel at the authored rate for the RM clip or equivalent gameplay travel for its in-place counterpart.",
+  "clips": [
+    {
+      "asset": "AS_Rasp_Idle",
+      "file": "Animations/Idle/AS_Rasp_Idle.fbx",
+      "label": "喘息与痉挛",
+      "group": "Idle",
+      "rate_hz": 30,
+      "samples": 145,
+      "duration_s": 4.8,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Exhale",
+          "start_frame": 35,
+          "start_s": 1.1666666666666667
+        },
+        {
+          "event": "Spasm",
+          "start_frame": 103,
+          "start_s": 3.433333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_IdleAlert",
+      "file": "Animations/Idle/AS_Rasp_IdleAlert.fbx",
+      "label": "戒备喘息",
+      "group": "Idle",
+      "rate_hz": 30,
+      "samples": 75,
+      "duration_s": 2.466666666666667,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": []
+    },
+    {
+      "asset": "AS_Rasp_Listen",
+      "file": "Animations/Idle/AS_Rasp_Listen.fbx",
+      "label": "循声偏头",
+      "group": "Idle",
+      "rate_hz": 30,
+      "samples": 70,
+      "duration_s": 2.3,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "ListenLeft",
+          "start_frame": 10,
+          "start_s": 0.3333333333333333
+        },
+        {
+          "event": "ListenRight",
+          "start_frame": 41,
+          "start_s": 1.3666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Roar",
+      "file": "Animations/Special/AS_Rasp_Roar.fbx",
+      "label": "提气嘶吼",
+      "group": "Special",
+      "rate_hz": 30,
+      "samples": 82,
+      "duration_s": 2.7,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "Roar",
+          "start_frame": 27,
+          "start_s": 0.9,
+          "last_frame_inclusive": 54,
+          "end_s_exclusive": 1.8333333333333333,
+          "effector": null
+        },
+        {
+          "event": "Exhale",
+          "start_frame": 55,
+          "start_s": 1.8333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Walk",
+      "file": "Animations/Locomotion/AS_Rasp_Walk.fbx",
+      "label": "蹒跚前行",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 45,
+      "duration_s": 1.4666666666666666,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 89.318,
+      "movement_reference_cm": [
+        131.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 22,
+          "start_s": 0.7333333333333333
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 28,
+          "start_s": 0.9333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Walk_RM",
+      "file": "Animations/Locomotion/AS_Rasp_Walk_RM.fbx",
+      "label": "蹒跚前行（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 45,
+      "duration_s": 1.4666666666666666,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        131.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 89.318,
+      "movement_reference_cm": [
+        131.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 22,
+          "start_s": 0.7333333333333333
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 28,
+          "start_s": 0.9333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Limp",
+      "file": "Animations/Locomotion/AS_Rasp_Limp.fbx",
+      "label": "右腿拖行",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 57,
+      "duration_s": 1.8666666666666667,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 46.607,
+      "movement_reference_cm": [
+        87.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 30,
+          "start_s": 1.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 44,
+          "start_s": 1.4666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Limp_RM",
+      "file": "Animations/Locomotion/AS_Rasp_Limp_RM.fbx",
+      "label": "右腿拖行（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 57,
+      "duration_s": 1.8666666666666667,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        87.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 46.607,
+      "movement_reference_cm": [
+        87.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 30,
+          "start_s": 1.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 44,
+          "start_s": 1.4666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Backpedal",
+      "file": "Animations/Locomotion/AS_Rasp_Backpedal.fbx",
+      "label": "倒退",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 41,
+      "duration_s": 1.3333333333333333,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 70.5,
+      "movement_reference_cm": [
+        -94.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 26,
+          "start_s": 0.8666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Backpedal_RM",
+      "file": "Animations/Locomotion/AS_Rasp_Backpedal_RM.fbx",
+      "label": "倒退（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 41,
+      "duration_s": 1.3333333333333333,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        -94.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 70.5,
+      "movement_reference_cm": [
+        -94.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 26,
+          "start_s": 0.8666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_StrafeLeft",
+      "file": "Animations/Locomotion/AS_Rasp_StrafeLeft.fbx",
+      "label": "向左侧移",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 31,
+      "duration_s": 1.0,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 64.0,
+      "movement_reference_cm": [
+        0,
+        -64.0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 3,
+          "start_s": 0.1
+        },
+        {
+          "event": "FootR",
+          "start_frame": 15,
+          "start_s": 0.5
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 18,
+          "start_s": 0.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_StrafeLeft_RM",
+      "file": "Animations/Locomotion/AS_Rasp_StrafeLeft_RM.fbx",
+      "label": "向左侧移（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 31,
+      "duration_s": 1.0,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        -64.0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 64.0,
+      "movement_reference_cm": [
+        0,
+        -64.0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 3,
+          "start_s": 0.1
+        },
+        {
+          "event": "FootR",
+          "start_frame": 15,
+          "start_s": 0.5
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 18,
+          "start_s": 0.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_StrafeRight",
+      "file": "Animations/Locomotion/AS_Rasp_StrafeRight.fbx",
+      "label": "向右侧移",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 31,
+      "duration_s": 1.0,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 64.0,
+      "movement_reference_cm": [
+        0,
+        64.0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 3,
+          "start_s": 0.1
+        },
+        {
+          "event": "FootL",
+          "start_frame": 15,
+          "start_s": 0.5
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 18,
+          "start_s": 0.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_StrafeRight_RM",
+      "file": "Animations/Locomotion/AS_Rasp_StrafeRight_RM.fbx",
+      "label": "向右侧移（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 31,
+      "duration_s": 1.0,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        64.0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 64.0,
+      "movement_reference_cm": [
+        0,
+        64.0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 3,
+          "start_s": 0.1
+        },
+        {
+          "event": "FootL",
+          "start_frame": 15,
+          "start_s": 0.5
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 18,
+          "start_s": 0.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Run",
+      "file": "Animations/Locomotion/AS_Rasp_Run.fbx",
+      "label": "急奔",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 25,
+      "duration_s": 0.8,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 355.0,
+      "movement_reference_cm": [
+        284.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "FootR",
+          "start_frame": 12,
+          "start_s": 0.4
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Run_RM",
+      "file": "Animations/Locomotion/AS_Rasp_Run_RM.fbx",
+      "label": "急奔（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 25,
+      "duration_s": 0.8,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        284.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 355.0,
+      "movement_reference_cm": [
+        284.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "FootR",
+          "start_frame": 12,
+          "start_s": 0.4
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_RushLow",
+      "file": "Animations/Locomotion/AS_Rasp_RushLow.fbx",
+      "label": "低伏追逐",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 23,
+      "duration_s": 0.7333333333333333,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 332.727,
+      "movement_reference_cm": [
+        244.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "FootR",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_RushLow_RM",
+      "file": "Animations/Locomotion/AS_Rasp_RushLow_RM.fbx",
+      "label": "低伏追逐（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 23,
+      "duration_s": 0.7333333333333333,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        244.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 332.727,
+      "movement_reference_cm": [
+        244.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootLLift",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "FootR",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        },
+        {
+          "event": "FootRLift",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_TurnLeft90",
+      "file": "Animations/Locomotion/AS_Rasp_TurnLeft90.fbx",
+      "label": "左转九十度",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 36,
+      "duration_s": 1.1666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": -90.0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        },
+        {
+          "event": "FootR",
+          "start_frame": 30,
+          "start_s": 1.0
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_TurnLeft90_RM",
+      "file": "Animations/Locomotion/AS_Rasp_TurnLeft90_RM.fbx",
+      "label": "左转九十度（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 36,
+      "duration_s": 1.1666666666666667,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": -90.0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": -90.0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        },
+        {
+          "event": "FootR",
+          "start_frame": 30,
+          "start_s": 1.0
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_TurnRight90",
+      "file": "Animations/Locomotion/AS_Rasp_TurnRight90.fbx",
+      "label": "右转九十度",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 36,
+      "duration_s": 1.1666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 90.0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        },
+        {
+          "event": "FootL",
+          "start_frame": 30,
+          "start_s": 1.0
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_TurnRight90_RM",
+      "file": "Animations/Locomotion/AS_Rasp_TurnRight90_RM.fbx",
+      "label": "右转九十度（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 36,
+      "duration_s": 1.1666666666666667,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 90.0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 90.0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        },
+        {
+          "event": "FootL",
+          "start_frame": 30,
+          "start_s": 1.0
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_WalkStart",
+      "file": "Animations/Locomotion/AS_Rasp_WalkStart.fbx",
+      "label": "起步",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 19,
+      "duration_s": 0.6,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        15.58,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 18,
+          "start_s": 0.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_WalkStart_RM",
+      "file": "Animations/Locomotion/AS_Rasp_WalkStart_RM.fbx",
+      "label": "起步（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 19,
+      "duration_s": 0.6,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        15.58,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        15.58,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootL",
+          "start_frame": 18,
+          "start_s": 0.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_WalkStop",
+      "file": "Animations/Locomotion/AS_Rasp_WalkStop.fbx",
+      "label": "停步",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 22,
+      "duration_s": 0.7,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        32.92,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_WalkStop_RM",
+      "file": "Animations/Locomotion/AS_Rasp_WalkStop_RM.fbx",
+      "label": "停步（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 22,
+      "duration_s": 0.7,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        32.92,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        32.92,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_SwipeRight",
+      "file": "Animations/Attack/AS_Rasp_SwipeRight.fbx",
+      "label": "右臂高扫",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 53,
+      "duration_s": 1.7333333333333334,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 6,
+          "start_s": 0.2
+        },
+        {
+          "event": "Release",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        },
+        {
+          "event": "Hit",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666,
+          "last_frame_inclusive": 25,
+          "end_s_exclusive": 0.8666666666666667,
+          "effector": "Right"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "FootL",
+          "start_frame": 44,
+          "start_s": 1.4666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_RakeLow",
+      "file": "Animations/Attack/AS_Rasp_RakeLow.fbx",
+      "label": "左臂低掠",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 48,
+      "duration_s": 1.5666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "Release",
+          "start_frame": 16,
+          "start_s": 0.5333333333333333
+        },
+        {
+          "event": "Hit",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333,
+          "last_frame_inclusive": 24,
+          "end_s_exclusive": 0.8333333333333334,
+          "effector": "Left"
+        },
+        {
+          "event": "FootR",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "FootR",
+          "start_frame": 41,
+          "start_s": 1.3666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_DoubleRend",
+      "file": "Animations/Attack/AS_Rasp_DoubleRend.fbx",
+      "label": "高低连撕",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 65,
+      "duration_s": 2.1333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 5,
+          "start_s": 0.16666666666666666
+        },
+        {
+          "event": "Release",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        },
+        {
+          "event": "Hit",
+          "start_frame": 14,
+          "start_s": 0.4666666666666667,
+          "last_frame_inclusive": 18,
+          "end_s_exclusive": 0.6333333333333333,
+          "effector": "Right"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 16,
+          "start_s": 0.5333333333333333
+        },
+        {
+          "event": "Release",
+          "start_frame": 27,
+          "start_s": 0.9
+        },
+        {
+          "event": "Hit",
+          "start_frame": 31,
+          "start_s": 1.0333333333333334,
+          "last_frame_inclusive": 35,
+          "end_s_exclusive": 1.2,
+          "effector": "Left"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 53,
+          "start_s": 1.7666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_OverheadCrush",
+      "file": "Animations/Attack/AS_Rasp_OverheadCrush.fbx",
+      "label": "蓄力砸击",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 72,
+      "duration_s": 2.3666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 8,
+          "start_s": 0.26666666666666666
+        },
+        {
+          "event": "Release",
+          "start_frame": 29,
+          "start_s": 0.9666666666666667
+        },
+        {
+          "event": "FootL",
+          "start_frame": 33,
+          "start_s": 1.1
+        },
+        {
+          "event": "Hit",
+          "start_frame": 33,
+          "start_s": 1.1,
+          "last_frame_inclusive": 39,
+          "end_s_exclusive": 1.3333333333333333,
+          "effector": "Right"
+        },
+        {
+          "event": "GroundImpact",
+          "start_frame": 38,
+          "start_s": 1.2666666666666666
+        },
+        {
+          "event": "FootL",
+          "start_frame": 62,
+          "start_s": 2.066666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_LungeBite",
+      "file": "Animations/Attack/AS_Rasp_LungeBite.fbx",
+      "label": "突进噬咬",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 57,
+      "duration_s": 1.8666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        106.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 4,
+          "start_s": 0.13333333333333333
+        },
+        {
+          "event": "Release",
+          "start_frame": 12,
+          "start_s": 0.4
+        },
+        {
+          "event": "Hit",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333,
+          "last_frame_inclusive": 23,
+          "end_s_exclusive": 0.8,
+          "effector": "Mouth"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "BiteClose",
+          "start_frame": 22,
+          "start_s": 0.7333333333333333
+        },
+        {
+          "event": "FootR",
+          "start_frame": 31,
+          "start_s": 1.0333333333333334
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_LungeBite_RM",
+      "file": "Animations/Attack/AS_Rasp_LungeBite_RM.fbx",
+      "label": "突进噬咬（根运动）",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 57,
+      "duration_s": 1.8666666666666667,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        106.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        106.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 4,
+          "start_s": 0.13333333333333333
+        },
+        {
+          "event": "Release",
+          "start_frame": 12,
+          "start_s": 0.4
+        },
+        {
+          "event": "Hit",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333,
+          "last_frame_inclusive": 23,
+          "end_s_exclusive": 0.8,
+          "effector": "Mouth"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "BiteClose",
+          "start_frame": 22,
+          "start_s": 0.7333333333333333
+        },
+        {
+          "event": "FootR",
+          "start_frame": 31,
+          "start_s": 1.0333333333333334
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Pounce",
+      "file": "Animations/Attack/AS_Rasp_Pounce.fbx",
+      "label": "低身跃扑",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 71,
+      "duration_s": 2.3333333333333335,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        252.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 7,
+          "start_s": 0.23333333333333334
+        },
+        {
+          "event": "Release",
+          "start_frame": 14,
+          "start_s": 0.4666666666666667
+        },
+        {
+          "event": "Takeoff",
+          "start_frame": 18,
+          "start_s": 0.6
+        },
+        {
+          "event": "Hit",
+          "start_frame": 26,
+          "start_s": 0.8666666666666667,
+          "last_frame_inclusive": 32,
+          "end_s_exclusive": 1.1,
+          "effector": "Both"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 31,
+          "start_s": 1.0333333333333334
+        },
+        {
+          "event": "GroundImpact",
+          "start_frame": 35,
+          "start_s": 1.1666666666666667
+        },
+        {
+          "event": "FootR",
+          "start_frame": 36,
+          "start_s": 1.2
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Pounce_RM",
+      "file": "Animations/Attack/AS_Rasp_Pounce_RM.fbx",
+      "label": "低身跃扑（根运动）",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 71,
+      "duration_s": 2.3333333333333335,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        252.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        252.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 7,
+          "start_s": 0.23333333333333334
+        },
+        {
+          "event": "Release",
+          "start_frame": 14,
+          "start_s": 0.4666666666666667
+        },
+        {
+          "event": "Takeoff",
+          "start_frame": 18,
+          "start_s": 0.6
+        },
+        {
+          "event": "Hit",
+          "start_frame": 26,
+          "start_s": 0.8666666666666667,
+          "last_frame_inclusive": 32,
+          "end_s_exclusive": 1.1,
+          "effector": "Both"
+        },
+        {
+          "event": "FootL",
+          "start_frame": 31,
+          "start_s": 1.0333333333333334
+        },
+        {
+          "event": "GroundImpact",
+          "start_frame": 35,
+          "start_s": 1.1666666666666667
+        },
+        {
+          "event": "FootR",
+          "start_frame": 36,
+          "start_s": 1.2
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitFront",
+      "file": "Animations/Reaction/AS_Rasp_HitFront.fbx",
+      "label": "正面受击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 26,
+      "duration_s": 0.8333333333333334,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitBack",
+      "file": "Animations/Reaction/AS_Rasp_HitBack.fbx",
+      "label": "背后受击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 28,
+      "duration_s": 0.9,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitLeft",
+      "file": "Animations/Reaction/AS_Rasp_HitLeft.fbx",
+      "label": "左侧受击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 27,
+      "duration_s": 0.8666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitRight",
+      "file": "Animations/Reaction/AS_Rasp_HitRight.fbx",
+      "label": "右侧受击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 27,
+      "duration_s": 0.8666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitHead",
+      "file": "Animations/Reaction/AS_Rasp_HitHead.fbx",
+      "label": "头部受击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 31,
+      "duration_s": 1.0,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 16,
+          "start_s": 0.5333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitLegLeft",
+      "file": "Animations/Reaction/AS_Rasp_HitLegLeft.fbx",
+      "label": "左腿中击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 41,
+      "duration_s": 1.3333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333
+        },
+        {
+          "event": "FootL",
+          "start_frame": 23,
+          "start_s": 0.7666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_HitLegRight",
+      "file": "Animations/Reaction/AS_Rasp_HitLegRight.fbx",
+      "label": "右腿中击",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 41,
+      "duration_s": 1.3333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Recover",
+          "start_frame": 19,
+          "start_s": 0.6333333333333333
+        },
+        {
+          "event": "FootR",
+          "start_frame": 23,
+          "start_s": 0.7666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_StaggerBack",
+      "file": "Animations/Reaction/AS_Rasp_StaggerBack.fbx",
+      "label": "失衡踉跄后退",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 50,
+      "duration_s": 1.6333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        -84.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootR",
+          "start_frame": 13,
+          "start_s": 0.43333333333333335
+        },
+        {
+          "event": "FootL",
+          "start_frame": 29,
+          "start_s": 0.9666666666666667
+        },
+        {
+          "event": "Recover",
+          "start_frame": 32,
+          "start_s": 1.0666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_StaggerBack_RM",
+      "file": "Animations/Reaction/AS_Rasp_StaggerBack_RM.fbx",
+      "label": "失衡踉跄后退（根运动）",
+      "group": "Reaction",
+      "rate_hz": 30,
+      "samples": 50,
+      "duration_s": 1.6333333333333333,
+      "root_motion": true,
+      "loop": false,
+      "root_end_cm": [
+        -84.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        -84.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Impact",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootR",
+          "start_frame": 13,
+          "start_s": 0.43333333333333335
+        },
+        {
+          "event": "FootL",
+          "start_frame": 29,
+          "start_s": 0.9666666666666667
+        },
+        {
+          "event": "Recover",
+          "start_frame": 32,
+          "start_s": 1.0666666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_DeathBack",
+      "file": "Animations/Death/AS_Rasp_DeathBack.fbx",
+      "label": "后仰倒地",
+      "group": "Death",
+      "rate_hz": 30,
+      "samples": 85,
+      "duration_s": 2.8,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FatalHit",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "Stumble",
+          "start_frame": 13,
+          "start_s": 0.43333333333333335
+        },
+        {
+          "event": "HipsImpact",
+          "start_frame": 28,
+          "start_s": 0.9333333333333333
+        },
+        {
+          "event": "BackImpact",
+          "start_frame": 35,
+          "start_s": 1.1666666666666667
+        },
+        {
+          "event": "Spasm",
+          "start_frame": 53,
+          "start_s": 1.7666666666666666
+        },
+        {
+          "event": "Settled",
+          "start_frame": 68,
+          "start_s": 2.2666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_DeathFront",
+      "file": "Animations/Death/AS_Rasp_DeathFront.fbx",
+      "label": "跪落后前扑",
+      "group": "Death",
+      "rate_hz": 30,
+      "samples": 91,
+      "duration_s": 3.0,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FatalHit",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "KneesImpact",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "ChestImpact",
+          "start_frame": 48,
+          "start_s": 1.6
+        },
+        {
+          "event": "Spasm",
+          "start_frame": 60,
+          "start_s": 2.0
+        },
+        {
+          "event": "Settled",
+          "start_frame": 74,
+          "start_s": 2.466666666666667
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_GetUpBack",
+      "file": "Animations/Special/AS_Rasp_GetUpBack.fbx",
+      "label": "仰卧撑地复起",
+      "group": "Special",
+      "rate_hz": 30,
+      "samples": 72,
+      "duration_s": 2.3666666666666667,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Wake",
+          "start_frame": 4,
+          "start_s": 0.13333333333333333
+        },
+        {
+          "event": "HandR",
+          "start_frame": 21,
+          "start_s": 0.7
+        },
+        {
+          "event": "FootR",
+          "start_frame": 24,
+          "start_s": 0.8
+        },
+        {
+          "event": "FootL",
+          "start_frame": 30,
+          "start_s": 1.0
+        },
+        {
+          "event": "HandRLift",
+          "start_frame": 34,
+          "start_s": 1.1333333333333333
+        },
+        {
+          "event": "Recover",
+          "start_frame": 58,
+          "start_s": 1.9333333333333333
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_CrawlIdle",
+      "file": "Animations/Idle/AS_Rasp_CrawlIdle.fbx",
+      "label": "四足伏视",
+      "group": "Idle",
+      "rate_hz": 30,
+      "samples": 101,
+      "duration_s": 3.3333333333333335,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": []
+    },
+    {
+      "asset": "AS_Rasp_Crawl",
+      "file": "Animations/Locomotion/AS_Rasp_Crawl.fbx",
+      "label": "四足追行",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 37,
+      "duration_s": 1.2,
+      "root_motion": false,
+      "loop": true,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 78.333,
+      "movement_reference_cm": [
+        94.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "HandL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootR",
+          "start_frame": 3,
+          "start_s": 0.1
+        },
+        {
+          "event": "HandR",
+          "start_frame": 18,
+          "start_s": 0.6
+        },
+        {
+          "event": "FootL",
+          "start_frame": 21,
+          "start_s": 0.7
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_Crawl_RM",
+      "file": "Animations/Locomotion/AS_Rasp_Crawl_RM.fbx",
+      "label": "四足追行（根运动）",
+      "group": "Locomotion",
+      "rate_hz": 30,
+      "samples": 37,
+      "duration_s": 1.2,
+      "root_motion": true,
+      "loop": true,
+      "root_end_cm": [
+        94.0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": 78.333,
+      "movement_reference_cm": [
+        94.0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "HandL",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "FootR",
+          "start_frame": 3,
+          "start_s": 0.1
+        },
+        {
+          "event": "HandR",
+          "start_frame": 18,
+          "start_s": 0.6
+        },
+        {
+          "event": "FootL",
+          "start_frame": 21,
+          "start_s": 0.7
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_DropToCrawl",
+      "file": "Animations/Special/AS_Rasp_DropToCrawl.fbx",
+      "label": "俯身伏地",
+      "group": "Special",
+      "rate_hz": 30,
+      "samples": 35,
+      "duration_s": 1.1333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FootR",
+          "start_frame": 16,
+          "start_s": 0.5333333333333333
+        },
+        {
+          "event": "HandR",
+          "start_frame": 20,
+          "start_s": 0.6666666666666666
+        },
+        {
+          "event": "HandL",
+          "start_frame": 24,
+          "start_s": 0.8
+        },
+        {
+          "event": "FootL",
+          "start_frame": 27,
+          "start_s": 0.9
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_RiseFromCrawl",
+      "file": "Animations/Special/AS_Rasp_RiseFromCrawl.fbx",
+      "label": "撑地起立",
+      "group": "Special",
+      "rate_hz": 30,
+      "samples": 44,
+      "duration_s": 1.4333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "HandLLift",
+          "start_frame": 7,
+          "start_s": 0.23333333333333334
+        },
+        {
+          "event": "HandRLift",
+          "start_frame": 11,
+          "start_s": 0.36666666666666664
+        },
+        {
+          "event": "FootL",
+          "start_frame": 16,
+          "start_s": 0.5333333333333333
+        },
+        {
+          "event": "FootR",
+          "start_frame": 27,
+          "start_s": 0.9
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_CrawlRake",
+      "file": "Animations/Attack/AS_Rasp_CrawlRake.fbx",
+      "label": "伏地左爪横掠",
+      "group": "Attack",
+      "rate_hz": 30,
+      "samples": 44,
+      "duration_s": 1.4333333333333333,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Inhale",
+          "start_frame": 5,
+          "start_s": 0.16666666666666666
+        },
+        {
+          "event": "Release",
+          "start_frame": 13,
+          "start_s": 0.43333333333333335
+        },
+        {
+          "event": "Hit",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667,
+          "last_frame_inclusive": 22,
+          "end_s_exclusive": 0.7666666666666667,
+          "effector": "Left"
+        },
+        {
+          "event": "HandL",
+          "start_frame": 38,
+          "start_s": 1.2666666666666666
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_DeathCrawl",
+      "file": "Animations/Death/AS_Rasp_DeathCrawl.fbx",
+      "label": "伏行失力倒地",
+      "group": "Death",
+      "rate_hz": 30,
+      "samples": 61,
+      "duration_s": 2.0,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "FatalHit",
+          "start_frame": 0,
+          "start_s": 0.0
+        },
+        {
+          "event": "ChestImpact",
+          "start_frame": 22,
+          "start_s": 0.7333333333333333
+        },
+        {
+          "event": "Spasm",
+          "start_frame": 35,
+          "start_s": 1.1666666666666667
+        },
+        {
+          "event": "Settled",
+          "start_frame": 48,
+          "start_s": 1.6
+        }
+      ]
+    },
+    {
+      "asset": "AS_Rasp_GetUpFront",
+      "file": "Animations/Special/AS_Rasp_GetUpFront.fbx",
+      "label": "俯卧撑起转伏姿",
+      "group": "Special",
+      "rate_hz": 30,
+      "samples": 69,
+      "duration_s": 2.2666666666666666,
+      "root_motion": false,
+      "loop": false,
+      "root_end_cm": [
+        0,
+        0,
+        0
+      ],
+      "root_yaw_deg": 0,
+      "nominal_speed_cm_s": null,
+      "movement_reference_cm": [
+        0,
+        0,
+        0
+      ],
+      "movement_reference_yaw_deg": 0,
+      "events": [
+        {
+          "event": "Wake",
+          "start_frame": 4,
+          "start_s": 0.13333333333333333
+        },
+        {
+          "event": "HandL",
+          "start_frame": 17,
+          "start_s": 0.5666666666666667
+        },
+        {
+          "event": "HandR",
+          "start_frame": 34,
+          "start_s": 1.1333333333333333
+        },
+        {
+          "event": "HandLLift",
+          "start_frame": 36,
+          "start_s": 1.2
+        },
+        {
+          "event": "FootR",
+          "start_frame": 44,
+          "start_s": 1.4666666666666666
+        },
+        {
+          "event": "HandL",
+          "start_frame": 49,
+          "start_s": 1.6333333333333333
+        },
+        {
+          "event": "HandRLift",
+          "start_frame": 49,
+          "start_s": 1.6333333333333333
+        },
+        {
+          "event": "FootL",
+          "start_frame": 51,
+          "start_s": 1.7
+        },
+        {
+          "event": "HandR",
+          "start_frame": 58,
+          "start_s": 1.9333333333333333
+        },
+        {
+          "event": "Recover",
+          "start_frame": 60,
+          "start_s": 2.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+# Keep the offline checksum manifest valid across platforms.
+*.csv -text
+*.json text eol=lf
+*.h text eol=lf
+*.html text eol=lf
+*.glb binary
+*.mp4 binary
+Preview/Rasp_Viewer.html -diff

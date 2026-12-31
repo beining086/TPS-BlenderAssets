@@ -1,0 +1,80 @@
+{
+  "unit": "cm",
+  "test": "paired vertices and faces beyond 29 cm from the sagittal plane, matching joint weights by mirrored bone name",
+  "meshes": [
+    {
+      "id": "bake",
+      "verts": 57678,
+      "faces": 115308,
+      "body_parts": 27,
+      "area_min": 0.0017778651228491924,
+      "min_uv": 3.4165953621823064e-08,
+      "area_uv": 0.5640897750854492,
+      "uv_overlap": 0,
+      "max_influences": 4,
+      "weight_normalization": 1.7881393432617188e-07,
+      "watertight": true,
+      "volume": 206162.19752004338,
+      "arm_verts": [
+        7658,
+        7658
+      ],
+      "mismatch": 0,
+      "p95_mirror": 0.0,
+      "max_mirror": 0.0,
+      "paired_triangles": 15456,
+      "weight_error": 0.0
+    },
+    {
+      "id": "lod1",
+      "verts": 26024,
+      "faces": 52000,
+      "body_parts": 27,
+      "area_min": 0.0006779304769233782,
+      "min_uv": 8.227486247847082e-09,
+      "area_uv": 0.5635071992874146,
+      "uv_overlap": 0,
+      "max_influences": 4,
+      "weight_normalization": 1.7881393432617188e-07,
+      "watertight": true,
+      "volume": 206081.3115519563,
+      "arm_verts": [
+        3775,
+        3775
+      ],
+      "mismatch": 0,
+      "p95_mirror": 0.0,
+      "max_mirror": 0.0,
+      "paired_triangles": 7682,
+      "weight_error": 0.0
+    },
+    {
+      "id": "lod2",
+      "verts": 11824,
+      "faces": 23600,
+      "body_parts": 27,
+      "area_min": 0.0006779304769233782,
+      "min_uv": 3.12464276674973e-10,
+      "area_uv": 0.5608423948287964,
+      "uv_overlap": 0,
+      "max_influences": 4,
+      "weight_normalization": 1.7881393432617188e-07,
+      "watertight": true,
+      "volume": 205333.62988749714,
+      "arm_verts": [
+        1780,
+        1780
+      ],
+      "mismatch": 0,
+      "p95_mirror": 0.0,
+      "max_mirror": 0.0,
+      "paired_triangles": 3683,
+      "weight_error": 0.0
+    }
+  ],
+  "shoulder_to_wrist_cm": {
+    "l": 86.66881290628824,
+    "r": 86.66881290628824
+  },
+  "mirrored_arm_joints_per_side": 19
+}

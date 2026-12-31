@@ -1,0 +1,494 @@
+{
+  "reader": "ufbx",
+  "meshes": [
+    {
+      "file": "SK_Rasp.fbx",
+      "vertices": 57678,
+      "triangles": 115308,
+      "bones": 55,
+      "max_influences": 4,
+      "max_joint_origin_error_cm": 0.00018867990584887375,
+      "unit_cm": 1.0,
+      "version": 7400,
+      "root": "root",
+      "material": "M_Rasp",
+      "extents_cm": [
+        60.3917350769043,
+        186.30087280273438,
+        213.04123589769006
+      ]
+    },
+    {
+      "file": "SK_Rasp_LOD1.fbx",
+      "vertices": 26024,
+      "triangles": 52000,
+      "bones": 55,
+      "max_influences": 4,
+      "max_joint_origin_error_cm": 0.00018867990584887375,
+      "unit_cm": 1.0,
+      "version": 7400,
+      "root": "root",
+      "material": "M_Rasp",
+      "extents_cm": [
+        60.32365417480469,
+        186.30087280273438,
+        213.01009969227016
+      ]
+    },
+    {
+      "file": "SK_Rasp_LOD2.fbx",
+      "vertices": 11824,
+      "triangles": 23600,
+      "bones": 55,
+      "max_influences": 4,
+      "max_joint_origin_error_cm": 0.00018867990584887375,
+      "unit_cm": 1.0,
+      "version": 7400,
+      "root": "root",
+      "material": "M_Rasp",
+      "extents_cm": [
+        60.304704666137695,
+        186.30087280273438,
+        213.00880269519985
+      ]
+    }
+  ],
+  "animations": [
+    {
+      "file": "AS_Rasp_CrawlRake.fbx",
+      "frames": 44,
+      "position_error_cm": 0.0005728702908819951,
+      "rotation_matrix_error": 1.0882637819564778e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_DoubleRend.fbx",
+      "frames": 65,
+      "position_error_cm": 0.00029195118358465647,
+      "rotation_matrix_error": 6.6628672197310834e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_LungeBite.fbx",
+      "frames": 57,
+      "position_error_cm": 0.0003572484140153073,
+      "rotation_matrix_error": 6.89613567697589e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_LungeBite_RM.fbx",
+      "frames": 57,
+      "position_error_cm": 0.0003606941484318431,
+      "rotation_matrix_error": 6.89613567697589e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_OverheadCrush.fbx",
+      "frames": 72,
+      "position_error_cm": 0.00037781327987854694,
+      "rotation_matrix_error": 9.721371058091233e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Pounce.fbx",
+      "frames": 71,
+      "position_error_cm": 0.0005223169414738053,
+      "rotation_matrix_error": 9.828299734643275e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Pounce_RM.fbx",
+      "frames": 71,
+      "position_error_cm": 0.0005403412153153658,
+      "rotation_matrix_error": 9.828299734643275e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_RakeLow.fbx",
+      "frames": 48,
+      "position_error_cm": 0.0002854933133560116,
+      "rotation_matrix_error": 7.73127883074709e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_SwipeRight.fbx",
+      "frames": 53,
+      "position_error_cm": 0.0002734081149951122,
+      "rotation_matrix_error": 5.3405479369939e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_DeathBack.fbx",
+      "frames": 85,
+      "position_error_cm": 0.0005550771513584724,
+      "rotation_matrix_error": 1.4245757853581509e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_DeathCrawl.fbx",
+      "frames": 61,
+      "position_error_cm": 0.0005298775191137424,
+      "rotation_matrix_error": 1.0600035523972151e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_DeathFront.fbx",
+      "frames": 91,
+      "position_error_cm": 0.0005464597290481554,
+      "rotation_matrix_error": 1.054578202352996e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_CrawlIdle.fbx",
+      "frames": 101,
+      "position_error_cm": 0.0005473080837583371,
+      "rotation_matrix_error": 7.6508654049956e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Idle.fbx",
+      "frames": 145,
+      "position_error_cm": 0.00024340514668259893,
+      "rotation_matrix_error": 2.491669824952747e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_IdleAlert.fbx",
+      "frames": 75,
+      "position_error_cm": 0.00025003634247161,
+      "rotation_matrix_error": 3.664616670423504e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Listen.fbx",
+      "frames": 70,
+      "position_error_cm": 0.00023039974684900625,
+      "rotation_matrix_error": 2.552844414582811e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Backpedal.fbx",
+      "frames": 41,
+      "position_error_cm": 0.0002348164326877586,
+      "rotation_matrix_error": 4.5721009443999705e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Backpedal_RM.fbx",
+      "frames": 41,
+      "position_error_cm": 0.00024038347830339328,
+      "rotation_matrix_error": 4.5721009443999705e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Crawl.fbx",
+      "frames": 37,
+      "position_error_cm": 0.0011064894418594817,
+      "rotation_matrix_error": 1.7278239651696836e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Crawl_RM.fbx",
+      "frames": 37,
+      "position_error_cm": 0.001112986321741243,
+      "rotation_matrix_error": 1.7278239651696836e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Limp.fbx",
+      "frames": 57,
+      "position_error_cm": 0.00025068854687147215,
+      "rotation_matrix_error": 5.256963793998093e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Limp_RM.fbx",
+      "frames": 57,
+      "position_error_cm": 0.0002670601924955045,
+      "rotation_matrix_error": 5.256963793998093e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Run.fbx",
+      "frames": 25,
+      "position_error_cm": 0.00043216600509344476,
+      "rotation_matrix_error": 9.10683935950729e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Run_RM.fbx",
+      "frames": 25,
+      "position_error_cm": 0.00042208246497620045,
+      "rotation_matrix_error": 9.10683935950729e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_RushLow.fbx",
+      "frames": 23,
+      "position_error_cm": 0.0004896632364334805,
+      "rotation_matrix_error": 8.394051754456733e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_RushLow_RM.fbx",
+      "frames": 23,
+      "position_error_cm": 0.0004897142652856949,
+      "rotation_matrix_error": 8.394051754456733e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_StrafeLeft.fbx",
+      "frames": 31,
+      "position_error_cm": 0.00030219458815251745,
+      "rotation_matrix_error": 5.131169758795795e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_StrafeLeft_RM.fbx",
+      "frames": 31,
+      "position_error_cm": 0.00029814673470304585,
+      "rotation_matrix_error": 5.131169758795795e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_StrafeRight.fbx",
+      "frames": 31,
+      "position_error_cm": 0.00033575254161080995,
+      "rotation_matrix_error": 4.802133086817539e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_StrafeRight_RM.fbx",
+      "frames": 31,
+      "position_error_cm": 0.0003319945969333151,
+      "rotation_matrix_error": 4.802133086817539e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_TurnLeft90.fbx",
+      "frames": 36,
+      "position_error_cm": 0.000359542704988433,
+      "rotation_matrix_error": 5.032103240321106e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_TurnLeft90_RM.fbx",
+      "frames": 36,
+      "position_error_cm": 0.00035855332371207327,
+      "rotation_matrix_error": 4.818943581064161e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_TurnRight90.fbx",
+      "frames": 36,
+      "position_error_cm": 0.0003384227977490448,
+      "rotation_matrix_error": 5.300472423308555e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_TurnRight90_RM.fbx",
+      "frames": 36,
+      "position_error_cm": 0.0003391639548620952,
+      "rotation_matrix_error": 4.861705015457574e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Walk.fbx",
+      "frames": 45,
+      "position_error_cm": 0.000272470353320955,
+      "rotation_matrix_error": 4.36634314124329e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_WalkStart.fbx",
+      "frames": 19,
+      "position_error_cm": 0.00030353360421779573,
+      "rotation_matrix_error": 5.552354745738675e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_WalkStart_RM.fbx",
+      "frames": 19,
+      "position_error_cm": 0.0003076702327000667,
+      "rotation_matrix_error": 5.552354745738675e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_WalkStop.fbx",
+      "frames": 22,
+      "position_error_cm": 0.00025875443908031923,
+      "rotation_matrix_error": 5.9338290173405195e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_WalkStop_RM.fbx",
+      "frames": 22,
+      "position_error_cm": 0.00025816236221618656,
+      "rotation_matrix_error": 5.9338290173405195e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Walk_RM.fbx",
+      "frames": 45,
+      "position_error_cm": 0.00026848987387881036,
+      "rotation_matrix_error": 4.36634314124329e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitBack.fbx",
+      "frames": 28,
+      "position_error_cm": 0.00023417193252143922,
+      "rotation_matrix_error": 4.045143630532211e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitFront.fbx",
+      "frames": 26,
+      "position_error_cm": 0.00023839323435395453,
+      "rotation_matrix_error": 3.7594611932284527e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitHead.fbx",
+      "frames": 31,
+      "position_error_cm": 0.0002490060681312344,
+      "rotation_matrix_error": 4.369333583692514e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitLeft.fbx",
+      "frames": 27,
+      "position_error_cm": 0.0002507030486439126,
+      "rotation_matrix_error": 3.6008113529772956e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitLegLeft.fbx",
+      "frames": 41,
+      "position_error_cm": 0.00047554699267489625,
+      "rotation_matrix_error": 8.191239124183403e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitLegRight.fbx",
+      "frames": 41,
+      "position_error_cm": 0.00044922082933828534,
+      "rotation_matrix_error": 8.636530537148301e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_HitRight.fbx",
+      "frames": 27,
+      "position_error_cm": 0.00024102722401677396,
+      "rotation_matrix_error": 3.96379941784708e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_StaggerBack.fbx",
+      "frames": 50,
+      "position_error_cm": 0.0003553905799599286,
+      "rotation_matrix_error": 7.24946545041516e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_StaggerBack_RM.fbx",
+      "frames": 50,
+      "position_error_cm": 0.00035177887824532176,
+      "rotation_matrix_error": 7.24946545041516e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_DropToCrawl.fbx",
+      "frames": 35,
+      "position_error_cm": 0.0005319432958813075,
+      "rotation_matrix_error": 1.191901171820886e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_GetUpBack.fbx",
+      "frames": 72,
+      "position_error_cm": 0.0005164251035749748,
+      "rotation_matrix_error": 1.9775447386266576e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_GetUpFront.fbx",
+      "frames": 69,
+      "position_error_cm": 0.0005373889324968715,
+      "rotation_matrix_error": 1.0938620128964072e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_RiseFromCrawl.fbx",
+      "frames": 44,
+      "position_error_cm": 0.0005355489200203272,
+      "rotation_matrix_error": 1.142628163294801e-05,
+      "tracks": 55,
+      "default_matches_mesh": true
+    },
+    {
+      "file": "AS_Rasp_Roar.fbx",
+      "frames": 82,
+      "position_error_cm": 0.0002601476632922273,
+      "rotation_matrix_error": 4.713420519733558e-06,
+      "tracks": 55,
+      "default_matches_mesh": true
+    }
+  ],
+  "animation_files": 54,
+  "animation_frames": 2595,
+  "max_joint_position_error_cm": 0.001112986321741243,
+  "max_rotation_matrix_error": 1.9775447386266576e-05
+}

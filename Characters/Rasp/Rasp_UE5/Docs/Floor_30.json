@@ -1,0 +1,991 @@
+{
+  "checked_in": "ufbx",
+  "sample_rate_hz": 30,
+  "animation_files": 54,
+  "bone_count": 55,
+  "animation_frames": 2595,
+  "total_key_timestamps": 1284525,
+  "max_time_error_seconds": 2.165150866196751e-11,
+  "max_reference_matrix_error": 0.0,
+  "max_joint_position_error_cm": 0.001112986321741243,
+  "max_rotation_matrix_error": 1.9775447386266576e-05,
+  "min_z_cm": {
+    "game": 0.0038007802795618773,
+    "lod1": 0.008040092885494232,
+    "lod2": 0.008040092885494232
+  },
+  "animations": [
+    {
+      "file": "AS_Rasp_Idle.fbx",
+      "frames": 145,
+      "duration_seconds": 4.8,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 71775,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00024340514668259893,
+      "max_rotation_matrix_error": 2.491669824952747e-06,
+      "min_z_cm": {
+        "game": 0.012908234260976315,
+        "lod1": 0.01583128049969673,
+        "lod2": 0.01583128049969673
+      }
+    },
+    {
+      "file": "AS_Rasp_IdleAlert.fbx",
+      "frames": 75,
+      "duration_seconds": 2.466666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 37125,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025003634247161,
+      "max_rotation_matrix_error": 3.664616670423504e-06,
+      "min_z_cm": {
+        "game": 0.012907597236335278,
+        "lod1": 0.015830930322408676,
+        "lod2": 0.015830930322408676
+      }
+    },
+    {
+      "file": "AS_Rasp_Listen.fbx",
+      "frames": 70,
+      "duration_seconds": 2.2999999999783487,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 34650,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00023039974684900625,
+      "max_rotation_matrix_error": 2.552844414582811e-06,
+      "min_z_cm": {
+        "game": 0.012900590896606445,
+        "lod1": 0.01582370512187481,
+        "lod2": 0.01582370512187481
+      }
+    },
+    {
+      "file": "AS_Rasp_Roar.fbx",
+      "frames": 82,
+      "duration_seconds": 2.7,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 40590,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002601476632922273,
+      "max_rotation_matrix_error": 4.713420519733558e-06,
+      "min_z_cm": {
+        "game": 0.012899697758257389,
+        "lod1": 0.01582315005362034,
+        "lod2": 0.01582315005362034
+      }
+    },
+    {
+      "file": "AS_Rasp_Walk.fbx",
+      "frames": 45,
+      "duration_seconds": 1.4666666666450152,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 22275,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.000272470353320955,
+      "max_rotation_matrix_error": 4.36634314124329e-06,
+      "min_z_cm": {
+        "game": 0.012931661680340767,
+        "lod1": 0.015854833647608757,
+        "lod2": 0.015854833647608757
+      }
+    },
+    {
+      "file": "AS_Rasp_Walk_RM.fbx",
+      "frames": 45,
+      "duration_seconds": 1.4666666666450152,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 22275,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00026848987387881036,
+      "max_rotation_matrix_error": 4.36634314124329e-06,
+      "min_z_cm": {
+        "game": 0.012933405116200447,
+        "lod1": 0.015856577083468437,
+        "lod2": 0.015856577083468437
+      }
+    },
+    {
+      "file": "AS_Rasp_Limp.fbx",
+      "frames": 57,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 28215,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025068854687147215,
+      "max_rotation_matrix_error": 5.256963793998093e-06,
+      "min_z_cm": {
+        "game": 0.012925833463668823,
+        "lod1": 0.01584821380674839,
+        "lod2": 0.01584821380674839
+      }
+    },
+    {
+      "file": "AS_Rasp_Limp_RM.fbx",
+      "frames": 57,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 28215,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002670601924955045,
+      "max_rotation_matrix_error": 5.256963793998093e-06,
+      "min_z_cm": {
+        "game": 0.01292936410754919,
+        "lod1": 0.015851743519306183,
+        "lod2": 0.015851743519306183
+      }
+    },
+    {
+      "file": "AS_Rasp_Backpedal.fbx",
+      "frames": 41,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 20295,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002348164326877586,
+      "max_rotation_matrix_error": 4.5721009443999705e-06,
+      "min_z_cm": {
+        "game": 0.01292736828327179,
+        "lod1": 0.015849875286221504,
+        "lod2": 0.015849875286221504
+      }
+    },
+    {
+      "file": "AS_Rasp_Backpedal_RM.fbx",
+      "frames": 41,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 20295,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00024038347830339328,
+      "max_rotation_matrix_error": 4.5721009443999705e-06,
+      "min_z_cm": {
+        "game": 0.01294643897563219,
+        "lod1": 0.01586931012570858,
+        "lod2": 0.01586931012570858
+      }
+    },
+    {
+      "file": "AS_Rasp_StrafeLeft.fbx",
+      "frames": 31,
+      "duration_seconds": 1.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 15345,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00030219458815251745,
+      "max_rotation_matrix_error": 5.131169758795795e-06,
+      "min_z_cm": {
+        "game": 0.012853000313043594,
+        "lod1": 0.01577700860798359,
+        "lod2": 0.01577700860798359
+      }
+    },
+    {
+      "file": "AS_Rasp_StrafeLeft_RM.fbx",
+      "frames": 31,
+      "duration_seconds": 1.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 15345,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00029814673470304585,
+      "max_rotation_matrix_error": 5.131169758795795e-06,
+      "min_z_cm": {
+        "game": 0.012868816033005714,
+        "lod1": 0.01579282619059086,
+        "lod2": 0.01579282619059086
+      }
+    },
+    {
+      "file": "AS_Rasp_StrafeRight.fbx",
+      "frames": 31,
+      "duration_seconds": 1.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 15345,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00033575254161080995,
+      "max_rotation_matrix_error": 4.802133086817539e-06,
+      "min_z_cm": {
+        "game": 0.012854892760515213,
+        "lod1": 0.01577785052359104,
+        "lod2": 0.01577785052359104
+      }
+    },
+    {
+      "file": "AS_Rasp_StrafeRight_RM.fbx",
+      "frames": 31,
+      "duration_seconds": 1.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 15345,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003319945969333151,
+      "max_rotation_matrix_error": 4.802133086817539e-06,
+      "min_z_cm": {
+        "game": 0.012858609668910503,
+        "lod1": 0.015781566500663757,
+        "lod2": 0.015781566500663757
+      }
+    },
+    {
+      "file": "AS_Rasp_Run.fbx",
+      "frames": 25,
+      "duration_seconds": 0.8,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 12375,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00043216600509344476,
+      "max_rotation_matrix_error": 9.10683935950729e-06,
+      "min_z_cm": {
+        "game": 0.012964149937033653,
+        "lod1": 0.01588699035346508,
+        "lod2": 0.01588699035346508
+      }
+    },
+    {
+      "file": "AS_Rasp_Run_RM.fbx",
+      "frames": 25,
+      "duration_seconds": 0.8,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 12375,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00042208246497620045,
+      "max_rotation_matrix_error": 9.10683935950729e-06,
+      "min_z_cm": {
+        "game": 0.012936487793922424,
+        "lod1": 0.01585932821035385,
+        "lod2": 0.01585932821035385
+      }
+    },
+    {
+      "file": "AS_Rasp_RushLow.fbx",
+      "frames": 23,
+      "duration_seconds": 0.7333333333116818,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 11385,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0004896632364334805,
+      "max_rotation_matrix_error": 8.394051754456733e-06,
+      "min_z_cm": {
+        "game": 0.012917405925691128,
+        "lod1": 0.01583995670080185,
+        "lod2": 0.01583995670080185
+      }
+    },
+    {
+      "file": "AS_Rasp_RushLow_RM.fbx",
+      "frames": 23,
+      "duration_seconds": 0.7333333333116818,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 11385,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0004897142652856949,
+      "max_rotation_matrix_error": 8.394051754456733e-06,
+      "min_z_cm": {
+        "game": 0.012911679223179817,
+        "lod1": 0.01583523117005825,
+        "lod2": 0.01583523117005825
+      }
+    },
+    {
+      "file": "AS_Rasp_TurnLeft90.fbx",
+      "frames": 36,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 17820,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.000359542704988433,
+      "max_rotation_matrix_error": 5.032103240321106e-06,
+      "min_z_cm": {
+        "game": 0.012845154851675034,
+        "lod1": 0.015768542885780334,
+        "lod2": 0.015768542885780334
+      }
+    },
+    {
+      "file": "AS_Rasp_TurnLeft90_RM.fbx",
+      "frames": 36,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 17820,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00035855332371207327,
+      "max_rotation_matrix_error": 4.818943581064161e-06,
+      "min_z_cm": {
+        "game": 0.012848857790231705,
+        "lod1": 0.015772327780723572,
+        "lod2": 0.015772327780723572
+      }
+    },
+    {
+      "file": "AS_Rasp_TurnRight90.fbx",
+      "frames": 36,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 17820,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003384227977490448,
+      "max_rotation_matrix_error": 5.300472423308555e-06,
+      "min_z_cm": {
+        "game": 0.012885196134448051,
+        "lod1": 0.01580735296010971,
+        "lod2": 0.01580735296010971
+      }
+    },
+    {
+      "file": "AS_Rasp_TurnRight90_RM.fbx",
+      "frames": 36,
+      "duration_seconds": 1.1666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 17820,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003391639548620952,
+      "max_rotation_matrix_error": 4.861705015457574e-06,
+      "min_z_cm": {
+        "game": 0.01287003792822361,
+        "lod1": 0.015792986378073692,
+        "lod2": 0.015792986378073692
+      }
+    },
+    {
+      "file": "AS_Rasp_WalkStart.fbx",
+      "frames": 19,
+      "duration_seconds": 0.6,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 9405,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00030353360421779573,
+      "max_rotation_matrix_error": 5.552354745738675e-06,
+      "min_z_cm": {
+        "game": 0.012925167568027973,
+        "lod1": 0.015848331153392792,
+        "lod2": 0.015848331153392792
+      }
+    },
+    {
+      "file": "AS_Rasp_WalkStart_RM.fbx",
+      "frames": 19,
+      "duration_seconds": 0.6,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 9405,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003076702327000667,
+      "max_rotation_matrix_error": 5.552354745738675e-06,
+      "min_z_cm": {
+        "game": 0.012904126197099686,
+        "lod1": 0.01582759991288185,
+        "lod2": 0.01582759991288185
+      }
+    },
+    {
+      "file": "AS_Rasp_WalkStop.fbx",
+      "frames": 22,
+      "duration_seconds": 0.6999999999783485,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 10890,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025875443908031923,
+      "max_rotation_matrix_error": 5.9338290173405195e-06,
+      "min_z_cm": {
+        "game": 0.012929064221680164,
+        "lod1": 0.015851950272917747,
+        "lod2": 0.015851950272917747
+      }
+    },
+    {
+      "file": "AS_Rasp_WalkStop_RM.fbx",
+      "frames": 22,
+      "duration_seconds": 0.6999999999783485,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 10890,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00025816236221618656,
+      "max_rotation_matrix_error": 5.9338290173405195e-06,
+      "min_z_cm": {
+        "game": 0.012924471870064735,
+        "lod1": 0.015847358852624893,
+        "lod2": 0.015847358852624893
+      }
+    },
+    {
+      "file": "AS_Rasp_SwipeRight.fbx",
+      "frames": 53,
+      "duration_seconds": 1.7333333333333334,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 26235,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002734081149951122,
+      "max_rotation_matrix_error": 5.3405479369939e-06,
+      "min_z_cm": {
+        "game": 0.012813594192266464,
+        "lod1": 0.015737298876047134,
+        "lod2": 0.015737298876047134
+      }
+    },
+    {
+      "file": "AS_Rasp_RakeLow.fbx",
+      "frames": 48,
+      "duration_seconds": 1.5666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 23760,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002854933133560116,
+      "max_rotation_matrix_error": 7.73127883074709e-06,
+      "min_z_cm": {
+        "game": 0.012786144390702248,
+        "lod1": 0.015708740800619125,
+        "lod2": 0.015708740800619125
+      }
+    },
+    {
+      "file": "AS_Rasp_DoubleRend.fbx",
+      "frames": 65,
+      "duration_seconds": 2.1333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 32175,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00029195118358465647,
+      "max_rotation_matrix_error": 6.6628672197310834e-06,
+      "min_z_cm": {
+        "game": 0.012831954285502434,
+        "lod1": 0.01575593277812004,
+        "lod2": 0.01575593277812004
+      }
+    },
+    {
+      "file": "AS_Rasp_OverheadCrush.fbx",
+      "frames": 72,
+      "duration_seconds": 2.3666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 35640,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00037781327987854694,
+      "max_rotation_matrix_error": 9.721371058091233e-06,
+      "min_z_cm": {
+        "game": 0.012871643528342247,
+        "lod1": 0.015794677659869194,
+        "lod2": 0.015794677659869194
+      }
+    },
+    {
+      "file": "AS_Rasp_LungeBite.fbx",
+      "frames": 57,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 28215,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003572484140153073,
+      "max_rotation_matrix_error": 6.89613567697589e-06,
+      "min_z_cm": {
+        "game": 0.012851869687438011,
+        "lod1": 0.015774603933095932,
+        "lod2": 0.015774603933095932
+      }
+    },
+    {
+      "file": "AS_Rasp_LungeBite_RM.fbx",
+      "frames": 57,
+      "duration_seconds": 1.8666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 28215,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003606941484318431,
+      "max_rotation_matrix_error": 6.89613567697589e-06,
+      "min_z_cm": {
+        "game": 0.012851869687438011,
+        "lod1": 0.015774603933095932,
+        "lod2": 0.015774603933095932
+      }
+    },
+    {
+      "file": "AS_Rasp_Pounce.fbx",
+      "frames": 71,
+      "duration_seconds": 2.3333333333333335,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 35145,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005223169414738053,
+      "max_rotation_matrix_error": 9.828299734643275e-06,
+      "min_z_cm": {
+        "game": 0.012791327200829983,
+        "lod1": 0.015714231878519058,
+        "lod2": 0.015714231878519058
+      }
+    },
+    {
+      "file": "AS_Rasp_Pounce_RM.fbx",
+      "frames": 71,
+      "duration_seconds": 2.3333333333333335,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 35145,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005403412153153658,
+      "max_rotation_matrix_error": 9.828299734643275e-06,
+      "min_z_cm": {
+        "game": 0.012791327200829983,
+        "lod1": 0.015714231878519058,
+        "lod2": 0.015714231878519058
+      }
+    },
+    {
+      "file": "AS_Rasp_HitFront.fbx",
+      "frames": 26,
+      "duration_seconds": 0.8333333333333334,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 12870,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00023839323435395453,
+      "max_rotation_matrix_error": 3.7594611932284527e-06,
+      "min_z_cm": {
+        "game": 0.012902144342660904,
+        "lod1": 0.015825945883989334,
+        "lod2": 0.015825945883989334
+      }
+    },
+    {
+      "file": "AS_Rasp_HitBack.fbx",
+      "frames": 28,
+      "duration_seconds": 0.9,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 13860,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00023417193252143922,
+      "max_rotation_matrix_error": 4.045143630532211e-06,
+      "min_z_cm": {
+        "game": 0.012896118685603142,
+        "lod1": 0.0158199705183506,
+        "lod2": 0.0158199705183506
+      }
+    },
+    {
+      "file": "AS_Rasp_HitLeft.fbx",
+      "frames": 27,
+      "duration_seconds": 0.8666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 13365,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002507030486439126,
+      "max_rotation_matrix_error": 3.6008113529772956e-06,
+      "min_z_cm": {
+        "game": 0.012887335382401943,
+        "lod1": 0.015810631215572357,
+        "lod2": 0.015810631215572357
+      }
+    },
+    {
+      "file": "AS_Rasp_HitRight.fbx",
+      "frames": 27,
+      "duration_seconds": 0.8666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 13365,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00024102722401677396,
+      "max_rotation_matrix_error": 3.96379941784708e-06,
+      "min_z_cm": {
+        "game": 0.012870972976088524,
+        "lod1": 0.01579407975077629,
+        "lod2": 0.01579407975077629
+      }
+    },
+    {
+      "file": "AS_Rasp_HitHead.fbx",
+      "frames": 31,
+      "duration_seconds": 1.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 15345,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0002490060681312344,
+      "max_rotation_matrix_error": 4.369333583692514e-06,
+      "min_z_cm": {
+        "game": 0.012882083654403687,
+        "lod1": 0.01580606773495674,
+        "lod2": 0.01580606773495674
+      }
+    },
+    {
+      "file": "AS_Rasp_HitLegLeft.fbx",
+      "frames": 41,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 20295,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00047554699267489625,
+      "max_rotation_matrix_error": 8.191239124183403e-06,
+      "min_z_cm": {
+        "game": 0.012815017253160477,
+        "lod1": 0.01573731005191803,
+        "lod2": 0.01573731005191803
+      }
+    },
+    {
+      "file": "AS_Rasp_HitLegRight.fbx",
+      "frames": 41,
+      "duration_seconds": 1.3333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 20295,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00044922082933828534,
+      "max_rotation_matrix_error": 8.636530537148301e-06,
+      "min_z_cm": {
+        "game": 0.012911301106214523,
+        "lod1": 0.015834657475352287,
+        "lod2": 0.015834657475352287
+      }
+    },
+    {
+      "file": "AS_Rasp_StaggerBack.fbx",
+      "frames": 50,
+      "duration_seconds": 1.6333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 24750,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0003553905799599286,
+      "max_rotation_matrix_error": 7.24946545041516e-06,
+      "min_z_cm": {
+        "game": 0.012919518165290356,
+        "lod1": 0.015842657536268234,
+        "lod2": 0.015842657536268234
+      }
+    },
+    {
+      "file": "AS_Rasp_StaggerBack_RM.fbx",
+      "frames": 50,
+      "duration_seconds": 1.6333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 24750,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.00035177887824532176,
+      "max_rotation_matrix_error": 7.24946545041516e-06,
+      "min_z_cm": {
+        "game": 0.012910861521959305,
+        "lod1": 0.015832768753170967,
+        "lod2": 0.015832768753170967
+      }
+    },
+    {
+      "file": "AS_Rasp_DeathBack.fbx",
+      "frames": 85,
+      "duration_seconds": 2.7999999999783487,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 42075,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005550771513584724,
+      "max_rotation_matrix_error": 1.4245757853581509e-05,
+      "min_z_cm": {
+        "game": 0.008040092885494232,
+        "lod1": 0.008040092885494232,
+        "lod2": 0.008040092885494232
+      }
+    },
+    {
+      "file": "AS_Rasp_DeathFront.fbx",
+      "frames": 91,
+      "duration_seconds": 3.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 45045,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005464597290481554,
+      "max_rotation_matrix_error": 1.054578202352996e-05,
+      "min_z_cm": {
+        "game": 0.0038007802795618773,
+        "lod1": 0.01583913527429104,
+        "lod2": 0.01583913527429104
+      }
+    },
+    {
+      "file": "AS_Rasp_GetUpBack.fbx",
+      "frames": 72,
+      "duration_seconds": 2.3666666666666667,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 35640,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005164251035749748,
+      "max_rotation_matrix_error": 1.9775447386266576e-05,
+      "min_z_cm": {
+        "game": 0.012821151874959469,
+        "lod1": 0.015741730108857155,
+        "lod2": 0.015741730108857155
+      }
+    },
+    {
+      "file": "AS_Rasp_CrawlIdle.fbx",
+      "frames": 101,
+      "duration_seconds": 3.3333333333333335,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 49995,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005473080837583371,
+      "max_rotation_matrix_error": 7.6508654049956e-06,
+      "min_z_cm": {
+        "game": 0.04316318407654762,
+        "lod1": 0.04316318407654762,
+        "lod2": 0.10789759457111359
+      }
+    },
+    {
+      "file": "AS_Rasp_Crawl.fbx",
+      "frames": 37,
+      "duration_seconds": 1.2,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 18315,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0011064894418594817,
+      "max_rotation_matrix_error": 1.7278239651696836e-05,
+      "min_z_cm": {
+        "game": 0.0431065633893013,
+        "lod1": 0.0431065633893013,
+        "lod2": 0.10782993584871292
+      }
+    },
+    {
+      "file": "AS_Rasp_Crawl_RM.fbx",
+      "frames": 37,
+      "duration_seconds": 1.2,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 18315,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.001112986321741243,
+      "max_rotation_matrix_error": 1.7278239651696836e-05,
+      "min_z_cm": {
+        "game": 0.04310593754053116,
+        "lod1": 0.04310593754053116,
+        "lod2": 0.10782197117805481
+      }
+    },
+    {
+      "file": "AS_Rasp_DropToCrawl.fbx",
+      "frames": 35,
+      "duration_seconds": 1.1333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 17325,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005319432958813075,
+      "max_rotation_matrix_error": 1.191901171820886e-05,
+      "min_z_cm": {
+        "game": 0.012919770553708076,
+        "lod1": 0.015842825174331665,
+        "lod2": 0.015842825174331665
+      }
+    },
+    {
+      "file": "AS_Rasp_RiseFromCrawl.fbx",
+      "frames": 44,
+      "duration_seconds": 1.4333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 21780,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005355489200203272,
+      "max_rotation_matrix_error": 1.142628163294801e-05,
+      "min_z_cm": {
+        "game": 0.012874552048742771,
+        "lod1": 0.01579664833843708,
+        "lod2": 0.01579664833843708
+      }
+    },
+    {
+      "file": "AS_Rasp_CrawlRake.fbx",
+      "frames": 44,
+      "duration_seconds": 1.4333333333333333,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 21780,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005728702908819951,
+      "max_rotation_matrix_error": 1.0882637819564778e-05,
+      "min_z_cm": {
+        "game": 0.043141890317201614,
+        "lod1": 0.043141890317201614,
+        "lod2": 0.10786937177181244
+      }
+    },
+    {
+      "file": "AS_Rasp_DeathCrawl.fbx",
+      "frames": 61,
+      "duration_seconds": 2.0,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 30195,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005298775191137424,
+      "max_rotation_matrix_error": 1.0600035523972151e-05,
+      "min_z_cm": {
+        "game": 0.04319043830037117,
+        "lod1": 0.04319043830037117,
+        "lod2": 0.10158538818359375
+      }
+    },
+    {
+      "file": "AS_Rasp_GetUpFront.fbx",
+      "frames": 69,
+      "duration_seconds": 2.2666666666666666,
+      "fps": 30,
+      "bones": 55,
+      "transform_channels": 495,
+      "stored_keys": 34155,
+      "timing_error_ticks": 1,
+      "reference_matrix_error": 0.0,
+      "max_joint_position_error_cm": 0.0005373889324968715,
+      "max_rotation_matrix_error": 1.0938620128964072e-05,
+      "min_z_cm": {
+        "game": 0.012050788849592209,
+        "lod1": 0.02399386651813984,
+        "lod2": 0.042614053934812546
+      }
+    }
+  ]
+}

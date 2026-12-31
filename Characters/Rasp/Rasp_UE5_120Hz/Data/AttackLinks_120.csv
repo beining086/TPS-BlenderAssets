@@ -1,0 +1,11 @@
+﻿MainWindowId,Asset30,Asset120,Event,Effector,First120,Last120Inclusive,StartSec,EndSecExclusive,First30,Last30Inclusive
+SwipeRight_H1,AS_Rasp_SwipeRight,AS_Rasp_SwipeRight_120,Hit,Right,80,103,0.66666667,0.86666667,20,25
+RakeLow_H1,AS_Rasp_RakeLow,AS_Rasp_RakeLow_120,Hit,Left,76,99,0.63333333,0.83333333,19,24
+DoubleRend_H1,AS_Rasp_DoubleRend,AS_Rasp_DoubleRend_120,Hit,Right,56,75,0.46666667,0.63333333,14,18
+DoubleRend_H2,AS_Rasp_DoubleRend,AS_Rasp_DoubleRend_120,Hit,Left,124,143,1.03333333,1.20000000,31,35
+OverheadCrush_H1,AS_Rasp_OverheadCrush,AS_Rasp_OverheadCrush_120,Hit,Right,132,159,1.10000000,1.33333333,33,39
+LungeBite_H1,AS_Rasp_LungeBite,AS_Rasp_LungeBite_120,Hit,Mouth,76,95,0.63333333,0.80000000,19,23
+LungeBite_RM_H1,AS_Rasp_LungeBite_RM,AS_Rasp_LungeBite_RM_120,Hit,Mouth,76,95,0.63333333,0.80000000,19,23
+Pounce_H1,AS_Rasp_Pounce,AS_Rasp_Pounce_120,Hit,Both,104,131,0.86666667,1.10000000,26,32
+Pounce_RM_H1,AS_Rasp_Pounce_RM,AS_Rasp_Pounce_RM_120,Hit,Both,104,131,0.86666667,1.10000000,26,32
+CrawlRake_H1,AS_Rasp_CrawlRake,AS_Rasp_CrawlRake_120,Hit,Left,68,91,0.56666667,0.76666667,17,22
